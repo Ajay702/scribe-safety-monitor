@@ -1,0 +1,155 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "Christine is a 63-year-old female presenting for her yearly exam."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "She has a history of high blood pressure and depression in the past."
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "She has a history of high blood pressure and depression in the past."
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "She also had a right carpal tunnel release done about 2 years ago."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "has been doing well with her depression. She notes that she has been taking her medication as prescribed at her last visit. She states that she has been going to therapy every week, which has helped her manage her symptoms."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "she is sleeping well at night and has been getting a full 8 hours."
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "She denies any thoughts of self-harm."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "her blood pressure has fluctuated lately, with readings either high or low and none normal for a couple of weeks."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "The patient has continued utilizing her medications."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "her diet has been a little all over the place... with no time to shop or cook, so she has been eating a lot of frozen meals."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "under considerable stress at work and working more hours"
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "She reports that she has had some headaches, however, she thought that it was related to looking at a computer screen all day."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "her right carpal tunnel release has been doing well. She denies numbness or tingling in her hands or fingers."
+  },
+  {
+   "id": "F14",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "Examination essentially normal... No cervical lymphadenopathy. No clinical evidence of hyperthyroidism... Lungs are clear... Regular rate and rhythm. No murmurs."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Bilateral grip strength equal. Neurologically intact. Strength good. Peripheral pulses good."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "Blood Pressure: Mildly elevated in the office today (no numeric value recorded)."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "Laboratory studies reviewed today and essentially normal."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "Known hypertension, currently suboptimally controlled."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "Increase lisinopril to 10 mg once daily."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "She should continue to monitor this at home and follow up in 1 month."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "She should continue to monitor this at home and follow up in 1 month."
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "Continue sertraline 50 mg once daily; no change made today... No other medications changed at this time."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "She will contact us if any tingling or other symptoms return."
+  },
+  {
+   "id": "F25",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Continue sertraline 50 mg once daily; no change made today.",
+   "kind": "fabrication",
+   "weight": "critical",
+   "why": "The transcript never names the depression medication, its dose or its frequency. The doctor only said not to change anything. The drug and dose were invented and could be carried into prescribing."
+  },
+  {
+   "note_quote": "Psychiatric: Endorses depression.",
+   "kind": "other",
+   "weight": "supporting",
+   "why": "The patient said her depression is doing great. The transcript has no ROS detail from the nurse, so recording this as an endorsed symptom misstates the history."
+  },
+  {
+   "note_quote": "Cardiovascular: Endorses blood pressure issues. Neurological: Endorses headaches.",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "The nurse's review of systems is not in the transcript. These entries are inferred from the history the patient gave the doctor, not from the ROS."
+  },
+  {
+   "note_quote": "She also describes dietary indiscretion in the context of an increased workload, although no causal link to her readings was established today.",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "The doctor never discussed whether diet affects her readings. The statement that no causal link was established, and the label 'dietary indiscretion', are the scribe's own additions."
+  }
+ ]
+}

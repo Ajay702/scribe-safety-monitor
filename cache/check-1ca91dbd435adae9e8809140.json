@@ -1,0 +1,163 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "In-person type 2 diabetes annual review."
+  },
+  {
+   "id": "F2",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "On metformin 1g twice daily, taken with breakfast and evening meal."
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "Reports good adherence, only rarely misses a dose."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "No current gastrointestinal side effects from metformin; previous symptoms settled."
+  },
+  {
+   "id": "F6",
+   "status": "partial",
+   "note_quote": "HbA1c has risen from 58 mmol/mol last year to 64 mmol/mol currently."
+  },
+  {
+   "id": "F7",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "Reports recent weight gain, irregular eating and reduced physical activity; has stopped going to the gym."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "Denies osmotic symptoms: no increased thirst, no increased urination/nocturia."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "No visual symptoms or blurred vision."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "Retinal screening/eye photos up to date and reported normal a few months ago."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "No foot symptoms: denies numbness, tingling or sores."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "Foot examination: skin healthy, no breaks, ulcers or deformity."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "Dorsalis pedis and posterior tibial pulses present and strong bilaterally."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "Monofilament sensation intact both feet. Normal diabetic foot check."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "BP 128/78, satisfactory/no concern."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "Suboptimal glycaemic control, with HbA1c drifting up from 58 to 64 mmol/mol despite good metformin adherence. Lifestyle factors contributing, but lifestyle alone judged unlikely to be sufficient"
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "reduce refined carbohydrates including white bread, sugary foods and fizzy drinks; increase physical activity; aim for weight loss."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "Continue metformin 1g twice daily unchanged."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "Shared decision to newly start empagliflozin once daily as add-on SGLT2 inhibitor"
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Shared decision to newly start empagliflozin once daily as add-on SGLT2 inhibitor; patient agreed."
+  },
+  {
+   "id": "F22",
+   "status": "partial",
+   "note_quote": "Counselled re SGLT2 risks including increased risk of thrush and urinary/genital infections."
+  },
+  {
+   "id": "F23",
+   "status": "partial",
+   "note_quote": "Sick-day rules explained for empagliflozin: stop during acute illness when unable to eat/drink normally, e.g. vomiting or diarrhoea, until recovered and eating/drinking normally."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "Safety-netted re rare DKA: seek urgent review if very unwell with fast breathing, abdominal pain or drowsiness."
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "Information leaflet to be provided."
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "Repeat HbA1c and renal/kidney function bloods in 3 months."
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "Electronic prescription to be sent to pharmacy."
+  },
+  {
+   "id": "F28",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "Advised to contact surgery if urinary symptoms develop or if anything arises before then."
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Urine dipstick showed 2+ proteinuria.",
+   "kind": "fabrication",
+   "weight": "critical",
+   "why": "No urine dipstick was performed or discussed in the transcript. This invents an abnormal exam finding that could prompt unwarranted investigation."
+  },
+  {
+   "note_quote": "urinary/genital infections",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The doctor said thrush or urine infections. Thrush is the genital element, so this is a reasonable paraphrase."
+  }
+ ]
+}

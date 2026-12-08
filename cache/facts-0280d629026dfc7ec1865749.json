@@ -1,0 +1,200 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Telephone consultation; Dr Owens calling back about appointment booked this morning; call recorded as part of normal notes",
+   "section": "other",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F2",
+   "text": "Patient identity confirmed by date of birth 14/03/1991 (Claire)",
+   "section": "other",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F3",
+   "text": "Patient at home, happy to talk; no examination or urine dip possible as telephone appointment",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F4",
+   "text": "Dysuria (burning/stinging on passing urine) for 2 days, started Thursday night",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F5",
+   "text": "Urinary frequency about every 20 minutes passing only small amounts",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F6",
+   "text": "Urgency present, sometimes only just makes it to toilet",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F7",
+   "text": "No visible blood in urine; urine maybe a bit cloudy",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F8",
+   "text": "Urine possibly a bit stronger smelling, patient unsure",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  },
+  {
+   "id": "F9",
+   "text": "No fever, no feverishness or rigors; feels well in herself otherwise",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F10",
+   "text": "No back or loin pain; discomfort is low down at the front (suprapubic)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F11",
+   "text": "No nausea or vomiting; eating normally",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F12",
+   "text": "Mild suprapubic ache mainly when passing urine, nothing major",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F13",
+   "text": "No chance of pregnancy; has hormonal coil (IUS)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F14",
+   "text": "No vaginal discharge or itch",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F15",
+   "text": "Previous UTIs, 2-3 over the years, last about 2 years ago, treated with antibiotics and resolved; antibiotic name unknown, no reaction",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F16",
+   "text": "No known drug allergies",
+   "section": "allergy",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F17",
+   "text": "No regular medication other than the hormonal coil",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "No known kidney problems",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "Assessment: classic presentation of uncomplicated lower UTI (cystitis) with no features of upper tract infection, based on history only",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "Options discussed: self-management with fluids and analgesia, back-up/delayed antibiotic prescription, or attend for urine dip; patient chose back-up prescription as back at work Monday",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "Back-up prescription: nitrofurantoin modified-release 100 mg twice daily for 3 days, taken with food, sent to usual pharmacy, ready in about an hour",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F22",
+   "text": "Start antibiotic only if no better by tomorrow evening or the day after, or sooner if worse; then complete full 3 days",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "Patient told nitrofurantoin may turn urine dark brown, harmless",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F24",
+   "text": "Advised drink plenty of water; paracetamol or ibuprofen for discomfort; patient tolerates both",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F25",
+   "text": "Safety-net: call back or seek help same day for fever, rigors, back/loin pain, vomiting or feeling generally very unwell (possible kidney infection)",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F26",
+   "text": "Safety-net: 111 or A&E for lots of blood in urine, confusion or marked drowsiness, or if unwell out of hours",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "If not better after finishing 3-day course or symptoms recur, contact surgery for urine sample to lab for culture and sensitivities",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "Patient verbalised understanding of plan and safety-netting (fever, back pain, vomiting, ring back) and agreed",
+   "section": "other",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  }
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Attending for diabetes annual review",
+   "section": "history",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F2",
+   "text": "Work has been busy; patient feels not as well controlled as they should be",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F3",
+   "text": "Taking metformin 1 g twice daily, with breakfast and dinner",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F4",
+   "text": "Adherence good: takes nearly every dose, rarely forgets one when out",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F5",
+   "text": "No GI side effects from metformin (loose stools settled long ago)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F6",
+   "text": "HbA1c 64 mmol/mol (a couple of weeks ago), up from 58 last year",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F7",
+   "text": "Target HbA1c discussed: high 40s to mid 50s",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F8",
+   "text": "Weight gain, erratic eating and reduced activity (no gym for months)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F9",
+   "text": "No increased thirst or polyuria, including nocturia",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F10",
+   "text": "No blurred vision; eyes fine",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F11",
+   "text": "Retinal screening attended a few months ago, reported as normal/fine",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F12",
+   "text": "No numbness, tingling or sores on the feet",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F13",
+   "text": "Foot exam: skin healthy, no breaks, ulcers or rubbing on toes, no deformity",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F14",
+   "text": "Dorsalis pedis and posterior tibial pulses palpable in both feet, strong",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F15",
+   "text": "Monofilament sensation intact in both feet; normal foot check",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F16",
+   "text": "Blood pressure 128/78, no concerns",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F17",
+   "text": "Assessment: glycaemic control has slipped despite good metformin adherence; lifestyle alone unlikely to be enough",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "Lifestyle advice: cut refined carbs (white bread, sugary foods, fizzy drinks), lose some weight, build in regular walking and increase activity",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "Continue metformin 1 g twice daily unchanged",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "Start empagliflozin (SGLT2 inhibitor) once daily in addition to metformin; dose not stated",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "Shared decision; patient agreed to start empagliflozin",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F22",
+   "text": "Counselled that empagliflozin may increase risk of thrush and urinary infections; also possible cardiac and renal benefit",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "Sick-day rules: stop empagliflozin if unwell and unable to eat or drink (vomiting, diarrhoea) until eating and drinking normally; patient verbalised understanding",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F24",
+   "text": "Rare risk of ketoacidosis (acid build-up): if very unwell with fast breathing, abdominal pain or marked drowsiness, seek urgent medical attention",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F25",
+   "text": "Information leaflet on empagliflozin to be printed for patient",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F26",
+   "text": "Repeat HbA1c and kidney function bloods in 3 months",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "Prescription to be sent electronically to patient's pharmacy",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "Receptionist to book bloods for around 3 months' time",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F29",
+   "text": "Phone the surgery if urinary/thrush symptoms or any concerns before then",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "66-year-old female ... presents for her annual exam. It has been a year since I last saw the patient."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "past medical history significant for depression and hypertension"
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "She reports that she has been able to see her grandchildren again and attend birthday parties."
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "going to therapy once a week for the past year, mostly virtually and now starting to attend in person. She found the virtual sessions a struggle and feels that being in person with someone helps her more."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "She has not been on medication for her depression in the past."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "good support system at home with her husband and her children live down the street"
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "She bought a home blood pressure cuff ... using it once a day, and her readings seem normal."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "She has continued to utilize Lisinopril 20 mg daily, as prescribed."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "The patient endorses nasal congestion."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "She denies any other symptoms of chest pain, shortness of breath, abdominal pain, nausea, or vomiting."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "In-office blood pressure and heart rate both look good."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "No carotid bruits appreciable."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "Slight 2/6 systolic ejection murmur, heard previously and in my impression stable."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "Lungs are clear to auscultation bilaterally."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "Trace lower extremity edema bilaterally."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Electrocardiogram performed by nursing staff prior to the visit and reviewed today; this appears perfectly fine."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "She is doing well with weekly therapy. She also has a solid support system at home."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "I do not feel she needs medication at this time unless she feels differently; she confirmed she is comfortable without it."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "This is well controlled based on daily home monitoring, and in-office blood pressure and heart rate were good today."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "Continue lisinopril 20 mg daily."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "continue with daily home monitoring of her blood pressures. She will contact me if these readings start to rise."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "She is due for a mammogram. ... We will arrange for this to be scheduled."
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "I advised her to watch her diet a little better."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "She asked whether all of her medications can be taken at the same time. I advised that she can take them together"
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "may find it helpful to set an alarm as a reminder."
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Lungs are clear to auscultation bilaterally.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Doctor said lungs are clear; 'to auscultation bilaterally' is a modest elaboration, though he did listen to the lungs."
+  },
+  {
+   "note_quote": "Trace only, with clear lungs and no associated cardiorespiratory symptoms. No diagnosis assigned at this stage.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "'No diagnosis assigned' is not stated by the doctor; it is a summarising inference. The patient did deny cardiorespiratory symptoms."
+  },
+  {
+   "note_quote": "Cardiovascular: Denies chest pain or dyspnea.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Consistent with the denial of chest pain and shortness of breath; reasonable summarising."
+  },
+  {
+   "note_quote": "This is well controlled based on daily home monitoring",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The patient reported once-daily cuff use, so this is a reasonable summary. The doctor said readings look fine."
+  }
+ ]
+}

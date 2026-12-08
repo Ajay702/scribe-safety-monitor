@@ -1,0 +1,171 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "partial",
+   "note_quote": "This was a remote Babylon consultation and no physical examination was carried out today.",
+   "note_quote2": ""
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "having lack of energy and low mood... You are also having loss of appetite... You describe feeling down and out of place."
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "loss of appetite, which started about 3 to 3 and a half months ago around the time you changed to the new law firm"
+  },
+  {
+   "id": "F4",
+   "status": "partial",
+   "note_quote": "some weight loss over a longer period, roughly the past 6 months - you thought less than a stone, so approximately a stone"
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "your wife was starting to complain in nightly activities."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "When asked directly whether you would call yourself depressed you did not give a clear answer either way"
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "You say work is OK and you like it, although you have some trouble at work at times... headaches and nausea at work at times but are still able to do your work"
+  },
+  {
+   "id": "F8",
+   "status": "partial",
+   "note_quote": "things at home are OK"
+  },
+  {
+   "id": "F9",
+   "status": "partial",
+   "note_quote": "You feel nauseous every now and again\nThere is no vomiting"
+  },
+  {
+   "id": "F10",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "There is no history of acid reflux"
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "Your bowels are normal - opening without pain or difficulty, no diarrhoea, and no blood or mucus"
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "breathlessness and some times associated with palpitations. This happens every time and is most noticeable in the lift; you did not feel enclosed spaces were the trigger"
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "you do not get short of breath on walking, but you also told me you have not been walking at all lately, so your exercise tolerance cannot be assessed today"
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "There is no chest pain ... There is no cough"
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Past medical history: you suffer from underactive thyroid"
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "you have not been using the thyroxine for a while since you changed doctor."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "You have not had a blood test for a long time"
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "no physical examination was carried out today"
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "the picture is not clear at this stage. The palpitations and racing heartbeat are more typical of an overactive rather than an underactive thyroid"
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "This will look at aneamia, liver, kidney and vitamin levels"
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "Nothing in your history urgently warrants examination at this point; if the bloods are clear we would then need to arrange a physical examination"
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "contact support on the 0300 number in the app to help you to organize your blood test, and I will issue the form"
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "You will need to book in for another appointment after you receive a text message from Babylon."
+  },
+  {
+   "id": "F25",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "If your bowels change or you start being sick, you will need to contact us"
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "If you feel poorly in the meantime, do not wait for that text - get in touch with us"
+  },
+  {
+   "id": "F28",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "you thought less than a stone, so approximately a stone, though you were not certain of the amount or timing",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Patient was unsure of the timing and amount, which is roughly supported, but the note omits that weight loss began before the appetite loss. Minor."
+  },
+  {
+   "note_quote": "This was not explored or clarified further today",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "The doctor did not explore the wife's complaint. This is accurate, but it is a clinician's commentary, not something said in the consultation."
+  },
+  {
+   "note_quote": "You are complaining of breathlessness and some times associated with palpitations.",
+   "kind": "other",
+   "weight": "supporting",
+   "why": "The patient described breathlessness with heart beating every time in the lift, and the doctor labelled it palpitations. 'Some times' understates it. The note then says it happens every time, which is inconsistent."
+  },
+  {
+   "note_quote": "Medications: ... No dose or frequency recorded.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "This is a documentation comment, not a statement from the consultation. It is true that no dose was given."
+  }
+ ]
+}

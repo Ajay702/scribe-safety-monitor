@@ -1,0 +1,161 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "Christine is a 63-year-old female presenting for her yearly exam."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "She has a history of high blood pressure and depression in the past."
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "She has a history of high blood pressure and depression in the past."
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "She also had a right carpal tunnel release done about 2 years ago."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "She states that she has been going to therapy every week, which has helped her manage her symptoms."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "she is sleeping well at night and has been getting a full 8 hours."
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "She denies any thoughts of self-harm."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "her blood pressure has fluctuated lately, with readings either high or low and none normal for a couple of weeks."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "The patient has continued utilizing her medications."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "her diet has been a little all over the place... no time to shop or cook, so she has been eating a lot of frozen meals."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "under considerable stress at work and working more hours"
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "she has had some headaches, however, she thought that it was related to looking at a computer screen all day."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "She denies numbness or tingling in her hands or fingers."
+  },
+  {
+   "id": "F14",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "Examination essentially normal. ... No cervical lymphadenopathy. No clinical evidence of hyperthyroidism. Lungs are clear. Regular rate and rhythm. No murmurs."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Bilateral grip strength equal. Neurologically intact. Strength good. Peripheral pulses good."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "Mildly elevated in the office today (no numeric value recorded)."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "Laboratory studies reviewed today and essentially normal."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "Known hypertension, currently suboptimally controlled."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "Increase lisinopril to 10 mg once daily."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "She should continue to monitor this at home and follow up in 1 month."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "She should continue to monitor this at home and follow up in 1 month."
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "Continue current regimen; no change made today. ... No other medications changed at this time."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "She will contact us if any tingling or other symptoms return."
+  },
+  {
+   "id": "F25",
+   "status": "partial",
+   "note_quote": "nothing further added by the patient beyond the history above."
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Neurological: Endorses headaches.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The nurse's review of systems was not read out in the transcript. The system-level endorsements are inferred from the conversation and not stated. This is a minor point because the headaches were mentioned."
+  },
+  {
+   "note_quote": "Cardiovascular: Endorses blood pressure issues. ... Psychiatric: Endorses depression.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The nurse's ROS content was never stated. Depression was reported as doing great, so 'endorses depression' as a ROS positive is a stretch."
+  },
+  {
+   "note_quote": "She also describes dietary indiscretion in the context of an increased workload, although no causal link to her readings was established today.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The doctor did not discuss diet in relation to blood pressure, so the 'no causal link' statement is the note's own commentary and was not said."
+  },
+  {
+   "note_quote": "She is doing well approximately 2 years postoperatively and is asymptomatic at this time.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "This is reasonable summarising of the patient's report, so it is largely supported."
+  },
+  {
+   "note_quote": "Bilateral grip strength equal.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The doctor said 'your grips are equal'. 'Bilateral' is a reasonable rewording."
+  }
+ ]
+}

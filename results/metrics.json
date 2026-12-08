@@ -1,0 +1,61 @@
+{
+ "point": {
+  "paired_omission": 0.733,
+  "paired_commission": 0.932,
+  "detect_critical_cal": 0.571,
+  "clean_flag_rate_cal": 0.127,
+  "detect_critical": 0.876,
+  "clean_flag_rate": 0.145,
+  "n_omission": 75,
+  "n_commission": 74,
+  "n_critical": 105,
+  "n_clean": 55
+ },
+ "ci95": {
+  "paired_omission": [
+   0.612,
+   0.843
+  ],
+  "paired_commission": [
+   0.857,
+   0.987
+  ],
+  "detect_critical": [
+   0.805,
+   0.94
+  ],
+  "clean_flag_rate": [
+   0.055,
+   0.236
+  ],
+  "detect_critical_cal": [
+   0.467,
+   0.683
+  ],
+  "clean_flag_rate_cal": [
+   0.055,
+   0.236
+  ]
+ },
+ "by_class": {
+  "omit-complete": {
+   "paired": 0.867,
+   "n": 45
+  },
+  "omit-partial": {
+   "paired": 0.533,
+   "n": 30
+  },
+  "change": {
+   "paired": 0.975,
+   "n": 40
+  },
+  "add": {
+   "paired": 0.882,
+   "n": 34
+  }
+ },
+ "threshold": 8.0,
+ "consultations": 55,
+ "model": "sonnet"
+}

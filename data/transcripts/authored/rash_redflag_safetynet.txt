@@ -1,0 +1,103 @@
+[doctor] Morning, come in, have a seat. Right, so what can I do for you today?
+
+[patient] Morning. Yeah, so I've got this rash. Come up on my, sort of, my arms and a bit on my tummy. Itching like mad, to be honest.
+
+[doctor] Okay. And how long's that been going on for?
+
+[patient] Erm, three days now? Maybe four. It sort of started Sunday I think, just a couple of little spots, and then it's just kind of spread.
+
+[doctor] Right, so a few days, getting a bit more widespread. And you said itchy - is it itchy all the time, or comes and goes?
+
+[patient] Pretty much all the time. Worse at night, definitely. I was up scratching half of last night, drove my wife mad.
+
+[doctor] I bet. And whereabouts exactly - you said arms and tummy. Anywhere else? Face, in your mouth, anything like that?
+
+[patient] No, not my face. Mostly the inside of my elbows, the forearms, and a patch on my belly. Bit on the back of my knees actually now you mention it.
+
+[doctor] Okay. And the spots themselves - can you describe them? Are they flat, raised, blistery, what do they look like?
+
+[patient] They're red, sort of raised, bumpy. A bit weepy in one or two spots where I've really gone at it. Dry and cracked round the edges I suppose. Some of them kind of run into each other.
+
+[doctor] Right. Do they come up and disappear within a few hours and move around at all? Or are they pretty much staying put?
+
+[patient] Erm. Staying put really, I think. They're just sort of... there. Same places, getting a bit bigger if anything.
+
+[doctor] Okay, that's helpful. Now - have you ever had anything like this before? Eczema as a kid, asthma, hay fever, anything like that?
+
+[patient] I had eczema when I was little, yeah. Behind my knees and that. Grew out of it mostly. I do get hay fever in the summer.
+
+[doctor] Right, so a bit of that atopic background. Anyone in the family with skin problems, eczema, that sort of thing?
+
+[patient] My mum had eczema I think. Yeah.
+
+[doctor] Okay. And have you changed anything recently? New soap, washing powder, new pet, new bedding, been anywhere different?
+
+[patient] Hmm. Not really. Oh - well, we did change the washing powder. The wife got one of the bio ones, was it a couple of weeks ago? Bit longer maybe. Could that be it?
+
+[doctor] It might be a factor, hard to say for certain - the timing's a bit out, that was a week or two before this came up. But your skin can flare for all sorts of reasons. Any new medications? Started anything new, even over the counter stuff, supplements?
+
+[patient] No, nothing new. I just take my, um... the blood pressure one. Ramipril, is it. Had that ages.
+
+[doctor] And how long's "ages" - months, years?
+
+[patient] Oh, years. Three, four years. Never had any bother with it.
+
+[doctor] Okay, good - so nothing new there. And no recent illness, sore throat, temperature, anything before the rash came up?
+
+[patient] No, I've felt fine in myself. Just the itching.
+
+[doctor] Good. Now this is an important one - do you feel generally unwell at all? Any fever, feeling hot and cold, feeling really wiped out?
+
+[patient] No. No, I feel alright otherwise. Just annoyed by the itch really.
+
+[doctor] Any swelling of your lips, your tongue, your face? Any wheeze, any difficulty breathing or swallowing?
+
+[patient] No, nothing like that.
+
+[doctor] Any blistering, any peeling of the skin, anything raw or weeping beyond what you've scratched?
+
+[patient] No. Just dry and scratched, and a bit weepy where I've broken the skin.
+
+[patient] My wife did make me do the glass test thing, with a tumbler. They went pale, so.
+
+[doctor] Right, good - so they fade when you press, that's the reassuring kind. Let's have a look then, if you can roll your sleeves up for me. And lift your shirt when you're ready.
+
+[patient] Sure.
+
+[doctor] Okay... yeah. So on the flexor surfaces here, inside of the elbows, you've got these red, inflamed patches, a bit of papules and some small areas that are weepy and excoriated where you've scratched. Skin's a touch cracked at the edges. Same pattern behind the knees, and a few patches on the abdomen. No real blistering, no pustules, no honey-coloured crusting - so it's not looking infected. Lips and mouth are fine, no swelling anywhere. Let me just feel under your arms and your neck... no swollen glands. You're not running a temperature, you look well.
+
+[patient] So what is it, doc?
+
+[doctor] So this looks like a flare of eczema - atopic dermatitis. The distribution, behind the knees, inside the elbows, that classic flexural pattern, with your history of childhood eczema and the hay fever - it all fits. The washing powder might have played a part, though honestly the timing doesn't quite line up, so I wouldn't pin it all on that - flares like this often just happen. The main thing is it's not an infection, and there's nothing here that worries me about anything more serious.
+
+[patient] Oh right. Okay, that's a relief. So what do I do about it?
+
+[doctor] Couple of things. It's worth going back to a non-bio washing powder anyway, and maybe rinse your clothes and bedding through, just in case. Avoid soap on the skin itself - I'll give you a soap substitute to wash with instead. Then for the dryness, a good greasy moisturiser, an emollient - I'll prescribe you a tub, put it on liberally, several times a day, doesn't matter how much.
+
+[patient] Okay.
+
+[doctor] And for the flare itself, the angry red itchy bits, you need a steroid cream. Now, the mild one's hydrocortisone - but these flexures are quite inflamed, so I'll step you up one, to a moderate one, clobetasone butyrate - the brand's Eumovate. I'm deliberately not going stronger than that, because the skin in the creases is thin and the folds make a steroid work harder, so a potent one there can thin the skin. Moderate is the right level for the flexures.
+
+[patient] Right, okay.
+
+[doctor] Once a day, a thin layer onto the red patches only, not the surrounding normal skin, and not on your face. For amount, think of a fingertip - a line of cream squeezed onto your fingertip end covers about both flat hands' worth of skin, so you don't need much. Use it for up to a couple of weeks then stop. I'll make sure there's enough in the tube and pop the instructions on the label.
+
+[patient] Once a day, just the red bits, fingertip's worth. Got it.
+
+[doctor] And the moisturiser everywhere else, as often as you like. Don't fuss too much about the order with the steroid - just don't smear them on at the exact same second over the same patch; leave a few minutes if you can, but it's not a strict rule. For the night-time itch, if it's stopping you sleeping you can take an antihistamine that makes you drowsy - chlorphenamine, Piriton, over the counter - just at bedtime. To be straight with you it's more for helping you sleep than for the itch itself, the moisturiser and the steroid will do the heavy lifting there.
+
+[patient] Fair enough, anything to get a night's sleep.
+
+[doctor] Now - the things to watch for. This should settle over the next one to two weeks with the cream and the moisturiser. But come back, or ring 111 if we're closed, if the skin starts to look infected - so it goes hot, more swollen, weepy with yellowy crusting, or it's spreading and getting more painful rather than better. Or if you start feeling unwell in yourself, a temperature or shivery. And the emergency one - if you ever got swelling of your lips, tongue or face, or trouble breathing, that's a 999, but that's not what this is, I just always say it.
+
+[patient] Okay. So basically if it looks infected or I feel rotten, come back. And the breathing thing's a 999.
+
+[doctor] That's it exactly. And even if none of that happens but it's just not budging after a couple of weeks, come back and we'll have another look - might need to rethink it or take a swab.
+
+[patient] Okay, that's clear. Thank you.
+
+[doctor] No problem. I'll send the two creams to your pharmacy now - the emollient and the Eumovate - and you can grab the Piriton over the counter if you want it. Any questions?
+
+[patient] No, I think that's everything. Cheers, doc.
+
+[doctor] Take care, and don't be shy about coming back if you're worried.

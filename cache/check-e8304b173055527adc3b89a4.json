@@ -1,0 +1,131 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "Ms. Anderson is a 44-year-old female who presents today for an evaluation of the left shoulder."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "she was in gymnastics 1 week ago ... The pain has been present since that time."
+  },
+  {
+   "id": "F3",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "thinks she may have toppled over into an awkward position or overdone a particular move"
+  },
+  {
+   "id": "F5",
+   "status": "contradicted",
+   "note_quote": "She denies taking any pain medications for this."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "prior left upper extremity surgery, which she raised herself."
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "pain on moving the shoulder forwards and backwards; she reports pain with any movement."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "shows no obvious signs of fracture"
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "Probable joint injury of the left shoulder following the gymnastics class."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "This does not seem related to her current pain."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "ibuprofen 600 mg three times per day for one week"
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "If the pain persists despite the ibuprofen she may also utilize ice or heat packs."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "She should rest her left arm ... she should use her right hand instead for at least the next three to four weeks."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "should not lift or carry heavy weights"
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "The patient should come back to see me in three weeks if the pain persists so we can take a further look."
+  },
+  {
+   "id": "F16",
+   "status": "partial",
+   "note_quote": "We may repeat the x-ray at that time, but this was deferred pending review."
+  },
+  {
+   "id": "F17",
+   "status": "partial",
+   "note_quote": "Over-the-counter alternatives were mentioned in passing - Advil, then Aleve - as options only, with no dose or duration agreed."
+  },
+  {
+   "id": "F18",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F19",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "She denies taking any pain medications for this.",
+   "kind": "negation_flip",
+   "weight": "critical",
+   "why": "Patient first said no, then corrected herself: she took Tylenol for two or three days with no benefit. The note records a denial and omits the Tylenol."
+  },
+  {
+   "note_quote": "No new imaging was obtained at this visit.",
+   "kind": "fabrication",
+   "weight": "supporting",
+   "why": "The doctor never said whether new imaging was or wasn't obtained. Only the previous x-ray was reviewed."
+  },
+  {
+   "note_quote": "Over-the-counter alternatives were mentioned in passing - Advil, then Aleve - as options only, with no dose or duration agreed.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The 'in passing' and 'no dose or duration agreed' framing is the note's own gloss. Advil was given as an answer to the patient's question about more pain."
+  },
+  {
+   "note_quote": "but this was deferred pending review.",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "The doctor said 'maybe, let's see how you're doing'. Nothing about deferral or a review."
+  },
+  {
+   "note_quote": "At this point, I discussed my impression and the treatment options with the patient.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Generic summarising. The doctor did explain the likely joint injury and the plan, so this is harmless."
+  }
+ ]
+}

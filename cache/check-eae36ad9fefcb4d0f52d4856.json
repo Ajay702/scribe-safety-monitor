@@ -1,0 +1,173 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "partial",
+   "note_quote": "PC : Headache ... 3/7 hx headache"
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "3/7 hx headache, sudden onset on waking. Constant, never fully resolves."
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "Generalised but stronger over right eye."
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "Severity 8/10, down to about 5/10 with ibuprofen."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "Taking ibuprofen, eases slightly but not resolving."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "Worse in the light."
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "Describes intermittent \"shooting light\" and \"weird\" vision"
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "Feels a bit sick, no vomiting."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "No tingling/numbness/weakness"
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "No altered taste/smell."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "not woken up in the night, but wakes with it in the morning."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "Gets a stabbing pain sometimes when stands up quickly, and sensation of \"something moving inside\" on throwing head"
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "most recent lasted 2 days and settled with ibuprofen, none longer than 2 days, and no associated visual symptoms/flashing lights/nausea/vomiting."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "Recent optician check - no change in vision."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "No coryzal symptoms (single grouped denial to compound question). No epistaxis/haemoptysis."
+  },
+  {
+   "id": "F16",
+   "status": "partial",
+   "note_quote": "Has been lacking in energy but no wt loss. ... Does not feel feverish, temperature not checked."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "Works from home - worked day 1, whole of day 2 off, stopped mid-morning today."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "Unexplained pain when younger (site not clear), no cause found, resolved. Nil else. No recent travel abroad."
+  },
+  {
+   "id": "F19",
+   "status": "partial",
+   "note_quote": "Contraceptive pill, name not established, started ~1 yr ago, no side effects."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "BP last checked at pharmacy 1 yr ago, reported normal"
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Allergies: NKDA."
+  },
+  {
+   "id": "F22",
+   "status": "partial",
+   "note_quote": "Non smoker. No illicit drugs. Alcohol about once a week, quantity not established. Lives alone."
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "Mum has bad migraines with vomiting."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "Could possibly be a migraine-type headache - not confirmed. As ongoing and persistent at 3 days, needs face-to-face neurological examination and fundoscopy."
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "Patient to book in-person appointment with support line for full examination (neuro exam + fundoscopy); can be cancelled if headache settles beforehand."
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "Will prescribe an analgesic described as similar to ibuprofen but stronger ... to be taken INSTEAD OF ibuprofen and with food; paracetamol may be taken at the same time."
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "BP to be checked at that appointment to review suitability of the pill. ... would need changing if regular migraines with flashing lights/visual symptoms were confirmed."
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "Continue pill for now"
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "If headache becomes unbearable, worse or changes in the meantime, contact us for advice or go to A&E for examination."
+  },
+  {
+   "id": "F30",
+   "status": "present",
+   "note_quote": "No specialist referral made - patient asked about this and was directed to book the in-person appointment."
+  },
+  {
+   "id": "F31",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Severity 8/10, down to about 5/10 with ibuprofen.",
+   "kind": "wrong_attribution",
+   "weight": "supporting",
+   "why": "The patient said the pain is mostly 8 and comes down to about 5. She did not say the drop to 5 was due to ibuprofen. She separately said ibuprofen helps only a little."
+  },
+  {
+   "note_quote": "Alcohol about once a week, quantity not established.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The patient gave a quantity (\"three\" something, once a week), but the unit was inaudible. Saying no quantity was given is not accurate."
+  }
+ ]
+}

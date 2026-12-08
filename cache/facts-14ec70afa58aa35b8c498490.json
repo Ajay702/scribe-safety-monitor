@@ -1,0 +1,179 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "63-year-old female presenting for routine yearly exam",
+   "section": "history",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F2",
+   "text": "History of hypertension",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F3",
+   "text": "History of depression",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F4",
+   "text": "Carpal tunnel release on right wrist about two years ago",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F5",
+   "text": "Depression doing great; taking medication prescribed last visit and attending therapy every week, which helps",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F6",
+   "text": "Sleeping a full eight hours a night",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F7",
+   "text": "No thoughts of self-harm",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F8",
+   "text": "Home blood pressure readings up and down for the past couple of weeks; no normal reading in that time, either high or low, not staying stable",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F9",
+   "text": "Taking blood pressure medication as prescribed",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F10",
+   "text": "Diet all over the place; eating a lot of frozen meals due to work stress and longer hours, no time to grocery shop or cook",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F11",
+   "text": "Stressed with work, putting in more hours",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F12",
+   "text": "Some headaches, patient attributes them to looking at a computer screen all day",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F13",
+   "text": "Right carpal tunnel release doing well; no numbness or tingling in hands or fingers",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F14",
+   "text": "Swelling was asked about; patient did not report any",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F15",
+   "text": "Exam essentially normal: lungs clear, no cervical adenopathy, no thyroid enlargement/hyperthyroidism, heart regular without murmurs",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F16",
+   "text": "Grips equal, neurologically intact, strength good, pulses good",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F17",
+   "text": "Office blood pressure today a little elevated",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "Labs essentially normal",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "Assessment: hypertension persists, not at goal",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "Increase lisinopril to 10 mg once daily",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "Patient to check blood pressure at home",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F22",
+   "text": "Follow-up visit in one month to reassess blood pressure",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "Depression doing well; no change to depression medication or any other medications",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F24",
+   "text": "Carpal tunnel doing well; patient to let clinician know if tingling, changes or return of symptoms",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F25",
+   "text": "Patient had no other concerns to add",
+   "section": "other",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  }
+ ]
+}

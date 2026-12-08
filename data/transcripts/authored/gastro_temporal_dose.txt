@@ -1,0 +1,133 @@
+[doctor] Morning, come on in, have a seat. So what's been going on?
+
+[patient] Morning. Yeah, sorry, I've just been awful with my tummy. Diarrhoea and a bit of being sick. It's just knocked me for six really.
+
+[doctor] Sorry to hear that. How long's this been going on for now?
+
+[patient] Erm... so it started, let me think... it's three days now. Yeah, three days. It came on Sunday evening and it's been Sunday, Monday, today's Wednesday so... three days.
+
+[doctor] Okay, three days. And which came first, the diarrhoea or the vomiting?
+
+[patient] The being sick first, that was the Sunday night, couldn't keep anything down. Then the diarrhoea kind of took over from the Monday. The sick has actually settled a bit now, it's mainly the other end if I'm honest.
+
+[doctor] Right. So how many times are you opening your bowels in a day, roughly?
+
+[patient] Oh gosh. Yesterday it must have been, I dunno, seven, eight times? Watery. Today's been a bit less, maybe five so far.
+
+[doctor] And the stools themselves - is it just watery, or have you noticed any blood or any mucus, anything black or tar-like?
+
+[patient] No, no blood. Just water really, sorry to be graphic. No black or anything like that.
+
+[doctor] No, that's exactly what I need to know. And the vomiting - how many times were you actually sick?
+
+[patient] Sunday night it was a few times, maybe three or four. Yesterday once. Today not at all, just a bit queasy.
+
+[doctor] Okay, that's reassuring it's settling. Any blood in the vomit, anything that looked like coffee grounds?
+
+[patient] No, nothing like that.
+
+[doctor] Have you had any tummy pain with it?
+
+[patient] A bit of crampy stuff, comes and goes, mainly before I need to dash to the loo. Then it eases off after. It's not like a constant bad pain.
+
+[doctor] That crampy, comes-and-goes pattern is pretty typical. Have you had any fevers, felt hot and shivery?
+
+[patient] I felt a bit hot on Monday, bit sweaty overnight. I didn't take my temperature. I feel alright temperature-wise today.
+
+[doctor] Okay. And have you been able to keep any fluids down? Drinking-wise, how are you doing?
+
+[patient] I've been sipping water, bit of squash. I had a cup of tea this morning and that stayed down. I'm just not really fancying food.
+
+[doctor] That's fine, the fluids are the important bit. Are you weeing normally, or has that dropped off?
+
+[patient] It's a bit less I think. And darker, sort of stronger looking. I noticed that this morning.
+
+[doctor] Okay. Any dizziness when you stand up, feeling lightheaded?
+
+[patient] A little bit yesterday when I got up too quick. Today's been better.
+
+[doctor] Right. Has anyone else at home been unwell, or have you eaten anything that you reckon might have set it off?
+
+[patient] My partner had a dodgy tummy last week actually, just a day of it though. And we did have a takeaway Saturday but he ate the same and he's fine, so I dunno.
+
+[doctor] Could be either, honestly - that short-lived thing in your partner does point towards a bug going round. Any recent travel abroad?
+
+[patient] No, nothing. Been here the whole time.
+
+[doctor] Okay. Now let me just check - what medications are you on normally?
+
+[patient] I take ramipril for my blood pressure. And metformin, I'm type 2 diabetic. That's the main ones.
+
+[doctor] And what dose of metformin, do you know?
+
+[patient] It's the 500 milligram ones, I take one in the morning and one at night. So twice a day.
+
+[doctor] Five hundred twice a day, good. Now, this is actually important with the D and V - have you been taking the ramipril and the metformin as normal over the last three days?
+
+[patient] I've been taking them, yeah. Should I not?
+
+[doctor] So when you've got significant diarrhoea and vomiting and you're not drinking much, those two are worth pausing for a few days. The ramipril and the metformin can both cause problems if you get dehydrated - it's what we call sick day rules. I'd hold both of them until you're eating and drinking normally again, then just restart them.
+
+[patient] Oh, right, I had no idea. So stop both for now?
+
+[doctor] Stop both for now, and once you're back to normal with food and fluids, which hopefully is a day or two, restart them as usual. Your sugars might run a bit higher off the metformin for a couple of days, that's expected and it's safer than the alternative. Are you on insulin or anything else for the diabetes?
+
+[patient] No, just the metformin.
+
+[doctor] Good. Any other tablets, anything over the counter, painkillers?
+
+[patient] Just paracetamol now and then. I took some loperamide my partner had, the diarrhoea ones, a couple yesterday.
+
+[doctor] Okay. Loperamide's generally fine for short-term in adults if there's no blood and no high fever, which fits you. I wouldn't go mad with it but the odd one to get you through is alright. Let me have a quick examination, if that's okay. Pop yourself on the couch.
+
+[patient] Sure.
+
+[doctor] I'm just going to feel your tummy. Let me know if anything's tender. ... Any pain there? ... There?
+
+[patient] No, that's alright. Maybe a tiny bit low down but nothing bad.
+
+[doctor] Okay, soft, no guarding, bowel sounds are quite active which is what I'd expect. Tummy's fine. Let me check your blood pressure and pulse. ... So your blood pressure's 118 over 76 lying down, and your pulse is 88. Let me just get you to stand for me. ... And standing it's 110 over 74, pulse 92. That's a small drop but nothing dramatic. Your mouth's a little dry but your eyes aren't sunken, capillary refill's normal. Temperature's 37.2, so no fever now.
+
+[patient] So is it bad?
+
+[doctor] No, honestly you're holding up reasonably well. You're a little bit dehydrated but you're not severely so, and the fact the vomiting's settling and you're keeping tea and water down is all good. This looks like a viral gastroenteritis, a tummy bug, especially given your partner had something similar. I don't think you need any antibiotics - they don't help with this and can actually make the diarrhoea worse.
+
+[patient] Okay, that's a relief.
+
+[doctor] The main thing now is fluids. I want you drinking little and often - small sips frequently is better than gulping a big glass and bringing it back up. I'd get some rehydration sachets from the pharmacy, the Dioralyte ones, and have those alongside water. They replace the salts you're losing.
+
+[patient] Right, I'll grab some.
+
+[doctor] Food-wise, don't force it. When you fancy it, go for bland stuff - toast, plain rice, bananas, that sort of thing. Avoid the very fatty or spicy stuff for a few days and go easy on dairy and alcohol while your gut recovers.
+
+[patient] Okay.
+
+[doctor] Now the antiemetic - do you want something for the nausea? I can give you something but honestly as the sickness has nearly settled I'd lean towards not, and just see how you go. If it flares up we can sort it.
+
+[patient] No, I think I'm okay on that front now, it's really the diarrhoea that's the issue.
+
+[doctor] That's reasonable. The diarrhoea from a bug like this usually settles within five to seven days, sometimes a touch longer, so don't be alarmed if it grumbles on a bit. Just keep the fluids up.
+
+[patient] Right.
+
+[doctor] Now, the important bit - I want you to keep an eye out for some things and get back in touch if they happen. So, this is the safety-netting. If you can't keep any fluids down at all, if you start passing much less urine or none for, say, eight hours or more, if you feel really dizzy or your heart's racing, that's a sign you're getting properly dehydrated and I'd want to see you - or call 111 if we're closed.
+
+[patient] Okay.
+
+[doctor] Also if you see any blood in the diarrhoea, if you get a high fever and shakes, if the tummy pain becomes severe and constant rather than the crampy coming and going, or if it's just not improving at all after another four or five days - come back. And given you're diabetic, if you feel very unwell, drowsy, breathing fast, that sort of thing, that needs urgent attention.
+
+[patient] Got it. And just to be clear - definitely stop the metformin and the ramipril?
+
+[doctor] Yes - hold both while you're like this, restart when you're eating and drinking normally, which should be in the next day or two. If you're still poorly and unsure in a few days, ring us and we'll advise. Does that all make sense?
+
+[patient] Yeah, that's really clear, thank you.
+
+[doctor] Do you want me to give you a leaflet on the sick day rules for your diabetes meds? It's handy to have it written down.
+
+[patient] Yeah, that'd be helpful actually.
+
+[doctor] I'll print that off for you. So just to recap - it's a viral tummy bug, fluids little and often, rehydration sachets, bland food when you fancy it, hold the metformin and ramipril until you're back to normal, no antibiotics needed, and come back or ring 111 if any of those warning signs crop up. Anything else you wanted to ask?
+
+[patient] No, I think that covers it. Thanks a lot.
+
+[doctor] No problem at all. Hope you feel better soon. Take care.

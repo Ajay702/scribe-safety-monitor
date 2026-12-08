@@ -1,0 +1,193 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "section": "history",
+   "source": "patient_reported",
+   "text": "54-year-old male referred by family doctor to neurosurgery for facial pain",
+   "weight": "supporting"
+  },
+  {
+   "id": "F2",
+   "section": "history",
+   "source": "patient_reported",
+   "text": "Stabbing, shooting pain in the right face over the right cheekbone area, sometimes with a hot sensation",
+   "weight": "critical"
+  },
+  {
+   "id": "F3",
+   "section": "history",
+   "source": "patient_reported",
+   "text": "Onset about 2-3 months ago, came on slowly",
+   "weight": "supporting"
+  },
+  {
+   "id": "F4",
+   "section": "history",
+   "source": "patient_reported",
+   "text": "Episodic pain; each episode lasts from a few minutes up to about an hour, usually a few minutes",
+   "weight": "critical"
+  },
+  {
+   "id": "F5",
+   "section": "history",
+   "source": "patient_reported",
+   "text": "Pain severity 10/10 at onset of an episode, like being stabbed with an ice pick, excruciating",
+   "weight": "critical"
+  },
+  {
+   "id": "F6",
+   "section": "history",
+   "source": "patient_reported",
+   "text": "Episodes come on suddenly; triggered at times by certain temperatures/cold or wind",
+   "weight": "critical"
+  },
+  {
+   "id": "F7",
+   "section": "history",
+   "source": "patient_reported",
+   "text": "Pain is right-sided only, none on the left side of the face",
+   "weight": "critical"
+  },
+  {
+   "id": "F8",
+   "section": "history",
+   "source": "patient_reported",
+   "text": "No numbness or tingling noticed in the face by patient",
+   "weight": "critical"
+  },
+  {
+   "id": "F9",
+   "section": "history",
+   "source": "patient_reported",
+   "text": "No facial weakness: smile symmetric, no eye weakness, vision unchanged",
+   "weight": "critical"
+  },
+  {
+   "id": "F10",
+   "section": "history",
+   "source": "patient_reported",
+   "text": "Tried ibuprofen/Motrin with no real benefit",
+   "weight": "supporting"
+  },
+  {
+   "id": "F11",
+   "section": "history",
+   "source": "patient_reported",
+   "text": "Tried Tiger Balm topically, did not help",
+   "weight": "supporting"
+  },
+  {
+   "id": "F12",
+   "section": "history",
+   "source": "patient_reported",
+   "text": "No history of multiple sclerosis or brain tumor",
+   "weight": "critical"
+  },
+  {
+   "id": "F13",
+   "section": "history",
+   "source": "patient_reported",
+   "text": "No history of migraines; occasional ordinary headaches relieved by Tylenol; this facial pain feels different",
+   "weight": "supporting"
+  },
+  {
+   "id": "F14",
+   "section": "exam",
+   "source": "clinician_observed",
+   "text": "Extraocular movements: follows finger in both directions normally",
+   "weight": "supporting"
+  },
+  {
+   "id": "F15",
+   "section": "exam",
+   "source": "clinician_observed",
+   "text": "Facial movement (showing teeth) symmetric",
+   "weight": "supporting"
+  },
+  {
+   "id": "F16",
+   "section": "exam",
+   "source": "clinician_observed",
+   "text": "Hearing intact bilaterally to finger rub",
+   "weight": "supporting"
+  },
+  {
+   "id": "F17",
+   "section": "exam",
+   "source": "clinician_observed",
+   "text": "Light touch with cotton: patient reports reduced sensation (numb) on right face, normal on left",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "section": "exam",
+   "source": "clinician_observed",
+   "text": "Pinprick: dull on right face, sharp on left (patient initially misspoke left then clarified right dull)",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "section": "results",
+   "source": "clinician_observed",
+   "text": "MRI reviewed: small blood vessel abutting and possibly compressing the trigeminal nerve",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "text": "Suspected trigeminal neuralgia due to neurovascular compression of the trigeminal nerve (right side)",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "section": "plan",
+   "source": "clinician_decision",
+   "text": "First-line treatment is medication (gabapentin or Tegretol/carbamazepine) to reduce nerve excitability",
+   "weight": "supporting"
+  },
+  {
+   "id": "F22",
+   "section": "plan",
+   "source": "clinician_decision",
+   "text": "Start Tegretol (carbamazepine); dose not stated, dosing by trial and error; prescription to be sent to patient's pharmacy",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "section": "plan",
+   "source": "clinician_decision",
+   "text": "Counselled on Tegretol side effects: memory loss, tingling, imbalance, and serious skin reactions; patient understood",
+   "weight": "critical"
+  },
+  {
+   "id": "F24",
+   "section": "plan",
+   "source": "clinician_decision",
+   "text": "Genetic testing before/with Tegretol to check safety for skin reaction risk in patients of certain ancestry (wording unclear in transcript); patient agreed",
+   "weight": "critical"
+  },
+  {
+   "id": "F25",
+   "section": "plan",
+   "source": "clinician_decision",
+   "text": "Surgery (decompression of nerve from vessel) considered if medications are insufficient; not recommended now",
+   "weight": "critical"
+  },
+  {
+   "id": "F26",
+   "section": "plan",
+   "source": "clinician_decision",
+   "text": "Patient prefers to try Tegretol first and return if it does not work",
+   "weight": "supporting"
+  },
+  {
+   "id": "F27",
+   "section": "plan",
+   "source": "clinician_decision",
+   "text": "Follow-up in about 1 month to assess response to medication",
+   "weight": "critical"
+  }
+ ]
+}

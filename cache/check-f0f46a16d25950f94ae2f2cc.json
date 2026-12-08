@@ -1,0 +1,190 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "3-4 week history of burning discomfort behind the breastbone"
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "burning discomfort behind the breastbone, rising towards the throat"
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "occurring most evenings"
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "Worse after large meals and late evening meals"
+  },
+  {
+   "id": "F5",
+   "status": "partial",
+   "note_quote": "worse on lying flat and eased by sitting up/staying upright"
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "Associated acid/sour taste/regurgitation into mouth/throat, no actual vomiting"
+  },
+  {
+   "id": "F7",
+   "status": "partial",
+   "note_quote": "No relationship to exertion; symptoms food-related rather than effort-related."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "No radiation to arm, jaw or back."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "No breathlessness, sweating, clamminess or palpitations."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "OTC antacids e.g. Gaviscon partially relieve symptoms."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "No dysphagia/food sticking or catching."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "No unintentional weight loss; reports weight gain over past year."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "No vomiting, haematemesis or coffee-ground vomit."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "No melaena."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "Non-smoker."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "couple of glasses of wine most evenings, more at weekends; patient reports intake has crept up"
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "No regular medications apart from recent OTC antacids."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "NKDA."
+  },
+  {
+   "id": "F19",
+   "status": "contradicted",
+   "note_quote": "Abdomen soft, non-tender, no masses. ... Mild epigastric tenderness noted."
+  },
+  {
+   "id": "F20",
+   "status": "partial",
+   "note_quote": "Chest clear/auscultation normal. Pulse steady and normal. ... No other abnormal findings."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Clinical picture very typical of gastro-oesophageal reflux disease (GORD) - working diagnosis, with no current red flag features and symptoms not suggestive of exertional/cardiac chest pain."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "eat main meal earlier, leave approx. 3 hours before lying down, smaller portions"
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "reduce alcohol, lose weight, and raise head of bed"
+  },
+  {
+   "id": "F24",
+   "status": "partial",
+   "note_quote": "raise head of bed"
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "Continue OTC antacids as needed for symptom relief."
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "omeprazole 20mg once daily in the morning before food for 4-8 weeks, as test treatment"
+  },
+  {
+   "id": "F27",
+   "status": "partial",
+   "note_quote": "Review response with aim to step down/stop if settled."
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "Electronic prescription to be sent to pharmacy."
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "Follow-up in approx. 6 weeks, sooner if red flags or worsening symptoms."
+  },
+  {
+   "id": "F30",
+   "status": "present",
+   "note_quote": "return promptly if difficulty swallowing/food sticking, unintentional weight loss, persistent vomiting, black/tarry stools, vomiting blood or coffee-ground material - would consider urgent referral for endoscopy"
+  },
+  {
+   "id": "F31",
+   "status": "present",
+   "note_quote": "Separately advised crushing chest pain with breathlessness/sweating or radiation to arm/jaw is a 999 emergency."
+  },
+  {
+   "id": "F32",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Mild epigastric tenderness noted.",
+   "kind": "negation_flip",
+   "weight": "critical",
+   "why": "The doctor asked about tenderness and found none (soft, nothing felt); the note adds a mild epigastric tenderness finding and contradicts its own 'non-tender'."
+  },
+  {
+   "note_quote": "Somewhat overweight;",
+   "kind": "fabrication",
+   "weight": "supporting",
+   "why": "No weight, BMI or body habitus was stated. The patient said only that he or she had put on a bit of weight this last year."
+  },
+  {
+   "note_quote": "No other abnormal findings.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Follows the invented tenderness finding, so it is internally inconsistent."
+  },
+  {
+   "note_quote": "sooner if red flags or worsening symptoms",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "'Worsening symptoms' was not stated; the doctor said sooner if the warning signs occur. Minor embellishment."
+  }
+ ]
+}

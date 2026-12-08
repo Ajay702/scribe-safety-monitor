@@ -1,0 +1,41 @@
+[doctor] Morning, come in, have a seat. So this is your six-monthly medication review. You're on the furosemide for the fluid, and the two blood pressure tablets.
+[patient] That's right, yeah. The surgery rang and said I needed to come in about it all.
+[doctor] Lovely. How have you been keeping in yourself, generally?
+[patient] Not too bad. Bit puffed if I do the stairs quick, but otherwise alright.
+[doctor] The breathlessness - is that just on exertion, or do you ever get it lying flat in bed, or wake up in the night short of breath?
+[patient] No, nothing like that. Just if I rush up the stairs.
+[doctor] Okay, good. And I can see from the notes the furosemide goes back a few years - you had the swollen ankles and the breathlessness, and the heart scan back then showed the pump wasn't working quite as strongly as it should. So that's why you're on the water tablet, to keep the fluid off. Does that fit with what you remember?
+[patient] Yeah, that's it. They said the heart was a bit weak and the tablet stops the fluid building up.
+[doctor] That's right. And the ankles - any swelling there at the minute?
+[patient] They were bad over the summer, really bad, couldn't get me shoes on some days. But since the dose went up they've been a lot better.
+[doctor] Right, let me just check what you're on. Furosemide 40mg twice a day, ramipril 10mg in the morning, and amlodipine 5mg. That sound right?
+[patient] The water tablet's twice a day now, yeah. It used to be just the one in the morning but the doctor changed it... oh, must be a couple of months back.
+[doctor] Yes, I can see one of my colleagues increased it to 40 twice daily back in April when the ankles were bad. How are you finding two a day?
+[patient] Well, the only thing is I'm up and down to the loo all afternoon. If I take the second one too late I'm up half the night.
+[doctor] Yeah, that's the afternoon dose catching you out. Best to take the second one by about lunchtime, no later than two-ish, so it's worn off before bed. Are you taking it later than that?
+[patient] Sometimes about four, if I forget.
+[doctor] That'll do it. So let's sort that timing first - second dose no later than two o'clock. Now, have you been doing the home blood pressure readings?
+[patient] I have, I wrote them down. Here. The wife made me do it every morning for the week.
+[doctor] Brilliant, that's really helpful. So your mornings are averaging around 132 over 78. There's one a bit higher, 145 over 88, but that was the day you said you'd had a rough night. The rest are all sitting in the low 130s.
+[patient] Is that alright then?
+[doctor] That's fine, that's where we want you. So the pressure side of things is well controlled.
+[patient] Oh good. So do I need more tablets or...?
+[doctor] No, if anything it's the other way. Let me have a look at you. Pop your arm out. ... 128 over 76 sitting. Let me do it standing as well. ... 119 over 74. So it drops a touch when you stand - you're not getting any dizziness or light-headedness when you get up?
+[patient] No, no dizziness.
+[doctor] Good, no symptoms with it, but it's worth me keeping in mind - you're running fairly low standing, and between the water tablet and the two pressure tablets that's a fair bit of load. If you do start feeling woozy on standing, I'd want to know, because we might then look at easing back on one of the pressure ones rather than just the water tablet. But no symptoms today, so nothing to change there now. Let me listen to your chest and look at the ankles. ... Chest's clear, no crackles at the bases. ... And the ankles - just a tiny bit of puffiness, much better than you're describing from the summer. No real pitting.
+[patient] Like I say, they've settled right down since the second water tablet.
+[doctor] Right. So here's my thinking. Your fluid's much better controlled, the swelling's settled, chest is clear, and your pressure at home is sitting nicely. What I want to keep an eye on is whether you still need the full 40 twice a day now things have calmed down, because too much of it can dry you out and affect your kidneys.
+[patient] So you want to drop it?
+[doctor] Not today. I'd want to check your kidney function and your salts with a blood test first. The furosemide can knock your potassium and your kidney readings about, and I want those numbers in front of me before I decide. So for now, keep on the 40 twice a day, just fix the timing.
+[patient] Okay. And the blood pressure ones stay the same?
+[doctor] Yes, ramipril 10 and amlodipine 5 both stay exactly as they are - no change to those today. It's just the water tablet I'm thinking about, and only after the bloods.
+[patient] Right-o. When do I get the blood test done?
+[doctor] I'll do the form now. Book in with the healthcare assistant for about a week's time - no need to fast, it's just kidneys and salts, so any morning's fine. Give the BP diary another week too, so we've got both ready together. Once the bloods are back, if your kidneys and potassium are fine and the swelling's stayed away, then we'll talk about maybe bringing the furosemide back down to once a day. But that's a maybe, and that's after the bloods.
+[patient] And in the meantime if the ankles blow up again?
+[doctor] Good question. If the swelling comes back badly, or you find yourself getting really breathless, especially lying flat at night, or waking up gasping - I want you back, or ring 111 if it's out of hours. Sudden weight gain too, if you jump up a few pounds in a couple of days, that's fluid. Otherwise just book in as normal.
+[patient] Will do.
+[doctor] Right, you've done a really good job with that diary - keep it going till the bloods.
+[patient] The wife'll be pleased to hear that.
+[doctor] Ha, tell her thanks from me. So in short - nothing changes today, just the furosemide timing, bloods and diary in about a week, and we'll look at the water tablet dose once those are back. Any questions?
+[patient] No, I think I've got all that.
+[doctor] Lovely. I'll get that form printed for you. Take care.

@@ -1,0 +1,175 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "6/7 hx dysuria, pain when PUs"
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "Strong odour"
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "Central lower abdominal pain, not one-sided, 7/10, comes and goes"
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "Spots of blood in urine over the same 6/7"
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "No problem with actually passing urine... E&D normally"
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "Not feverish (denied twice) but temp never measured - no thermometer at home"
+  },
+  {
+   "id": "F8",
+   "status": "contradicted",
+   "note_quote": "Reports lower back pain and loin pain."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "No PHx of similar sx - first episode."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "No obvious trigger; exercise/dehydration/regular SI asked as one compound question, answered \"no\""
+  },
+  {
+   "id": "F11",
+   "status": "partial",
+   "note_quote": "No PV discharge."
+  },
+  {
+   "id": "F12",
+   "status": "partial",
+   "note_quote": "No recent change in BH."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "PMH: IBS. No other medical problems and no past surgery."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "Mebeverine 200mg TDS (drug name low-confidence on recording), continued unchanged."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "Allergy: CLINDAMYCIN."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "FH: Nil"
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "Lives with friends. Works as support worker."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "Non smoker. Drinks approx one glass of wine/week."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "Likely UTI - clinical impression only"
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "telephone/video, no physical examination performed... No urine dip/MSU/culture performed or sent; treating empirically"
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "3/7 course of antibiotics... Patient agreeable. Prescription sent electronically to her requested pharmacy (Knightsbridge Practice); advised to allow about an hour before collection and to start as soon as possible."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "no agent, dose or frequency specified in the consultation"
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "Advised fluids 2.5-3 litres/day."
+  },
+  {
+   "id": "F24",
+   "status": "partial",
+   "note_quote": "Self-care from the chemist, not prescribed: cranberry juice, alkalinising sachets"
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "a thermometer to monitor her temperature"
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "contact us if pain worsens or does not settle/fever or high temperature/back pain/any problems actually passing urine"
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "if recurrent episodes of similar symptoms occurs"
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "No routine follow-up call needed if she is better."
+  },
+  {
+   "id": "F29",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Reports lower back pain and loin pain.",
+   "kind": "negation_flip",
+   "weight": "critical",
+   "why": "Patient denied lower back pain and loin pain; the note reverses this."
+  },
+  {
+   "note_quote": "Direct question re kidney problems/previous urine infections not answered (patient replied with IBS hx) - not established either way.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Patient answered with IBS and said no medical problems; broadly reasonable but 'not established' is the note's own interpretation."
+  },
+  {
+   "note_quote": "Not feverish (denied twice)",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Fever denied several times, so this is essentially fine; minor."
+  },
+  {
+   "note_quote": "Mebeverine 200mg TDS (drug name low-confidence on recording), continued unchanged.",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "'Continued unchanged' was not discussed explicitly, though implied by regular use."
+  }
+ ]
+}

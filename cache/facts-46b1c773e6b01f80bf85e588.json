@@ -1,0 +1,249 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Daniel, 19-year-old, university student",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F2",
+   "text": "Sore throat for about 2 weeks, not shifting",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F3",
+   "text": "Throat worse on swallowing; very severe first week ('razor blades'), eased somewhat but persists",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F4",
+   "text": "Marked fatigue, worse than ever, started a few days after the sore throat; slept 11 hours at weekend and still unrefreshed",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F5",
+   "text": "Missed all lectures this week due to fatigue",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F6",
+   "text": "Felt feverish/hot on and off in first week or so, worse at night; temperature not measured; settled in last few days",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F7",
+   "text": "No cough, no runny nose/cold symptoms",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F8",
+   "text": "Neck lumpy and sore on both sides, including posterior neck",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F9",
+   "text": "No rash",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F10",
+   "text": "Dull ache in left upper abdomen under ribs for a couple of days, not severe",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F11",
+   "text": "No vomiting",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F12",
+   "text": "Appetite reduced but eating; drinking fine",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F13",
+   "text": "No jaundice (yellow eyes/skin) and no dark urine reported",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F14",
+   "text": "Has taken only paracetamol occasionally; no antibiotics from anywhere",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F15",
+   "text": "No known drug allergies",
+   "section": "allergy",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F16",
+   "text": "No past medical conditions; no regular medication; normally healthy",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F17",
+   "text": "Non-smoker; drinks a little alcohol at uni, none for last 2 weeks",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F18",
+   "text": "Plays five-a-side football and lifts weights",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "Throat exam: tonsils enlarged and red, no pus, white spots or exudate",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "Cervical lymphadenopathy bilateral, with prominent tender posterior cervical nodes both sides",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "Abdomen: tenderness left upper quadrant under ribs; spleen edge possibly palpable/slightly full, not dramatic",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F22",
+   "text": "No scleral jaundice on examination",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F23",
+   "text": "Working diagnosis: glandular fever (infectious mononucleosis, likely EBV); not certain, lingering viral throat remains possible",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F24",
+   "text": "Bloods requested today: full blood count, monospot and EBV antibodies; not yet done, results expected in about a couple of days; nothing confirmed yet",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F25",
+   "text": "Patient to attend clinic down the corridor for bloods straight after consultation; form printing",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F26",
+   "text": "No antibiotics: viral illness",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "Avoid amoxicillin/penicillin-family antibiotics due to risk of widespread rash if glandular fever; patient to tell other providers (out of hours, pharmacist); clinician to note it in record; patient understood",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "Avoid all contact sport and heavy lifting/hard gym for at least 3-4 weeks due to splenic rupture risk, then review; patient must stop five-a-side and lifting",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F29",
+   "text": "Supportive care: rest, plenty of fluids, paracetamol for throat and aches; ibuprofen also allowed with food if needed",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F30",
+   "text": "Expected course: sore throat and fevers settle over 1-2 weeks; fatigue may last several weeks to a couple of months; don't rush back to activities",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F31",
+   "text": "Safety net: sudden severe abdominal pain, especially left side or shoulder tip, with feeling faint or very unwell: call 999/A&E (possible splenic rupture)",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F32",
+   "text": "Safety net: unable to swallow saliva, drooling or difficulty breathing: be seen same day",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F33",
+   "text": "Safety net: yellowing of skin or eyes: contact the surgery",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F34",
+   "text": "Follow-up: clinician will review blood results and either bring patient in or phone to discuss",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F35",
+   "text": "Patient told glandular fever is mostly not dangerous but can cause weeks of fatigue; patient had no further questions and understood plan",
+   "section": "other",
+   "source": "clinician_decision",
+   "weight": "peripheral"
+  }
+ ]
+}

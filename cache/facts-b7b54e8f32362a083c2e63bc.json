@@ -1,0 +1,207 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Patient identified as Susan, DOB 40/02/1974 (as transcribed), address 30 Redbridge Street SW22 HZ (partly uncertain in transcript); in a private place for the consultation",
+   "section": "other",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F2",
+   "text": "Dysuria (pain on passing urine) for 6 days",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F3",
+   "text": "Very unpleasant urine smell",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F4",
+   "text": "Lower abdominal pain, central, 7/10 severity, intermittent (comes and goes)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F5",
+   "text": "Spots of blood in urine (visible haematuria) over the last 6 days",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F6",
+   "text": "Able to pass urine; eating and drinking normally",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F7",
+   "text": "No fever or feeling feverish; no thermometer at home",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F8",
+   "text": "No lower back pain and no loin pain",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F9",
+   "text": "No previous similar episodes",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F10",
+   "text": "No recent triggers: no heavy exercise, dehydration or regular sexual intercourse",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F11",
+   "text": "No vaginal discharge; regular periods",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F12",
+   "text": "No change in bowel habit and no weight loss",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F13",
+   "text": "PMH: IBS; no other medical problems, no surgery, no previous kidney problems or UTIs stated",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F14",
+   "text": "Medication: mebeverine 200 mg three times a day, taken regularly",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F15",
+   "text": "Allergy: clindamycin",
+   "section": "allergy",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F16",
+   "text": "No family history of medical problems",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  },
+  {
+   "id": "F17",
+   "text": "Lives with friends; works as a support worker",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F18",
+   "text": "Alcohol: one glass of wine a week; non-smoker",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F19",
+   "text": "Assessment: symptoms very suggestive of a urinary tract infection",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "Telephone/video consultation; no examination or urine test done; treating empirically without urine testing",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "Plan: 3-day course of antibiotics, patient agreed; prescription sent to her nominated pharmacy (Knightsbridge), advised to collect and start as soon as possible (allow about an hour)",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F22",
+   "text": "Antibiotic name and dose not stated in the consultation",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F23",
+   "text": "Advice: drink 2.5 to 3 litres of water a day",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F24",
+   "text": "Advice: cranberry juice may help; urine-alkalinising sachets from the chemist; clinician to put details in the notes",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F25",
+   "text": "Advice: buy a thermometer from the pharmacy and monitor temperature for fever",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F26",
+   "text": "Safety net: contact again if pain worsens or does not settle, lower back pain develops, high temperature, or problems passing urine",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "Safety net: if symptoms recur or become a recurrent problem, speak again for further discussion",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "No need to call after finishing antibiotics if symptoms have resolved; contact only if worse or not resolving",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F29",
+   "text": "Patient understood and plans to collect the medication at lunchtime",
+   "section": "plan",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  }
+ ]
+}

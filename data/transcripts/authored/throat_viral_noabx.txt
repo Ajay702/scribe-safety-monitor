@@ -1,0 +1,46 @@
+[doctor] Morning, come in, have a seat. So what can I do for you today?
+[patient] Morning. Yeah, sorry, it's probably nothing dramatic. I've had this sore throat for a few days now and it's just, it's really annoying me. I thought I'd best get it checked.
+[doctor] No, not a problem at all. So a sore throat - how many days are we talking?
+[patient] Um, it started, I want to say Thursday? So two, maybe three days. It came on gradually, I just felt a bit run down and then the throat sort of crept up.
+[doctor] Okay, two or three days, gradual onset. And how would you describe it - is it sore all the time, or mainly on swallowing?
+[patient] It's there most of the time, a bit scratchy, and yeah it's a bit worse when I swallow but I can still eat and drink fine. It's not agony or anything.
+[doctor] Good, so you're managing food and drink alright?
+[patient] Yeah, no problem. I had a normal breakfast.
+[doctor] Lovely. Any other symptoms come along with it? Cough, runny nose, that kind of thing?
+[patient] Yeah, actually, I've got a bit of a cough, it's a dry sort of cough, and my nose has been streaming, honestly. Loads of tissues. It's properly runny.
+[doctor] Okay, so a cough and a runny nose as well. That's helpful. Have you had a temperature at all, felt hot and shivery, sweaty at night?
+[patient] I felt a bit off on, I think Thursday night, a bit warm maybe, but I've not actually had a fever since. I took my temperature yesterday on one of those ear ones and it was normal. I feel alright in myself temperature-wise now.
+[doctor] Okay, so no fever currently, maybe felt a touch warm at the very start but nothing since. Any earache, any rash anywhere?
+[patient] No, no rash. Ears are fine.
+[patient] If anything it actually seems to be clearing up a bit the last day or so, the throat's not quite as raw. But the nose and cough are still going.
+[doctor] Right, okay, so a sense it might be easing slightly. Good. Have you been able to keep going, work and so on, or has it knocked you out?
+[patient] I've been at work, just feeling a bit rubbish. Nothing major.
+[doctor] And any difficulty breathing, any trouble swallowing your own saliva, drooling, anything like that?
+[patient] No, nothing like that. I can swallow fine, it's just sore.
+[doctor] Good. Are you normally fit and well? Any ongoing conditions, anything you see us about regularly?
+[patient] No, I'm pretty healthy generally. Nothing ongoing.
+[doctor] Any regular medications at all?
+[patient] No, nothing regular. I've just been taking the odd paracetamol when the throat's bad.
+[doctor] Okay. And any allergies to any medicines?
+[patient] No, none that I know of.
+[doctor] Great. Let me just have a quick look at you while you're here. Can you open wide for me and say ahh... that's it... and let me just have a feel of your neck, pop your chin down for me... okay, and the other side... lovely, you can relax. Let me just listen to your chest, big breaths in and out through your mouth... and the back... good.
+[patient] Is it bad?
+[doctor] No, honestly it's all very reassuring. So your throat is a little bit red, mildly inflamed, but your tonsils aren't swollen and crucially there's no pus or white spots on them. The glands in your neck aren't up or tender, and your chest is completely clear, no crackles or wheeze. So nothing nasty going on.
+[patient] Oh good. So what is it then? Last time I had something like this the GP gave me antibiotics, so I sort of assumed I'd need some again.
+[doctor] Yeah, I can understand why you'd think that. So when I put it all together - it's come on gradually, you've got a cough and a really runny nose, you've no fever now, and your throat's only mildly red with no pus and no tender glands - that's a textbook viral upper respiratory tract infection. A common cold, basically, with the throat as the loudest part of it.
+[patient] Right.
+[doctor] And the honest answer on antibiotics is they wouldn't help here. This is a virus, and antibiotics only work on bacteria. Taking them when you don't need them won't make you better any faster, and they can give you side effects like upset stomach and thrush, plus there's the bigger picture of resistance. So I'm not going to give you any today, and that's genuinely the right thing for this, not me trying to save a prescription.
+[patient] No, no, that makes sense. I just remembered getting them before and feeling better, so.
+[doctor] Yeah, and the tricky thing is these things tend to get better on their own anyway in that same timeframe, so it's easy to credit the antibiotics. But for this, the best thing is supporting yourself while your body sorts it out.
+[patient] Okay. So what should I actually do?
+[doctor] So, self-care really. Keep your fluids up, plenty of water, warm drinks if they're soothing. For the pain, take paracetamol regularly rather than just now and then - so up to one gram, two of the 500 tablets, four times a day if you need it, that'll help the soreness and any achiness. If paracetamol's not touching it you can add ibuprofen as well, with food. From the pharmacy you can get throat lozenges, the anaesthetic ones, or a medicated throat spray, those can be quite soothing. And an old-fashioned one that actually does help is gargling with warm salty water a few times a day.
+[patient] Salt water, okay. My nan used to swear by that.
+[doctor] She was right. Rest where you can, and it should settle over the next few days to a week. Most of these are gone within a week or so, though the cough can sometimes linger a bit longer than the rest, that's normal and not a worry on its own.
+[patient] Alright, that's reassuring.
+[doctor] Now, the bit I always say - I'm not expecting any of this, but I want you to know when to come back. So if you get significantly worse rather than better, if you spike a high fever, if you start struggling to swallow your own saliva or you're drooling, if you can't get fluids down at all, or if you get any difficulty breathing, then I want you seen - ring us, or out of hours, or A&E if it's breathing. And if it's just not settling at all after about a week, or you're worried at any point, come back and we'll take another look.
+[patient] Got it. Worse, can't swallow, can't breathe, or not gone in a week.
+[doctor] Perfect, that's exactly it. You've summed it up better than me.
+[patient] Brilliant. Thanks, I feel a bit daft coming now but.
+[doctor] Not at all, you weren't to know, and it's always worth checking a throat. Look after yourself, keep the fluids and paracetamol going, and come back if you need to.
+[patient] Will do. Thanks a lot. Bye.
+[doctor] Take care.

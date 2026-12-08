@@ -1,0 +1,151 @@
+Patient: Hello.
+Doctor: Hello, hi, how you doing?
+Patient: <UNSURE>Hi</UNSURE>. Good, thank you. How are you?
+Doctor: Fine thanks, yeah. I'm Joe, I'm one of the doctors at Babylon. Can i just confirm your name please?
+Patient: <UNIN/> you. Um, my name's Lizzy Irvine. Um.
+Patient: Twenty third of July, nineteen ninety five.
+Doctor: <UNSURE>Great</UNSURE>, thank you, Lizzy. Um, and are you, in a, confidential and comfortable space to talk?
+Patient: Yeah. <UNSURE>Especially</UNSURE> on a Friday. Comfortable.
+Doctor: <UNSURE>Great</UNSURE>. Um, how can I help?
+Patient: Yeah, just for the last couple of days, um, I've been, feeling, um, really sick in my, lower tummy.
+Patient: Um, and I've had a bit of a temperature, so feeling quite like hot and sweaty. And it's yeah, getting really uncomfortable.
+Doctor: OK, so you've been feeling, uh nauseous. Um, and you've had some, pain in your lower tummy? Or you say you've been feeling sick in your lower tummy?
+Patient: Yeah, it's more of an ache. So, like an ache in my lower tummy. And then I, I think <UNIN/> feeling hot and sweaty. So <INAUDIBLE_SPEECH/> think it's sickness, but, yeah, bit of an ache.
+Doctor: OK.
+Doctor: OK. <UNSURE>So a bit um</UNSURE>. Feeling, hot, sweaty, unwell, for three days. Uh, feeling sick, nausea, um, with an ache in your lower tummy. Any actual vomiting?
+Patient: Um, so yeah, no just nauseous, no vomiting yet, luckily. And it's only been for a couple of days, but yeah.
+Doctor: Two days yeah. OK. Um, and uh, any problems with your waterworks or diarrhoea?
+Patient: No, so I'm, I'm going <INAUDIBLE_SPEECH/>, I'm going to the loo a little bit more often than usual. Um, <UNIN/>, I drink lots of water, but it does feel like more often.
+Doctor: <UNIN/> <UNSURE>about</UNSURE>.
+Patient: Um.
+Patient: Yeah, like nothing, nothing too out of the ordinary. Um, and I was, I was a little bit like um, uh, I don't know constipated I guess, <UNSURE>uh</UNSURE>.
+Patient: About a week ago, but I'm OK now.
+Doctor: OK. So <UNSURE>you've</UNSURE>, bit constipated a week ago. Uh <UNIN/>, things uh.
+Doctor: You're having regular bowel motions now. You said you had a, bit of, diarrhoea, <UNSURE>or</UNSURE> a bit of watery, did you say?
+Patient: No, it was more like I was just, a little bit bunged up, and then, about a week ago that kinda cleared, and I'm <UNSURE>a</UNSURE>, normal now.
+Doctor: OK. And, you say you're going, you're drinking lots of water. You're going to the toilet more frequently, for a wee, is that?
+Patient: Yes, yeah I'd say so. I, I tend to drink a lot of water anyway but, I feel like I'm going to the toilet, more.
+Doctor: Hmm. Any pain when you pass urine?
+Patient: Um, no, no pain.
+Doctor: No stinging?
+Patient: Uh, no. Just <UNIN/>, it seems, normal yeah.
+Doctor: OK, and um, and sort of no foul smelling urine, or anything like that?
+Patient: Um, no, nothing, nothing I can think of, no.
+Doctor: <UNSURE>You</UNSURE> having, <UNSURE>you're</UNSURE> saying you, you're going a bit more frequently. <UNSURE>And</UNSURE> <UNIN/> are you having to go with urgency, to the toilet, for a wee?
+Patient: No, there's no urgency. Um, yeah, no pain or urgency.
+Patient: Just, yeah, peeing quite frequently, but it's all seeming normal. Yeah, I probably wouldn't have, thought of, it being, linked but, yeah.
+Doctor: OK.
+Doctor: All right so you're. Um, so the main symptom is feeling sick, uh with this. Uh, and you've been feeling bunged up, and this <UNIN/> <UNSURE>this</UNSURE> sort of, pain in your tummy.
+Doctor: Just to ask a few more question about the pain in your tummy. Is it, how would you describe the pain?
+Patient: Um, it's.
+Patient: Yeah, it's like below my belly button. Um, it's, it's aching. Um, it does make me feel nauseous. Um.
+Patient: Yeah, so it's kinda more like a, I guess like an, an, a, a dull ache. Um, just below the belly button, kind of, yeah, here.
+Doctor: Um, and it's, it, is it constant? Or is it coming and going?
+Patient: Um, it's, yeah it's, feeling pretty constant, over the last couple of day.
+Patient: <UNSURE>It</UNSURE>.
+Doctor: Um, and just need to ask a few questions about, uh, your periods and stuff. Uh, any chance you could be pregnant at the moment?
+Patient: Um.
+Patient: Ooh, I don't know.
+Doctor: <INAUDIBLE_SPEECH/>
+Patient: Um, probably not, I don't think so. I'm very <UNSURE>careful</UNSURE>.
+Doctor: <INAUDIBLE_SPEECH/> sexually active at the moment?
+Patient: Yes, yeah.
+Doctor: And, um, <UNIN/>.
+Patient: You mentioned about periods. I did notice a bit of, um.
+Patient: I don't know it's like <UNIN/>, not necessarily like spotting, but in like, in my, my pee is like a little, I suppose. I think I thought it was my period, it's like a little bit, pink.
+Doctor: In your pee, did you say? Your, so your pee is slightly red? Or slightly pink?
+Patient: <INAUDIBLE_SPEECH/>
+Patient: But I am kind of like due, <UNIN/> on my, didn't know if that was like, yeah, a part of it.
+Doctor: OK. So, when was your last menstrual period?
+Patient: Um, around a month ago, yeah, three and a, three and a bit weeks ago.
+Doctor: Ah, OK. Um, so it's three <UNIN/>.
+Doctor: And, uh, did you say? So you're sexually active, you're using contraception? <UNSURE>And what</UNSURE>?
+Patient: Mm-hmm, yeah. I've got the arm, the implants.
+Doctor: Um.
+Doctor: And.
+Doctor: Uh, <UNIN/>, one sexual partner? Um, a regular, regular boyfriend or?
+Patient: <UNSURE>Yeah</UNSURE>.
+Patient: <UNSURE>Yep</UNSURE>.
+Doctor: Um.
+Doctor: <INAUDIBLE_SPEECH/> , to go back to your symptom of, uh, constipation. Can I just clarify, when was the last time you had a bowel motion?
+Patient: Uh, yesterday.
+Doctor: OK, and, uh, do you feel like, you, are still quite bunged up at the moment?
+Patient: Uh, no it seems to have cleared up. So I was, about a week ago, but I'm OK, OK now, the last few days.
+Patient: Yeah, I <INAUDIBLE_SPEECH/> K.
+Doctor: OK, all right. So you, just to sort of confirm your symptoms. Um, you're feeling sort of sick, nauseous, with tummy pain, which is fairly constant.
+Doctor: Um, how, <UNIN/>, did the tummy pain come on suddenly or gradually?
+Patient: Um, it's only been for the last two days. Um, so I guess yeah, quite recently.
+Doctor: <UNSURE>OK</UNSURE>.
+Doctor: So it's, it's come on gradually, has it?
+Patient: <UNSURE>Yeah</UNSURE>.
+Doctor: Not a sudden onset?
+Doctor: OK, and uh, your last menstrual period was just three and a bit weeks ago. Um, <UNIN/>and you, but you say you've had some <UNIN/>. A little bit of spotting, possibly before um, in-between periods, or recently.
+Patient: Yeah, <UNSURE>and</UNSURE> the last kind of week or so, yeah, the last couple of days really.
+Patient: But, because I was due on.
+Patient: Yeah, I, I think. Yeah, just the last couple of days.
+Doctor: OK, <UNSURE>and</UNSURE>, but you're expecting your period soon?
+Patient: Yes, yeah.
+Doctor: Sure. Um. OK, and just to <UNIN/> ask a few <UNSURE>questions</UNSURE>. Are you, uh, do you have any other medical, uh, problems? Um, <UNSURE>that</UNSURE> I need to be aware of?
+Patient: <UNSURE>Uh</UNSURE>.
+Doctor: Don't <INAUDIBLE_SPEECH/>.
+Patient: I'm um, allergic <UNSURE>to Amoxicillin</UNSURE>.
+Doctor: Allergic to Amoxicillin. Um, but no other medical problems, <UNSURE>that you</UNSURE>?
+Patient: No, not that I'm aware of.
+Doctor: Any drug allergies? <UNSURE>Ohh</UNSURE>, you mentioned Amoxicillin, but anything else?
+Patient: No, that's it.
+Doctor: Um, and, do you take any medications at the moment?
+Patient: Um, no, no medications, but I'm on the implants. I think it's called um, Implanon.
+Doctor: <UNSURE>Implanon</UNSURE>, yeah sure. OK. Uh, do you smoke?
+Patient: Or something.
+Patient: No.
+Doctor: OK, and uh, do you live with, uh, alone? With your partner?
+Patient: With my boyfriend.
+Doctor: With your boyfriend. And, um, any other medical, uh sorry, any, uh, <UNSURE>diseases</UNSURE> run in your, run in your family?
+Patient: Um.
+Patient: Not any <UNSURE>that</UNSURE>.
+Patient: Spring to mind in my immediate family. Um, my brother is a type one diabetic.
+Doctor: Sure.
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: <UNIN/> great so, um, is there anything that you're particularly concerned about with, um, this <UNIN/> nausea, and uh, the constipation?
+Patient: Um, I don't know it just a really, like <UNIN/> really horrible ache. Um.
+Patient: And I'm nauseous, hot, sweaty, feeling, I'm not really sure.
+Doctor: <UNSURE>Mmm</UNSURE>.
+Patient: I, yeah, why it's happening, um. <INAUDIBLE_SPEECH/> the last couple of days, that's probably all that's.
+Doctor: <INAUDIBLE_SPEECH/> yeah.
+Doctor: <UNSURE>Any</UNSURE>.
+Patient: Yeah, it's getting <UNSURE>uncomfortable</UNSURE>.
+Doctor: Yeah. Anything that you'd hoped, particularly, to get out of having this consultation?
+Patient: Anything <UNIN/>, sorry?
+Doctor: <UNIN/> was there anything that you'd hoped to, get out of having this specific consultation? Other than a diagnosis, and getting better, and, you know, being on the right track to, to, feeling better?
+Patient: Yeah, I know that's kind of, I just wanna, um, get back <UNIN/>.
+Doctor: Get <UNIN/> to normal, yeah.
+Patient: <UNIN/> but a bit more <UNIN/>.
+Doctor: Yeah, <UNSURE>sure</UNSURE>, sure. OK, um, so, and then finally. I, I didn't ask you, do you have any discharge, or anything like that, from down below?
+Patient: Uh, no, no, no discharge.
+Doctor: No discharge. OK.
+Doctor: All right. So, um, I <UNIN/>, I, I think, uh.
+Doctor: This could be a few different things. It could just be simple constipation. Uh, you mentioned that you were bunged up, but you did go yesterday. So it's, um, and your, your bowel habits, that you've been going regularly.
+Doctor: Uh, but you did mention that you were bunged up. Um, but there could be a few other things going on.
+Doctor: I would quite like to, uh, see you to do some further, to do an examination, and to do some, some tests as well.
+Doctor: Um, we need to definitely rule out pregnancy, with you. And possibly, um, do some other examinations or, or <UNIN/> further tests. So, would you be happy to actually see a GP face-to-face, um, soon?
+Doctor: Today, ideally.
+Patient: <INAUDIBLE_SPEECH/>
+Patient: Yes, yeah.
+Doctor: Yeah?
+Patient: Sure, I can make time.
+Doctor: Are you, and you're feeling hot, hot and, sweaty. Have you been feeling, um, light-headed at all? Or like you're going to faint?
+Patient: <INAUDIBLE_SPEECH/>
+Patient: No, no, not like I'm gonna faint.
+Doctor: OK. Right well, we're just sort of, <UNSURE>timing out</UNSURE>, running out of time a little bit. But, um, I'd really like to see you, uh, <UNIN/> for some more, uh, examination, investigations.
+Doctor: If in the meantime <UNIN/> um, between now and, and me, sort or a GP seeing you, you feel worse in any way, you get light-headed.
+Doctor: Um, you, uh, uh you have, you develop any symptoms which are concerning to you. Um, then I think <UNSURE>you should</UNSURE> take them quite seriously, and, and see somebody more urgently if possible.
+Doctor: Um, OK. Is that, uh, <UNIN/>, was there anything else that you wanna talk about right now? I'm glad we got the ball rolling with this, and uh, we can <UNIN/>, um, sort of see you again, to take this a little bit further.
+Patient: <UNSURE>Mm-hmm</UNSURE>.
+Doctor: OK.
+Patient: Yeah, thank you, really appreciate that.
+Doctor: OK.
+Doctor: All right. Thanks for your time.
+Patient: <INAUDIBLE_SPEECH/>
+Doctor: OK.
+Patient: <UNIN/> cheers, <UNSURE>bye</UNSURE>.
+Doctor: Thanks, bye.

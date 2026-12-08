@@ -1,0 +1,199 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "she slipped on the stairs while doing laundry. She states she tried to catch herself with her arms outstretched."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "The patient reports an immediate onset of pain and swelling in her right wrist."
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "The patient sustained this injury yesterday morning"
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "She denies any previous injuries to her right arm."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "The patient rates her pain level as a 9/10."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "She has been icing and wrapping her right wrist with an ACE wrap of her own accord. The patient has also been taking her own over-the-counter ibuprofen, which provides some relief."
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "She denies any radiation of the pain, which is localised along the wrist."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "a little tingling in her right hand, which she is unable to distinguish from the swelling; she can still feel her fingers"
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "aggravated by movement ... resting her arm straight on a pillow at about desk height alleviates some of her pain"
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "The patient has a 2-week vacation planned in 1 month."
+  },
+  {
+   "id": "F11",
+   "status": "partial",
+   "note_quote": "NECK: No adenopathy. No thyromegaly. ... No carotid bruit."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "No murmurs, gallops or rubs heard during auscultation of the heart. ... Lungs clear to auscultation bilaterally."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "No bilateral lower extremity edema. ... Palpabale pulses to the bilateral lower extremities."
+  },
+  {
+   "id": "F14",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "Tenderness to palpation both medially and laterally. Pain on flexion and extension; ... Pain with radial deviation. Pain with wrist abduction and adduction."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "is able to make a partial fist"
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "The metacarpals are intact. Obvious swelling and bruising. Tenderness on palpation throughout. Bony crepitus felt, with evidence of a potential fracture."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "Elevated at 140/70 mmHg, attributed to pain."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "80 beats per minute, mildly elevated, also attributed to pain."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "Body Temperature: 97.2 degrees F. Afebrile."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Respiratory Rate: 20 breaths per minute."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "extra-articular and usually proximal to the radioulnar joint. Dorsal angulation of the distal fracture fragment is present ... An ulnar styloid fracture is present."
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "Right wrist Colles fracture."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "has been placed in a brace to the right arm and wrist ... wearing a brace for 6 weeks."
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "I have recommended that we proceed with a right wrist ORIF with screw fixation. ... as soon as possible to ensure adequate healing and to limit malformation of the wrist"
+  },
+  {
+   "id": "F26",
+   "status": "partial",
+   "note_quote": "this procedure will require her to be admitted to the hospital for an overnight stay."
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "I have prescribed the patient Ultram 50 mg every 6 hours to treat her pain."
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "A few weeks after surgery, the patient will initiate formal physical therapy ... I anticipate approximately 3 times per week."
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "she may have to postpone this, depending on whether physical therapy feel she can sustain her exercises independently while away, and that we will make that decision at her review."
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "The patient will follow up with me in 4 weeks for reassessment",
+   "kind": "temporal",
+   "weight": "critical",
+   "why": "Clinician said to come back in a month for a checkup; 4 weeks is a slight reinterpretation, roughly equivalent but not stated."
+  },
+  {
+   "note_quote": "Limited range of movement.",
+   "kind": "other",
+   "weight": "supporting",
+   "why": "Clinician did not state limited ROM overall; the patient reported pain and difficulty with movement, but it is a summarised finding."
+  },
+  {
+   "note_quote": "she is unable to flex the wrist without extreme pain",
+   "kind": "wrong_attribution",
+   "weight": "peripheral",
+   "why": "This was patient-reported during the exam; it is recorded as a finding, which is reasonable and low impact."
+  },
+  {
+   "note_quote": "no date has been arranged today",
+   "kind": "fabrication",
+   "weight": "supporting",
+   "why": "The transcript does not say whether a surgery date was arranged; the doctor only said as soon as possible."
+  },
+  {
+   "note_quote": "right wrist ORIF with screw fixation",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The doctor said surgery with screws; ORIF is a reasonable clinical summary of that."
+  },
+  {
+   "note_quote": "the patient will be managed conservatively",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The doctor said to treat conservatively at first, so this is supported."
+  },
+  {
+   "note_quote": "The patient also reports a little tingling in her right hand",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The patient said fingers, with the hand implied. The wording is a harmless generalisation."
+  },
+  {
+   "note_quote": "We also discussed that her postoperative course will include wearing a brace for 6 weeks.",
+   "kind": "temporal",
+   "weight": "peripheral",
+   "why": "The doctor described the brace being worn for 6 weeks, and the surgery sequence supports postoperative bracing, though the brace was also started today."
+  }
+ ]
+}

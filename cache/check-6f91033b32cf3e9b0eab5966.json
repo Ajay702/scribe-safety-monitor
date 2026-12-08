@@ -1,0 +1,155 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "The onset of his pain began 1 week ago after he was involved in a motor vehicle accident."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "he was hit from behind and his head and neck were thrown forward rapidly"
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "His pain level is rated at 7 out of 10."
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "The pain is not constant and has stayed the same overall; he finds that neck range of motion exacerbates his pain."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "He localizes his pain to the posterior aspect of his neck."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "When taking ibuprofen he states his pain improves to 5 out of 10."
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "has stayed the same overall; he finds that neck range of motion exacerbates his pain"
+  },
+  {
+   "id": "F8",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F9",
+   "status": "partial",
+   "note_quote": "he experienced a couple of headaches; his account of any more recent headaches was unclear."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "He denies any radiation of the pain to the upper back or shoulder."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "He denies any hearing problems or visual disturbances."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "Patient reports that he played football years ago without any neck issues."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "he did not present to the emergency room, citing the cost"
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "he does not recall having any swelling or bruising at the neck, although he notes he cannot see the back of his neck"
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "Positive pain to palpation of the soft tissues of the neck."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Shoulders and back are nontender to palpation."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "Positive pain with flexion, rotation, and lateral bending"
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "Severe pain with extension."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "Positive pain with flexion, rotation, and lateral bending"
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "lateral bending, with inability to touch ear to shoulder"
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "no evidence of any fractures or bony abnormalities"
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "Probable neck strain (whiplash)."
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "conservative treatment has been recommended"
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "He will begin taking Motrin 600 mg every 6 to 8 hours."
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "Flexeril 10 mg every 12 hours as needed was also provided"
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "He was advised to be mindful of how he moves his neck and to be conservative to avoid straining his neck."
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "obtain an MRI to make sure he is not suffering from a concussion, as the patient did not go to the emergency room"
+  },
+  {
+   "id": "F28",
+   "status": "partial",
+   "note_quote": "He will also be referred to either physical rehab or a chiropractor pending his MRI results"
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "he expressed reservations about whether chiropractic treatment works, and physical therapy was offered as an alternative."
+  },
+  {
+   "id": "F30",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": []
+}

@@ -1,0 +1,54 @@
+[doctor] Morning, come on in, have a seat. So I've got you down as Daniel, nineteen, that right?
+[patient] Yeah, that's me.
+[doctor] Great. So what's been going on, what can I do for you?
+[patient] It's my throat mainly. It's been sore for ages, like two weeks now, and it's just not shifting. But honestly the bigger thing is I'm just completely wiped out. Like knackered all the time, more than I've ever been.
+[doctor] Okay, so two things really, a sore throat that's hung around about two weeks, and feeling really tired with it. Let's take them one at a time. The throat first, is it sore all the time, or worse when you swallow?
+[patient] Worse swallowing. It was really bad in the first week, felt like razor blades, it's eased a bit but it's still there.
+[doctor] And the tiredness, when did that start, around the same time?
+[patient] Maybe a few days after the throat. It's mad, I slept like eleven hours at the weekend and still felt like I'd been hit by a bus. I'm at uni and I've basically not been able to do anything, missed all my lectures this week.
+[doctor] That sounds rough. Have you had a temperature at all, felt hot and shivery, sweats?
+[patient] Yeah, on and off the first week or so. I didn't measure it but I felt feverish, especially at night. It's settled down the last few days I think.
+[doctor] Okay. Any cough, runny nose, that kind of cold picture with it?
+[patient] No, not really. No cough. It just went straight to the throat and then the tiredness.
+[doctor] Have you noticed any glands up, in your neck, anywhere else?
+[patient] Yeah actually, my neck's felt a bit lumpy and sore, both sides. Round the back as well, kind of behind, towards the back of my neck.
+[doctor] Right, that's useful. Any rash anywhere on your skin?
+[patient] No, no rash.
+[doctor] Any tummy pain at all, or feeling sick?
+[patient] Bit of a niggle, yeah. Sort of up here on the left, under my ribs. Not agony, just achey, I noticed it a couple of days ago. I'm not being sick though.
+[doctor] Okay, left side, up under the ribs, dull ache, no vomiting. Have you been off your food?
+[patient] A bit. I'm eating but less than normal. Drinking fine though.
+[doctor] Good, that's the main thing, you're keeping fluids in. Any yellowing of your eyes or skin that you've noticed, or really dark wee?
+[patient] No, nothing like that.
+[doctor] Have you taken anything for it so far?
+[patient] Just paracetamol now and then. That's it.
+[doctor] No antibiotics from anywhere, walk-in or anything?
+[patient] No, nothing. I just thought it'd go on its own to be honest.
+[doctor] That's fine. Any allergies to medicines that you know of?
+[patient] Not that I know of, no.
+[doctor] And any health conditions, anything you see a doctor for normally, any regular medication?
+[patient] No, I'm normally really healthy. Nothing regular.
+[doctor] Do you smoke, and how's the drinking, roughly?
+[patient] Don't smoke. Drink a bit at uni, not loads, and nothing for the last couple of weeks 'cause I've felt so rough.
+[doctor] Okay. Let me have a look at you. Open wide for me, say ahh... lovely. Right, you can relax. So your throat, your tonsils are a bit enlarged and red, but I'm not seeing any pus or white spots on them, no real exudate, which is interesting. Let me feel your neck, pop your chin down... yep, I can feel the glands, they're up on both sides, and you're right, there's some quite prominent tender ones at the back of your neck, posteriorly, both sides. Let me just feel your tummy, can you lie back for me and lift your top up a touch... I'm pressing here, that sore?
+[patient] Yeah, a bit, that's the spot.
+[doctor] Okay, so there's some tenderness and I think I can feel the edge of your spleen is a little bit full, just under the left ribs. Nothing dramatic, but it fits. You can sit up. No yellowing in your eyes, good.
+[patient] So what do you reckon it is?
+[doctor] So, putting it together, a sore throat that's dragged on for two weeks, this really heavy fatigue, fevers early on, glands up especially at the back of your neck, and a slightly tender, fullish spleen, in someone your age, the thing I'm most thinking of is glandular fever. Some people call it the kissing disease, it's a virus, usually Epstein-Barr virus, EBV. I can't be certain from examining you, it could still be a lingering viral throat, but glandular fever is top of my list.
+[patient] Oh right. Is that serious?
+[doctor] Mostly no, it's not dangerous, but it can knock you flat for a few weeks, sometimes longer with the tiredness, and there are a couple of specific things I need you to be careful about, which I'll come to. What I want to do is confirm it with a blood test. So I'm going to send you round to get some bloods done, a full blood count and a specific test for glandular fever, the monospot and the EBV antibodies. I want to be clear, I'm requesting those today, they're not done yet and I won't have the results back until they're processed, probably a couple of days. So nothing's confirmed right now, this is my working impression until those come back.
+[patient] Okay. Should I be taking antibiotics or something?
+[doctor] No, and this is important, antibiotics won't touch this because it's viral. And there's a specific reason I'm flagging it, if this is glandular fever and you were given a particular antibiotic called amoxicillin, or something in that family, it very often causes a nasty widespread rash. So if you end up seeing anyone else, out of hours, a pharmacist, whoever, please tell them we're querying glandular fever and that you should not be given amoxicillin. I'll have that noted as well.
+[patient] Got it. No amoxicillin.
+[doctor] Exactly. Now the other big thing, the spleen. With glandular fever the spleen can swell up, and there's a small but real risk it can rupture if you take a knock or strain it. So I need you to avoid all contact sport, rugby, football, that kind of thing, and no heavy lifting or going hard at the gym, for at least three to four weeks, and we'll review that. Do you play anything?
+[patient] I play five-a-side and I've been lifting a bit. So that's all off?
+[doctor] All off for now, yeah, I know it's annoying but a ruptured spleen is a genuine emergency and it's not worth the risk while it's swollen. Otherwise, the mainstays are rest, plenty of fluids, and paracetamol for the throat and the aches, you can take ibuprofen too if you need it, with food. There's no magic cure, it's about letting your body fight it off.
+[patient] How long till I feel normal?
+[doctor] The sore throat and fevers usually settle over a week or two, but honestly the fatigue can linger for several weeks, sometimes a couple of months, so be kind to yourself and don't rush back into everything.
+[patient] Alright.
+[doctor] Now, safety-netting, the things that mean you need to be seen urgently. If you get a sudden severe pain in your tummy, especially that left side or up to your shoulder tip, and you feel faint or really unwell, that could be the spleen and that's a 999 or A&E straight away. Also if your throat gets so bad you genuinely can't swallow your own saliva, you're drooling, or you're struggling to breathe, get seen the same day. And if you notice your skin or eyes going yellow, ring us. Otherwise, I'll see the bloods when they're back and we'll get you in or ring you to go through them.
+[patient] Okay, that all makes sense.
+[doctor] The blood form's printing now, the clinic for that is just down the corridor, you can go straight after this. So, to recap, bloods today, rest and fluids and paracetamol, no contact sport or heavy lifting, no amoxicillin, and watch for that tummy pain. Anything you want to ask?
+[patient] No, I think I'm clear. Thanks.
+[doctor] No problem. Look after yourself, and we'll be in touch about those results. Take care.
+[patient] Cheers. Bye.

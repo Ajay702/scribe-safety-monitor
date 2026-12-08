@@ -1,0 +1,47 @@
+[doctor] Morning, come in, have a seat. So this is your asthma review, yeah? You booked it after the reminder text went out, I think.
+[patient] Yeah, that's right. I got the text saying I was due. To be honest I nearly cancelled, I feel alright in myself.
+[doctor] No, I'm glad you came. These reviews are exactly when people feel basically okay but things have drifted a bit, so let's have a proper look. You're twenty-four now, is that right?
+[patient] Twenty-four, yeah.
+[doctor] Great. So tell me, day to day, how's the chest been over the last, say, month or two?
+[patient] Um. I mean it's fine most of the time. I get a bit tight if I run for the bus or whatever. And when it's cold out.
+[doctor] Okay. And your blue inhaler, the salbutamol, the reliever one, how often would you say you're reaching for that?
+[patient] Not loads. Just when I need it.
+[doctor] And when you say when you need it, is that, what, a couple of times a week? Most days?
+[patient] Probably... yeah, probably most days if I'm honest. Like in the morning, and if I'm out and about. I always have it on me.
+[doctor] Okay, that's really useful to know, most days. And what about at night, do you ever wake up with it, coughing or wheezy or tight?
+[patient] Yeah, sometimes. Not every night.
+[doctor] How many nights a week, roughly, would it wake you?
+[patient] Maybe one or two? There was a stretch last week where it was a couple of nights. I just take the blue one and go back to sleep.
+[doctor] Right. So I want to be straight with you, because that picture - using the blue inhaler most days, and waking one or two nights a week - that's actually telling me your asthma isn't as well controlled as we'd want. The aim really is that you barely need the blue one at all, and you're not waking with it.
+[patient] Oh. I sort of thought that was just normal for asthma.
+[doctor] A lot of people think that, but no, we can do a lot better than that. Can I ask about your other inhaler - the preventer, the brown one, the steroid one. How are you getting on with that?
+[patient] Yeah... I've got it. I'm not great with it, to be honest. I don't really feel like it does anything, so I sort of forget it. I'll use it if I'm having a bad spell and then stop.
+[doctor] Okay, so just so I've got this right - it is prescribed for you, you do have it at home, but you're not taking it regularly day to day?
+[patient] Yeah. I probably take it, I dunno, once or twice a week when I remember. Sometimes not at all.
+[doctor] That's honest, thank you, and it actually explains a lot. The thing with the brown preventer is it's the one that calms the inflammation down in the airways over time - that's what stops the symptoms and the night waking. The blue one just opens things up for a bit in the moment. So if the preventer's not going in regularly, the blue one ends up doing all the work and you stay tight. It's not that it does nothing, it's that it only works if it's taken every day, even on the good days.
+[patient] Right. Yeah, I didn't really get that.
+[doctor] No, and that's partly on us to explain it. Can I watch you take your preventer? Have you got it on you? Just take a puff as you normally would, so I can see your technique.
+[patient] Yeah, sure. Like... this. [demonstrates]
+[doctor] Okay. So I can see a couple of things there. You're firing it off and breathing in really fast and quite shallow, and you took the puff a beat before you started breathing in, so a lot of it's hitting the back of your throat rather than getting down into the lungs. Let me show you - slow and steady breath in, press as you start to breathe in, then a nice long deep breath, and hold it for about ten seconds at the top. Want to try again with me?
+[patient] Okay. [tries again]
+[doctor] That's much better, see? That'll genuinely make a difference to how much of the drug actually gets where it needs to go. I'd also suggest a spacer device - it makes it much easier to get the dose in and cuts down that throat deposition. I'll add one to your prescription.
+[patient] Yeah, that'd help, I think.
+[doctor] Now I should say, you're talking to me in full sentences, you're not wheezy sitting here, you're not breathless at rest - so you're not having an acute attack today, which is good. This is about getting your background control sorted. Let me just check - any allergies to any medications?
+[patient] No, none that I know of.
+[doctor] Any other health conditions, anything else you take regularly?
+[patient] No, just the inhalers.
+[patient] I don't smoke either, before you ask.
+[doctor] Good, that's great, and that genuinely helps a lot. Okay. So here's what I want us to do. The single most important thing - and honestly the thing that'll make the biggest difference - is taking that brown preventer every single day, morning and night, regardless of how you feel. That's the foundation, and right now it's just not going in.
+[patient] Yeah, I get that now.
+[doctor] So I don't want to jump straight to stronger medication, because the real issue here is that the preventer you've already got hasn't had a fair go - it's not been taken regularly, and the technique was off on top of that. The sensible first step is to get what you're already on working properly. So I'm keeping you on the same brown preventer, but I want it taken two puffs twice a day, every single day, using the spacer and the technique we just practised.
+[patient] Okay, that makes sense.
+[doctor] Keep your blue reliever for if you need it, but the goal is that as the preventer beds in you'll be reaching for it far less. I'll send the spacer over to your pharmacy now - it'll be there this afternoon. I'm not changing or stepping up your inhalers today; I'd rather see what the preventer does when it's actually being taken properly. If, when I see you back, your control still isn't where we want it despite you taking it every day with good technique, that's the point we'd step things up - most likely to a combination inhaler that has the steroid and a long-acting opener in one. But let's give the preventer a proper go first.
+[patient] No, fair enough. I'll give it a proper go.
+[doctor] And I'm going to give you a written personalised asthma action plan - it sets out your daily inhalers, what to do if your symptoms start creeping up, and exactly when to seek help. I'd really like you to keep it somewhere you'll see it. I'll print it before you go.
+[patient] Great, yeah.
+[doctor] The other important bit - safety-netting. I want you to know the signs of a serious attack. If your blue reliever isn't lasting four hours, or you're needing it more and more, or you're breathless at rest, or you can't speak in full sentences because you're too breathless - that's an emergency, you call 999. Don't sit on it, don't wait for a GP appointment. Is that clear?
+[patient] Yeah. Reliever not lasting four hours, can't talk properly, breathless sitting still - 999.
+[doctor] Perfect, exactly that. And I'd like to see you back in, say, four weeks to see how you're getting on with the preventer and the technique - we can check your peak flow and see if the night waking's settled, and decide then whether we need to step the treatment up. Book that on your way out.
+[patient] Will do. Thanks, this has been more useful than I thought it'd be.
+[doctor] Good, I'm really pleased you came. Take the preventer every day - that's the big one - and I'll see you in a month.
+[patient] Cheers. Bye.

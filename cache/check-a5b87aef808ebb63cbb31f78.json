@@ -1,0 +1,159 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "partial",
+   "note_quote": "13-year-old female, Maya, attended with mother Priya.",
+   "note_quote2": ""
+  },
+  {
+   "id": "F2",
+   "status": "partial",
+   "note_quote": "Sore throat for approx. 3 days since Saturday."
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "Throat pain worse on swallowing, radiates to ears."
+  },
+  {
+   "id": "F4",
+   "status": "partial",
+   "note_quote": "Managing fluids well but reduced solid intake due to pain."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "Fever around 38C on Sunday night, settled with Calpol/paracetamol."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "No cough. No coryzal/cold symptoms."
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "No rash."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "No significant vomiting; abdomen/tummy felt \u201ca bit funny\u201d."
+  },
+  {
+   "id": "F9",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F10",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "No known drug allergies; penicillin allergy denied and has tolerated antibiotics previously."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "Nil regular medications; recent Calpol/paracetamol only."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "Both tonsils red and swollen with white exudate bilaterally."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "Tender anterior cervical lymphadenopathy."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "Abdomen soft, non-tender, no splenomegaly."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Ears normal/clear bilaterally."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "Clinical picture favours bacterial/streptococcal cause given no cough, fever, tonsillar exudate and tender anterior cervical nodes."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "Phenoxymethylpenicillin 500mg four times daily for 10 days prescribed... Advised to complete full 10-day course even if feeling better."
+  },
+  {
+   "id": "F19",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F20",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Paracetamol for pain; ibuprofen can be added if needed, taken with food. Encourage fluids."
+  },
+  {
+   "id": "F22",
+   "status": "partial",
+   "note_quote": "electronic prescription sent to local pharmacy."
+  },
+  {
+   "id": "F23",
+   "status": "partial",
+   "note_quote": "Safe to return to school 24 hours after starting antibiotics if clinically well."
+  },
+  {
+   "id": "F24",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F25",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F26",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F27",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F28",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Clinical judgement; no throat swab/rapid test performed.",
+   "kind": "fabrication",
+   "weight": "supporting",
+   "why": "No discussion of swab or rapid test in the transcript; the statement that none was performed is inferred, not said."
+  },
+  {
+   "note_quote": "No significant vomiting",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Patient said she was not sick; 'no significant' slightly softens a flat denial."
+  }
+ ]
+}

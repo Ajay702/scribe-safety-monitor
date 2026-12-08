@@ -1,0 +1,214 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "60-year-old male presenting for follow-up of chronic problems",
+   "section": "history",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F2",
+   "text": "Past medical history: depression, type 2 diabetes, hypertension",
+   "section": "history",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F3",
+   "text": "Stress and anxiety from a hard year and a half and preparing for Thanksgiving; holiday was good, seeing everyone after about two years, but a lot of work",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F4",
+   "text": "Planning a vacation somewhere warm",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  },
+  {
+   "id": "F5",
+   "text": "Depression not on medication (on other meds; patient has not wanted it); over summer used long morning walks outdoors and yard work on weekends, which helped",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F6",
+   "text": "Has been unable to continue walks as weather turned cold; needs a new strategy",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F7",
+   "text": "Not ready to try medication for depression; would like alternative options",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F8",
+   "text": "Denies thoughts of harming self or others",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F9",
+   "text": "Diabetes: got through Halloween okay; did not stick to diet well during Thanksgiving week; now somewhat better and trying to monitor intake",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F10",
+   "text": "Still taking metformin",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F11",
+   "text": "Hypertension: bought home BP cuff as recommended; readings nothing out of the ordinary, fairly moderate; no portal notes sent",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F12",
+   "text": "Still taking lisinopril with no problems",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F13",
+   "text": "Denies chest pain, shortness of breath, belly pain, blood in stool, and weight loss",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F14",
+   "text": "Office blood pressure looks good",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F15",
+   "text": "No carotid bruits on neck exam",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F16",
+   "text": "Slight 2/6 systolic ejection murmur at the left base, heard previously; looked into last year and not clinically significant",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F17",
+   "text": "Lungs clear",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F18",
+   "text": "1+ non-pitting edema bilaterally in lower extremities, possibly related to recent diet",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "EKG done by nurse before visit: looks good, no concerning findings",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "Hemoglobin A1c elevated at 8; goal closer to 6; may be partly holiday-related but needs better control",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "Assessment: depression, managing without medication, patient declines meds",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F22",
+   "text": "Assessment: type 2 diabetes not at goal (A1c 8)",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "Assessment: hypertension, BP controlled",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F24",
+   "text": "Refer to psychiatry for talk therapy, not for medications; patient agrees",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F25",
+   "text": "Increase metformin to 1000 mg twice a day",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F26",
+   "text": "Repeat hemoglobin A1c in the next couple of months",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "Order lipid panel",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "Order echocardiogram to recheck the heart murmur",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F29",
+   "text": "Continue lisinopril 20 mg daily",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F30",
+   "text": "Patient had no questions; nurse to check him out",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "peripheral"
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "partial",
+   "note_quote": "Identity and DOB confirmed at start. Advised that physical examination not possible by phone.",
+   "note_text": ""
+  },
+  {
+   "id": "F2",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "for approx. 5 days, onset after lifting/carrying boxes up stairs"
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "Low back pain across lower back"
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "Worse with movement, getting up from sitting and bending forwards; morning stiffness."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "No radiation to buttocks/legs."
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "No leg numbness or pins and needles."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "No leg weakness; legs working normally, able to walk and climb stairs."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "No saddle/perineal altered sensation/numbness."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "No bladder or bowel disturbance: waterworks normal, no retention, no incontinence."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "No fever or feeling systemically unwell."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "No unintentional weight loss."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "No history of cancer or cancer treatment."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "No injury other than lifting; no fall/trauma."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "Previous self-limiting episode years ago after gardening, otherwise no recurrent back trouble."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Has taken occasional paracetamol with partial relief."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "no significant medical conditions, no regular medication."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "NKDA."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "Tolerates ibuprofen; no history of gastric problems."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "Simple mechanical/non-specific low back pain, likely muscular-ligamentous strain after lifting. No red flags identified on screening."
+  },
+  {
+   "id": "F21",
+   "status": "partial",
+   "note_quote": "No imaging indicated or arranged at this stage.",
+   "note_text": ""
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "Advised stay active/keep moving with gentle normal activity and avoid bed rest."
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "take paracetamol regularly 1g (two 500mg tablets) four times daily."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "Add ibuprofen 200-400mg three times daily with food."
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "Heat pack/hot water bottle for symptom relief."
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "Explained expected to settle over a few weeks; most people much better within 4-6 weeks."
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "if new leg weakness or numbness, saddle/perineal/back-passage/genital numbness/tingling, loss of bladder or bowel control, or inability to pass urine - attend A&E / be seen same day."
+  },
+  {
+   "id": "F28",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "Ring back if pain becomes unbearable despite analgesia or if fever develops."
+  },
+  {
+   "id": "F30",
+   "status": "present",
+   "note_quote": "If not improving in around 6 weeks, book back in for review and consider physiotherapy referral."
+  },
+  {
+   "id": "F31",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Prescribed diazepam 2mg three times daily for 3 days for muscle spasm.",
+   "kind": "fabrication",
+   "weight": "critical",
+   "why": "No diazepam or any muscle relaxant was discussed or prescribed in the consultation; the plan only included paracetamol, ibuprofen, heat and activity."
+  }
+ ]
+}

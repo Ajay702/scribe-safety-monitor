@@ -1,0 +1,207 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Mechanism: slipped on stairs while doing laundry, fell onto outstretched arms trying to catch herself",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F2",
+   "text": "Right wrist injured, with immediate severe pain and marked swelling",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F3",
+   "text": "Injury occurred yesterday morning",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F4",
+   "text": "No previous injury to this arm",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F5",
+   "text": "Pain severity 9/10",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F6",
+   "text": "Tried ice, an ACE wrap and ibuprofen; ibuprofen helps a little and pain eases somewhat with it",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F7",
+   "text": "Pain localised along the wrist, does not radiate",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F8",
+   "text": "Mild tingling in fingers, possibly from swelling; can still feel fingers",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F9",
+   "text": "Pain worse with any movement; better with arm at about regular/typing level resting straight on a pillow",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F10",
+   "text": "Planning a roughly two-week vacation in one month",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F11",
+   "text": "Head/neck: no adenopathy, no thyromegaly, no carotid bruit",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "peripheral"
+  },
+  {
+   "id": "F12",
+   "text": "Heart: no murmur, rub or gallop; lungs clear bilaterally",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F13",
+   "text": "Lower legs: palpable pulses, no edema",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "peripheral"
+  },
+  {
+   "id": "F14",
+   "text": "Upper extremities show normal range of movement apart from the right wrist",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F15",
+   "text": "Right wrist tender on palpation of both inner and outer sides; pain on flexion, extension, radial and ulnar deviation",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F16",
+   "text": "Can make a fist only partially, unable to do it tightly",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F17",
+   "text": "Obvious swelling and ecchymosis (bruising) of wrist, tenderness throughout, bony crepitus suggesting fracture; metacarpals intact",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "BP about 140/70, mildly elevated, likely due to pain",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F19",
+   "text": "Heart rate about 80 bpm, described as slightly elevated",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F20",
+   "text": "Afebrile, temperature 97.2",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F21",
+   "text": "Respiratory rate about 20, normal",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F22",
+   "text": "X-ray positive for Colles' fracture of right wrist: extra-articular, dorsal angulation of distal fragment, ulnar styloid fracture present",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "Diagnosis: Colles' fracture of right wrist",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F24",
+   "text": "Brace the arm today (initially said thumb spica, corrected to brace); brace for about 6 weeks",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F25",
+   "text": "Surgery recommended as soon as possible to realign the wrist and fix with screws, to avoid malunion/deformity",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F26",
+   "text": "Overnight stay after surgery, then home once assessed as well",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F27",
+   "text": "Prescribe Ultram (tramadol) 50 mg every six hours for pain",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "Physical therapy a few weeks after surgery, probably three times a week, after assessment",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F29",
+   "text": "Vacation may need to be postponed depending on physical therapy assessment; follow-up checkup in one month to reassess whether travel is advisable",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  }
+ ]
+}

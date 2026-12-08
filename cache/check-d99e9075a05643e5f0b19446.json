@@ -1,0 +1,143 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "Christine is a 63-year-old female presenting for her yearly exam."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "She has a history of high blood pressure and depression in the past."
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "She has a history of high blood pressure and depression in the past."
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "She also had a right carpal tunnel release done about 2 years ago."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "She has been going to therapy every week, which has helped her manage her symptoms."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "she is sleeping well at night and has been getting a full 8 hours."
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "She denies any thoughts of self-harm."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "readings either high or low and none normal for a couple of weeks"
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "The patient has continued utilizing her medications."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "her diet has been a little all over the place... eating a lot of frozen meals."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "under considerable stress at work and working more hours, with no time to shop or cook"
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "She reports that she has had some headaches, however, she thought that it was related to looking at a computer screen all day."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "her right carpal tunnel release has been doing well. She denies numbness or tingling in her hands or fingers."
+  },
+  {
+   "id": "F14",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "No cervical lymphadenopathy. No clinical evidence of hyperthyroidism. Lungs are clear. ... No murmurs."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Bilateral grip strength equal. Neurologically intact. Strength good. Peripheral pulses good."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "Mildly elevated in the office today (no numeric value recorded)."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "Laboratory studies reviewed today and essentially normal."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "Known hypertension, currently suboptimally controlled."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "Increase lisinopril to 10 mg once daily."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "She should continue to monitor this at home and follow up in 1 month."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "follow up in 1 month"
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "Continue current regimen; no change made today. ... No other medications changed at this time."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "She will contact us if any tingling or other symptoms return."
+  },
+  {
+   "id": "F25",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "although no causal link to her readings was established today",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "The doctor never discussed or ruled on a link between diet/workload and blood pressure readings; this is added reasoning."
+  },
+  {
+   "note_quote": "Regular rate and rhythm.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The doctor only said the heart is regular without murmurs; no rate was stated."
+  }
+ ]
+}

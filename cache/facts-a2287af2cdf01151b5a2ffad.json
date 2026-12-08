@@ -1,0 +1,256 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Follow-up visit after anterior STEMI requiring another stent; prior RCA stent placed in 2018",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F2",
+   "text": "Presented to ER with horrible, persistent chest pain, similar to first heart attack; told she needed another stent",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F3",
+   "text": "No current chest pain or shortness of breath; was doing fine at visit about six months ago",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F4",
+   "text": "Walks her dog every day, 1.5 to 2 miles",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F5",
+   "text": "Legs a little swollen since discharge from hospital",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F6",
+   "text": "Sleeps with a couple of pillows as usual; maybe has had to sit up a bit more; orthopnea otherwise essentially normal",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F7",
+   "text": "Past history: coronary artery disease, hypertension, diabetes",
+   "section": "history",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F8",
+   "text": "Can afford medications (good insurance) and reports taking them as prescribed",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F9",
+   "text": "Diet: has not adjusted salt intake, less strict since this heart attack; loves pizza (pepperoni, occasionally vegetables) and fries",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F10",
+   "text": "Diabetes: watching sugars, on metformin, wants to avoid insulin, staying active",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F11",
+   "text": "Counselled that pepperoni and cheesy pizza are high in salt; patient agrees to work on diet",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F12",
+   "text": "Vital signs look good",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F13",
+   "text": "No jugular venous distention; no carotid bruits",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F14",
+   "text": "3/6 systolic ejection murmur at left base, to be noted in chart",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F15",
+   "text": "Lungs clear",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F16",
+   "text": "1+ pitting lower limb edema",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F17",
+   "text": "Right radial cath site clean, dry, intact, no hematoma; right radial pulses palpable",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "ECG: normal sinus rhythm, good R wave progression, evolutionary changes expected after STEMI",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "Echo: reduced ejection fraction 35%",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "Assessment 1: coronary artery disease, s/p recent anterior STEMI with stent",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "Continue aspirin 81 mg daily and Brilinta (ticagrelor) 90 mg twice daily",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F22",
+   "text": "Continue high-dose statin Lipitor (atorvastatin) 80 mg daily",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "Continue Toprol (metoprolol) 50 mg daily",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F24",
+   "text": "Refer to cardiac rehab for education and confidence returning to regular exercise",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F25",
+   "text": "Assessment 2: newly reduced left ventricular function (EF 35%) and moderate mitral regurgitation; muscle likely stunned, expected to improve over time given adherence",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F26",
+   "text": "Continue lisinopril 20 mg daily",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "Assessment 3: fluid retention, crossing into acute heart failure",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "Start Lasix (furosemide) 40 mg once daily",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F29",
+   "text": "Add Aldactone (spironolactone) 12.5 mg daily",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F30",
+   "text": "Labs to be obtained",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F31",
+   "text": "Repeat echo in about two months",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F32",
+   "text": "Assessment 4: hypertension, blood pressure seems fine; expected to tolerate Aldactone",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F33",
+   "text": "Refer to nutrition counseling: reduce meat, especially preserved meats like pepperoni, find alternatives",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F34",
+   "text": "Told to report any problems with medications; stressed consequences of not taking them",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F35",
+   "text": "Will monitor over time; patient agrees with plan",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F36",
+   "text": "Looking forward to seeing family at the holidays",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  }
+ ]
+}

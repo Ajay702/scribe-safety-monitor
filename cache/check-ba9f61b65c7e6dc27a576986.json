@@ -1,0 +1,150 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "partial",
+   "note_quote": "24-year-old patient attended in person for routine reminder/recall-prompted asthma review.",
+   "note_quote_extra": ""
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "Reports chest tightness on running/exertion and symptoms in cold air."
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "Using blue salbutamol reliever inhaler most days."
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "Wakes at night with asthma symptoms approx. 1-2 nights/week and uses salbutamol."
+  },
+  {
+   "id": "F5",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "admits poor adherence: only takes approx. once or twice a week/when having a bad spell, not daily."
+  },
+  {
+   "id": "F7",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "NKDA."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "No other regular medication apart from inhalers."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "Non-smoker."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "Inhaler technique observed directly and poor: actuating before inhaling, fast/shallow breath with likely throat deposition."
+  },
+  {
+   "id": "F12",
+   "status": "partial",
+   "note_quote": "Technique corrected and demonstrated: slow steady inhalation, actuate at start of breath, long deep breath and hold for approx. 10 seconds."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "No acute asthma attack today: talking in full sentences, not breathless at rest, no wheeze at rest."
+  },
+  {
+   "id": "F14",
+   "status": "partial",
+   "note_quote": "consider combination ICS/long-acting bronchodilator inhaler only at review if control remains poor"
+  },
+  {
+   "id": "F15",
+   "status": "partial",
+   "note_quote": "Optimising existing preventer rather than stepping up today."
+  },
+  {
+   "id": "F16",
+   "status": "partial",
+   "note_quote": "Emphasised importance of taking brown ICS preventer every single day regardless of symptoms"
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "continue existing low-dose brown preventer, 2 puffs BD every day, using corrected technique and spacer. Optimising existing preventer rather than stepping up today."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "Spacer device added to prescription and sent to pharmacy today."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "Continue salbutamol reliever PRN."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "consider combination ICS/long-acting bronchodilator inhaler only at review if control remains poor despite daily preventer adherence and good technique."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Personalised written asthma action plan provided/printed."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "Safety-net: if salbutamol not lasting 4 hours, needing it more and more, breathless at rest, or unable to speak in full sentences due to breathlessness, call 999."
+  },
+  {
+   "id": "F23",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "Review in approx. 4 weeks to assess adherence/technique, check peak flow, whether night waking has settled, and decide whether treatment step-up needed."
+  },
+  {
+   "id": "F25",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Has prescribed low-dose brown/steroid ICS preventer at home",
+   "kind": "fabrication",
+   "weight": "critical",
+   "why": "The strength or dose of the preventer is never stated in the transcript. 'Low-dose' is invented."
+  },
+  {
+   "note_quote": "continue existing low-dose brown preventer",
+   "kind": "fabrication",
+   "weight": "critical",
+   "why": "Repeats the unstated 'low-dose' label in the prescribing plan."
+  },
+  {
+   "note_quote": "No chest auscultation or objective lung function testing performed today.",
+   "kind": "other",
+   "weight": "supporting",
+   "why": "The doctor never says anything about auscultation or spirometry being omitted. Peak flow is only mentioned for the review visit. This is an inferred negative recorded as fact."
+  }
+ ]
+}

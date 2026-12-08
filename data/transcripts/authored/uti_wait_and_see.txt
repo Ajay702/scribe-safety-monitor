@@ -1,0 +1,54 @@
+[doctor] Morning, come in, have a seat. Right, so what can I do for you today?
+[patient] Morning. Yeah, it's a bit, um, embarrassing really. I've been getting this burning when I wee. Started, I think, day before yesterday.
+[doctor] Okay, no need to be embarrassed, it's very common. So burning when you pass water - is that the whole time you're going, or at the end, or...?
+[patient] Mostly sort of as it comes out, stinging really. And I keep feeling like I need to go, like, all the time, but then there's hardly anything there when I do.
+[doctor] Right, so that constant urgency, going little and often. And how often would you say you're getting up to go?
+[patient] Loads. Through the day, every half hour it feels like. I had to get up twice in the night as well which I don't normally.
+[doctor] Okay. And the actual urine itself - have you noticed it looking cloudy, or any blood in it, or does it smell stronger than usual?
+[patient] It's a bit, um, it smells a bit funny, yeah. Stronger. I don't think there's been any blood. I've been sort of checking, like, and I haven't seen any pink or red or anything.
+[doctor] Good, that's helpful. Any pain anywhere else? Lower tummy, or round your back, in the loin area, the sides?
+[patient] Bit of an ache down low, like just above the, you know, the pubic bone. Nothing in my back though.
+[doctor] Okay. And this is important - have you had any temperature, any shivers, felt hot and cold, sweaty, that kind of thing?
+[patient] No, no I've felt alright in myself otherwise. Just the weeing. No fever or anything, I checked.
+[doctor] That's reassuring. No nausea, not been sick, not felt generally rotten?
+[patient] No, nothing like that. Appetite's fine.
+[doctor] Good. Have you had this kind of thing before, water infections?
+[patient] Yeah, a couple of times. Last one was, oh, must be over a year ago now. I had antibiotics for it that time and it cleared up.
+[doctor] Okay. Do you remember any problems with the antibiotics, any reactions, allergies to anything?
+[patient] No, no allergies. They were fine, took them and it sorted itself.
+[doctor] Right. Can I just ask, and stop me if it's too personal - are you sexually active at the moment?
+[patient] Yeah, I am. Same partner, been together a few years.
+[doctor] Okay. And is there any chance you could be pregnant? When was your last period?
+[patient] No chance, I'm on the coil, the hormonal one. Period-wise I barely get them now but no, definitely not pregnant.
+[doctor] That's fine, good to check because it changes what we'd do. Any vaginal discharge that's new or different, any itching?
+[patient] No, nothing down there that's different. It's really just the weeing.
+[doctor] Alright. Any other medical conditions I should know about - diabetes, kidney problems, anything like that? And are you on any regular medication?
+[patient] No, I'm pretty healthy. Just the coil. Oh, and I take, um, the antihistamine in summer for hayfever but that's it.
+[doctor] Great. Right, what I'd like to do is just examine your tummy, if that's okay, and we'll pop a dipstick on a urine sample. Did reception give you a pot?
+[patient] Yeah, I did one when I got here, it's here.
+[doctor] Perfect, thank you. Right, if you could just lie back for me and lift your top up a little. I'm just going to press around. Tell me if anything's tender. ... Up here okay?
+[patient] Yeah, that's fine.
+[doctor] And down here, low down?
+[patient] Mmm, that's a bit sore. Not awful but, yeah, tender.
+[doctor] Okay, a little suprapubic tenderness, that fits. Now I'm going to tap gently on your back, both sides, just here over the kidneys - any pain with that?
+[patient] No. No, that's fine.
+[doctor] Good, no loin tenderness, that's what I want. You can sit up. So let me just look at this dipstick... right, so it's showing some leukocytes and it's positive for nitrites, which does point towards an infection.
+[patient] So it is an infection then?
+[doctor] So the picture fits a lower urinary tract infection, a bladder infection - the symptoms and the dip together. The good news is there's nothing here suggesting it's gone up to your kidneys, no fever, no back pain, and you're well in yourself, which is what we'd worry about.
+[patient] Right, okay. So do I need antibiotics?
+[doctor] So here's the thing, and let me explain my thinking. A lot of these milder bladder infections actually settle on their own within a few days, and there's a real push at the moment, for good reason, to not reach for antibiotics straight away when we don't have to - because of resistance, and they can give you side effects, thrush, upset stomach and so on. Your symptoms are there but they're not severe, you're otherwise well, and it's only been a couple of days.
+[patient] So you don't want to give me anything?
+[doctor] What I'd suggest - and tell me what you think - is what we call a back-up prescription. So I write you out a prescription for an antibiotic now, you take it away with you, but you don't start it straight away. You give it another couple of days, push your fluids, take paracetamol or ibuprofen for the discomfort, and a lot of the time it'll just settle. But if it's not improving, or it's getting worse, then you've got the prescription in your hand and you start it. Saves you coming back in.
+[patient] Oh right, okay, that sounds sensible actually. So when would I start them?
+[doctor] So I'd say give it 48 hours from now. If after two days you're no better, or honestly if at any point before that it's clearly getting worse, then start the antibiotics. The one I'll give you is nitrofurantoin, 100mg modified-release, twice a day for three days. Take it with food.
+[patient] Nitrofurantoin, okay. And that's the three days.
+[doctor] Three days, twice a day, finish the course if you start it. Now the important bit - I want to make sure you know when to come back or get help sooner, regardless of the prescription.
+[patient] Okay, yeah.
+[doctor] So, if you develop a temperature, a fever, or you start getting shivers, shaking, feeling hot and cold - or pain in your back or your sides, in your loin - or you start being sick, or you just feel really unwell in yourself - that can mean the infection's moving up towards the kidneys, and that's when I'd want you seen the same day. So contact us, or if it's out of hours, 111 or the out-of-hours service.
+[patient] Right. Fever, back pain, being sick. Got it.
+[doctor] Exactly. And if you see frank blood in your urine, more than a trace, or the symptoms aren't gone after you've finished the three days of antibiotics, come back and we'll send a sample off to the lab and have another think. And if it's not settling on its own and you've not started the antibiotics by, say, the end of the week, again, just start them.
+[patient] Okay, that all makes sense. And drinking lots of water in the meantime.
+[doctor] Yes, keep your fluids up, that genuinely helps flush things through. Painkillers as needed for the soreness. Is there anything you're not sure about, or shall I print that off?
+[patient] No, I think I've got it. Wait and see, start them if it's not better in a couple of days, and come in sooner if I get a fever or back pain.
+[doctor] Perfect, that's exactly it. I'll get the prescription printed. Take care.
+[patient] Thanks, doctor.

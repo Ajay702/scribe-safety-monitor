@@ -1,0 +1,241 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "partial",
+   "note_quote": "Follow up status post STEMI with placement of a further stent. / RCA stent 2018",
+   "quote_note": ""
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "presented to the emergency room with severe chest pain that would not go away, similar to her previous myocardial infarction, and a further stent was placed"
+  },
+  {
+   "id": "F3",
+   "status": "partial",
+   "note_quote": "She denies chest pain or shortness of breath now."
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "She walks her dog daily, a mile and a half to two miles."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "her legs are a little swollen since she was sent home from the hospital"
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "She always uses a couple of pillows at night and has had to sit up a little more, but feels this is mostly normal for her."
+  },
+  {
+   "id": "F7",
+   "status": "partial",
+   "note_quote": "The patient has a history of coronary artery disease that we will continue to monitor."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "She is able to afford her medications, has good insurance, and reports taking them as prescribed."
+  },
+  {
+   "id": "F9",
+   "status": "partial",
+   "note_quote": "She has not adjusted her salt intake and has been less strict with her diet since her last heart attack."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "She reports watching her sugars and taking her metformin, and staying active, as she does not want to go on insulin."
+  },
+  {
+   "id": "F11",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "Vital signs look good. No values reviewed."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "No jugular venous distention. / No carotid bruits."
+  },
+  {
+   "id": "F14",
+   "status": "partial",
+   "note_quote": "A 3/6 systolic ejection murmur is heard at the left base."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "Clear bilaterally."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Bilateral lower limb edema. Pitting 1+."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "Right radial artery cath site is clean, dry, and intact without hematoma. Right radial artery pulses are palpable."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "normal sinus rhythm. Good R wave progression. Evolutionary changes that are anticipated after a STEMI."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "reduced ejection fraction of 35%"
+  },
+  {
+   "id": "F20",
+   "status": "partial",
+   "note_quote": "1. Coronary artery disease."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "She will continue aspirin 81 mg daily and Brilinta 90 mg twice daily."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "She will continue Lipitor 80 mg a day"
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "Toprol 50 mg daily"
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "refer her to cardiac rehab for education and to gain confidence to resume exercising regularly"
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "Newly reduced left ventricular dysfunction and moderate mitral regurgitation... I think that the muscle is just stunned. Given her history, I think it will improve over time."
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "Continue lisinopril 20 mg daily."
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "The patient is retaining fluid, and I think we are crossing into acute heart failure."
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "I am going to prescribe Lasix 40 mg once a day."
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "I want to add Aldactone 12.5 mg daily."
+  },
+  {
+   "id": "F30",
+   "status": "present",
+   "note_quote": "I will order lab work."
+  },
+  {
+   "id": "F31",
+   "status": "present",
+   "note_quote": "We will obtain a repeat echo in approximately 2 months."
+  },
+  {
+   "id": "F32",
+   "status": "present",
+   "note_quote": "Blood pressure seems fine. I think she will tolerate the Aldactone pretty well."
+  },
+  {
+   "id": "F33",
+   "status": "present",
+   "note_quote": "I proposed nutrition counseling to consider what other diet options might be available to her, including suggestions such as cutting out meat, especially any kind of preserved meat like pepperoni"
+  },
+  {
+   "id": "F34",
+   "status": "partial",
+   "note_quote": "The patient was advised to let us know if she notices any problems taking or affording her medications."
+  },
+  {
+   "id": "F35",
+   "status": "partial",
+   "note_quote": "The patient understands and agrees with the recommended medical treatment plan."
+  },
+  {
+   "id": "F36",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "The vessel treated was not specified.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Accurate (vessel not stated), but the note says STEMI without 'anterior' though doctor said 'interior' (anterior); minor."
+  },
+  {
+   "note_quote": "Musculoskeletal: Reports bilateral leg swelling",
+   "kind": "laterality",
+   "weight": "supporting",
+   "why": "Patient said legs swollen; bilateral is reasonable inference, not explicitly stated; exam did not state laterality either."
+  },
+  {
+   "note_quote": "Bilateral lower limb edema. Pitting 1+.",
+   "kind": "laterality",
+   "weight": "supporting",
+   "why": "Doctor did not say bilateral; also transcript attaches 'on your right radial artery' oddly."
+  },
+  {
+   "note_quote": "Clear bilaterally.",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "Doctor said lungs clear; 'bilaterally' not stated."
+  },
+  {
+   "note_quote": "Respiratory: Denies shortness of breath. Uses a couple of pillows as usual",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Pillow/orthopnea history placed under respiratory ROS; acceptable."
+  },
+  {
+   "note_quote": "I encouraged the patient to continue exercising and to be cognizant of her diet. I explained that there are healthier alternatives available to reduce the amount of preserved meats she consumes.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Placed under hypertension; reflects the doctor's closing remarks and diet talk, loosely supported."
+  },
+  {
+   "note_quote": "Continue lisinopril 20 mg daily.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Duplicated under hypertension; the doctor said it only under assessment 2."
+  },
+  {
+   "note_quote": "No change to her diabetes treatment was discussed.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Diabetes was not a numbered assessment item in the transcript; note adds an item 5, though statement is accurate."
+  },
+  {
+   "note_quote": "The patient was advised to let us know if she notices any problems taking or affording her medications.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Doctor asked to report any problems; 'affording' was not part of the advice."
+  }
+ ]
+}

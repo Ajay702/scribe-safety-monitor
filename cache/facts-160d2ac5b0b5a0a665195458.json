@@ -1,0 +1,221 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Referred by Dr Miller for abdominal pain lasting several weeks",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F2",
+   "text": "Prior ultrasound (via Dr Miller) showed gallstones; advised to avoid high-fat foods but still has a lot of pain",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F3",
+   "text": "Pain is right side of abdomen, just under the ribs (right upper quadrant)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F4",
+   "text": "Pain is squeezing, severe, comes and goes, with nausea",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F5",
+   "text": "Pain severity 8/10 when severe",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F6",
+   "text": "Pain occurs immediately after eating or a couple of hours after eating; related to meals",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F7",
+   "text": "Type 2 diabetes, managed with diet and exercise; cut back on sugar and started a partly keto diet; blood sugars improving",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F8",
+   "text": "Lost about 25 pounds over the last 3 months on diet",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F9",
+   "text": "Has cut out fatty foods (pork rinds); pain only a little better but persists",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F10",
+   "text": "Family history: both mother and father had gallbladder disease and had gallbladders removed",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F11",
+   "text": "Exercise not significantly affected, though avoids exercising right after meals; enjoys nature photography outdoors",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  },
+  {
+   "id": "F12",
+   "text": "Low-grade fevers during periods of a couple of days when pain is really bad",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F13",
+   "text": "Nausea but no vomiting",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F14",
+   "text": "Vitals: BP 128/88, RR 16, pulse 68, afebrile, SpO2 99% on room air",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F15",
+   "text": "Heart regular rate and rhythm, no ectopic beats, clicks, rubs or murmurs",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F16",
+   "text": "Lungs clear and equal bilaterally",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F17",
+   "text": "Abdomen: positive bowel sounds, soft, nondistended",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F18",
+   "text": "Slight guarding in right upper quadrant; no rebound tenderness",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "Murphy's sign positive (marked pain on palpation under right ribs on inspiration); no peritoneal signs",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "Abdominal ultrasound: multiple gallstones in gallbladder with mild gallbladder wall thickening",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "Common bile duct normal at 4.1 mm",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F22",
+   "text": "Assessment: mild cholecystitis with gallstones, gallbladder inflamed likely over last few weeks; no frank obstruction",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "No improvement with dietary modification, so recommends laparoscopic cholecystectomy",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F24",
+   "text": "Procedure explained: few small incisions, scope and instruments, gallbladder removed through a small incision; takes 1 to 1.5 hours",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F25",
+   "text": "Expected overnight hospital stay for post-procedure monitoring",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F26",
+   "text": "After surgery continue to avoid high-fat foods and eat high-fibre foods",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "Recovery advice: take it easy first 24 hours; can walk around on solid ground within a day or two; no hiking",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "Surgeon to review in about 1 week after surgery and then release to return to outdoor activity",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F29",
+   "text": "Patient to follow up with PCP/endocrinologist for diabetes management given upcoming surgery; diabetes monitoring continues as outlined by them",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F30",
+   "text": "Nurse to bring consent paperwork for signing; surgery planned next week, patient seen next week",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F31",
+   "text": "Patient had no questions about plan and agrees to surgery",
+   "section": "plan",
+   "source": "patient_reported",
+   "weight": "supporting"
+  }
+ ]
+}

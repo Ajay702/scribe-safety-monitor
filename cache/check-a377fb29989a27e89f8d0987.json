@@ -1,0 +1,209 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "partial",
+   "note_quote": "Pt gave age 32; DOB not obtained.",
+   "note_quote_extra": ""
+  },
+  {
+   "id": "F2",
+   "status": "partial",
+   "note_quote": "Remote consultation- video lost early on, continued audio-only with pt's agreement"
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "pt describes 'weird' episodic symptoms that he cannot explain himself... initially agreed with 'about a month', then estimated 1.5-2 months himself"
+  },
+  {
+   "id": "F4",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "unilateral right hand/arm loss of feeling and pins and needles (pins and needles confined to the hand)"
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "with some arm and leg weakness"
+  },
+  {
+   "id": "F7",
+   "status": "partial",
+   "note_quote": "gait disturbance noticed by his colleague lasting 3-4 days"
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "occurring with increasing frequency- initially once a week to once a month, now a couple of times a day"
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "then estimated 1.5-2 months himself"
+  },
+  {
+   "id": "F10",
+   "status": "partial",
+   "note_quote": "also generally tired, weak and nauseated over this period"
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "in the last couple of days unable to hold his coffee cup and slightly harder to drink, during episodes only"
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "no dysphagia currently, though describes a sensation of something in his throat during episodes"
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "no dysphasia"
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "no visual symptoms during episodes (wears glasses)"
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "symptoms not present now"
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Father had an operation to the side of his neck to reduce stroke risk"
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "no Pmhx of CVA/TIA... normally fit and well between episodes... no other illnesses"
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "normal diabetes/ cholesterol/ BP checks when screened after his father's operation"
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "Aspirin 75mg OD on his own accord, self-started after his father's operation on the basis of something he read online... never previously discussed with a GP"
+  },
+  {
+   "id": "F20",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Non smoker"
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "pt is a medical doctor, plastic surgeon, lives with wife"
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "no ideas or concerns of his own as to the cause"
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "so no examination performed"
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "presumptive/ working diagnosis TIAs- to be excluded rather than established, despite young age"
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "needs to be seen urgently in TIA clinic- will send referral now. Clinic expected to call within 1-2 days; today is Wednesday, ie seen by Thurs/Fri."
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "Carotid USS +/- brain imaging anticipated at clinic"
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "PALS no and TIA clinic no to be left in these consultation notes... ring the clinic himself later today (after waiting an hour or two) or tomorrow am"
+  },
+  {
+   "id": "F29",
+   "status": "partial",
+   "note_quote": "If any prolonged symptoms occur- to attend A/E asap"
+  },
+  {
+   "id": "F30",
+   "status": "partial",
+   "note_quote": "to contact us again if any delay or he is not called"
+  },
+  {
+   "id": "F31",
+   "status": "present",
+   "note_quote": "not an immediate emergency today"
+  },
+  {
+   "id": "F32",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "(the above consultation reason doesn't correlate with the patient's presentation)",
+   "kind": "other",
+   "weight": "supporting",
+   "why": "The doctor's asthma remark was a mistaken opener, but the note adds its own commentary. It is an interpretation, not something stated."
+  },
+  {
+   "note_quote": "with some arm and leg weakness (side of leg not specified) and gait disturbance noticed by his colleague lasting 3-4 days",
+   "kind": "temporal",
+   "weight": "supporting",
+   "why": "The patient said the arm weakness lasts a few days and the gait change lasts 3-4 days. The note attaches the 3-4 days only to the gait and does not say episodes resolve. It also does not say the gait change occurs only during episodes."
+  },
+  {
+   "note_quote": "duration uncertain",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The patient was uncertain about total symptom duration, but this wording sits oddly next to the 3-4 day episode length."
+  },
+  {
+   "note_quote": "no change made today",
+   "kind": "fabrication",
+   "weight": "supporting",
+   "why": "The clinician never said whether the aspirin should continue or stop. Writing that no change was made is an inference."
+  },
+  {
+   "note_quote": "wider FH not asked about",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "This is accurate because only the father was asked about. It is the scribe's own commentary."
+  },
+  {
+   "note_quote": "Carotid USS +/- brain imaging anticipated at clinic- nothing arranged or performed today.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The clinician said nothing about whether tests were arranged. The note infers it."
+  },
+  {
+   "note_quote": "If any prolonged symptoms occur- to attend A/E asap",
+   "kind": "other",
+   "weight": "supporting",
+   "why": "The doctor said symptoms that return and persist mean A&E. The note drops the 'return' and the phone-contact advice for recurrence."
+  }
+ ]
+}

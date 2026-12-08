@@ -1,0 +1,180 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "Remote Babylon consultation - no examination performed."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "2/7 hx lower abdominal pain, lower tummy"
+  },
+  {
+   "id": "F3",
+   "status": "contradicted",
+   "note_quote": "lower tummy (not further localised by pt)"
+  },
+  {
+   "id": "F4",
+   "status": "partial",
+   "note_quote": "Has checked temp - 37, taken 1 hr ago; reports other raised readings previously, with documented fever. ... Feels hot and sweaty."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "No previous similar episodes."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "Mild nausea, no vomiting"
+  },
+  {
+   "id": "F7",
+   "status": "partial",
+   "note_quote": "Constipated last week, now BO normally. Last BO 2 hrs ago, normal."
+  },
+  {
+   "id": "F8",
+   "status": "partial",
+   "note_quote": "Has noticed some blood in the urine - urine a little pink."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "No dysuria."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "Freq slightly increased, which she attributes to low fluid intake."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "More thirsty than normal, but not drinking much these last few days."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "no dyspepsia"
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "No discharge below."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "No recent travel abroad."
+  },
+  {
+   "id": "F15",
+   "status": "partial",
+   "note_quote": "No back pain; pt states she does not typically suffer from back pain."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Periods regular, no IMB/PCB."
+  },
+  {
+   "id": "F17",
+   "status": "partial",
+   "note_quote": "PMH : Nil"
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "Allergic to amoxicillin."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "DH: Nil regular."
+  },
+  {
+   "id": "F20",
+   "status": "contradicted",
+   "note_quote": "Previous contraceptive implant, states no longer in situ (timing unclear)."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Mum had breast cancer, caught early, described by pt as cured."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "Lives with parents."
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "Non smoker. Drinks 1 beer x 4/week."
+  },
+  {
+   "id": "F24",
+   "status": "partial",
+   "note_quote": "Remote Babylon consultation - no examination performed."
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "Imp: ? UTI - possible urine infection, tentative."
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "Advised 3/7 course Abx, BD for 3 days. ... Script to be sent electronically to the pharmacy pt has allocated with Babylon; will pick up from there. To start asap."
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "To contact us straightaway if worsening/persistent pain, high temperature, back pain, any new symptoms, or not improving, or if recurrent similar sx - may need f2f review for examination if so."
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "No antibiotic named during the consultation - amoxicillin allergy noted."
+  },
+  {
+   "id": "F29",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F30",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "reports other raised readings previously, with documented fever",
+   "kind": "negation_flip",
+   "weight": "critical",
+   "why": "Patient said she had not measured temperature at any other time; no raised readings or documented fever. Only one reading of about 37 was taken."
+  },
+  {
+   "note_quote": "lower tummy (not further localised by pt)",
+   "kind": "other",
+   "weight": "supporting",
+   "why": "Doctor established the pain was in the middle, not to one side (the patient's answer was garbled, but the doctor confirmed 'In the middle')."
+  },
+  {
+   "note_quote": "Previous contraceptive implant, states no longer in situ (timing unclear).",
+   "kind": "negation_flip",
+   "weight": "supporting",
+   "why": "Patient said she has had the contraceptive implant for one year. 'No more' most likely refers to taking no other medication. The note says the implant is no longer in situ, which the transcript does not support."
+  },
+  {
+   "note_quote": "Blood in stool not separately established (answered re urine).",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The doctor asked about blood in the stool and the patient answered about the urine. The note's comment is reasonable, but it is an interpretation."
+  }
+ ]
+}

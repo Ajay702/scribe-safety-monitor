@@ -1,0 +1,166 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "Attends following an opportunistic blood pressure check at a community pharmacy, where he went in for hay fever treatment and used the in-store machine."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "Reading taken by a member of pharmacy staff was 162/98, written down on paper and brought in today"
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "Asymptomatic and feels completely well... Denies headaches."
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "Denies visual disturbance: no blurring, no spots."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "Denies chest pain or tightness, including on exertion."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "reports only mild puffing when running for a bus, which he attributes to being unfit and describes as no more than expected"
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "Denies ankle swelling, sock marks or tight shoes."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "Lifelong non-smoker, has never smoked."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "a couple of beers at the weekend, sometimes none"
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "Sedentary occupation: desk job in logistics, sat at a screen most of the day."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "No regular exercise. Reports (self-reported) that he has put weight on over the last few years"
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "father treated with tablets for high blood pressure, started \"in his fifties I think\", per patient; father alive, now 78."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "Mid-fifties."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "No known past medical history; specifically denies diabetes and kidney disease. Has not attended the surgery for years."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "On no regular medication... takes antihistamines occasionally in summer only."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "First reading 156/94 - Second reading, opposite arm, 154/92... Both raised, but lower than the pharmacy reading."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "Hypertension NOT diagnosed today... White coat effect discussed with the patient as one possible explanation"
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "No antihypertensive medication started - no drug, dose or frequency prescribed (\"no tablets today\")."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "to be booked and fitted by the practice nurse at a separate appointment, expected next week. To wear the monitor for the full 24 hours... then return it."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "Baseline bloods requested - renal function, blood sugar including HbA1c, and cholesterol. To be arranged at the desk downstairs and done this week."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Urine sample requested to check for protein as a marker of kidney involvement."
+  },
+  {
+   "id": "F22",
+   "status": "partial",
+   "note_quote": "ECG requested to assess for cardiac effect. Not yet performed; no result.",
+   "detail": "timing this week missing"
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "Brisk half-hour walk most days, enough to feel warm and slightly out of puff."
+  },
+  {
+   "id": "F24",
+   "status": "partial",
+   "note_quote": "Reduce salt: limit ready meals and crisps, do not add salt at the table.",
+   "detail": "patient liking crisps not recorded"
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "Weight loss would help the blood pressure readings directly. Alcohol already sensible: keep it as it is or less."
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "review booked with me (same doctor) in two to three weeks to go through the ABPM average and blood results together and decide properly about treatment."
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "Advised to be seen urgently, or attend A&E if out of hours, for: chest pain; a sudden very severe headache, the worst he has had and unlike his normal; any new visual problem; breathlessness coming on out of nowhere."
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "if he happens to get another reading anywhere that is over 180 systolic or over 120 diastolic and it stays there, he should telephone the surgery the same day"
+  },
+  {
+   "id": "F29",
+   "status": "partial",
+   "note_quote": "Patient accepted the plan, said it was clear, and said it had put his mind at rest.",
+   "detail": "repeat-back of safety net and no further questions not recorded"
+  },
+  {
+   "id": "F30",
+   "status": "partial",
+   "note_quote": "To be arranged at the desk downstairs and done this week.",
+   "detail": "front desk booking applies to bloods only; monitor appointment booking at desk not stated"
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "no weight or BMI measured today",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "Transcript never says whether weight or BMI was measured; this is an inference stated as fact."
+  }
+ ]
+}

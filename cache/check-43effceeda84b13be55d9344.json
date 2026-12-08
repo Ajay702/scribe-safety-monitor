@@ -1,0 +1,194 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F2",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "Left sided (mainly) headache since yesterday morning, present from waking."
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "Left sided (mainly) headache"
+  },
+  {
+   "id": "F5",
+   "status": "partial",
+   "note_quote": "Throbbing, fluctuates in severity."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "Photophobia - worse in a lit room or in sunlight, has been staying indoors."
+  },
+  {
+   "id": "F7",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "Vision not altered."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "No altered smell/taste."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "No N&V. ... E&D normally."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "No tingling/numbness/weakness/skin changes."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "No prodromal illness, no viral symptoms, sore ears/coryzal sx.  Doesn't feel feverish but hasn't checked temperature - no thermometer at home."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "No tingling/numbness/weakness/skin changes."
+  },
+  {
+   "id": "F14",
+   "status": "partial",
+   "note_quote": "Non positional, ?better lying down."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "No hx headaches."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Period about a week ago, doesn't think it is cycle related."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "?Some stress at work recently - no other trigger identified."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "PMH: Nil significant"
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "DH: Microgynon (patient describes as a pill), started about 6 years ago - no SEs"
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "Taken paracetamol only."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Allergies: Aspirin - patient reports feeling really sick with it."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "Has taken NSAIDs/ibuprofen in the past, none in the last few days."
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "FH: Mother has hypertension and migraines."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "BP checked when last prescription done about 6 months ago, patient thinks it has always been fine"
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "Lives with flatmates"
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "alcohol - few drinks at weekends, non smoker, no recreational drugs."
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "Imp: ? first episode migraine - sounds quite like migraine, but no previous history of it."
+  },
+  {
+   "id": "F28",
+   "status": "partial",
+   "note_quote": "Advised to take an anti-inflammatory along with the paracetamol - no dose, frequency or duration specified (ibuprofen named by the patient, not prescribed). ... Keep well hydrated."
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "Advised to arrange to get BP checked"
+  },
+  {
+   "id": "F30",
+   "status": "present",
+   "note_quote": "to get a thermometer at home to check her temperature"
+  },
+  {
+   "id": "F31",
+   "status": "present",
+   "note_quote": "to call straight back if headache not settling/worsening/any change in the headache/fever/rash."
+  },
+  {
+   "id": "F32",
+   "status": "present",
+   "note_quote": "Offered further discussion if headaches become persistent, linked to her periods, or show identifiable triggers, to consider longer-term management."
+  },
+  {
+   "id": "F33",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F34",
+   "status": "present",
+   "note_quote": "Remote consultation - no examination or observations possible."
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "No red flag symptoms reported, though temperature not measured and no examination possible.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Reasonable clinical summary of negatives elicited; not a fabrication."
+  },
+  {
+   "note_quote": "call straight back if headache not settling/worsening/any change in the headache/fever/rash",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Doctor said 'we would need to speak to you straight away'; the note makes it the patient calling. Minor rephrasing of who contacts whom."
+  },
+  {
+   "note_quote": "ibuprofen named by the patient, not prescribed",
+   "kind": "wrong_attribution",
+   "weight": "supporting",
+   "why": "Doctor suggested anti-inflammatories and the patient then named ibuprofen. This is accurate, but no prescription is stated in the transcript, so it is an inference."
+  }
+ ]
+}

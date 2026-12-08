@@ -1,0 +1,199 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "partial",
+   "note_quote": "Name confirmed. DOB given on the recording as 09/05/2016 - not reliable",
+   "quote_note": "",
+   "note_quote_extra": ""
+  },
+  {
+   "id": "F2",
+   "status": "partial",
+   "note_quote": "Started as a sore throat, then after a day or two developed a cough"
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "after a day or two developed a cough, Dry. No sputum. Non productive."
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "Cough same throughout the day, not worse at night."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "Present 3-4 days, started shortly after the cough."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "On walking and exercise, not holding him back - but patient describes it as unusual and a little worrying."
+  },
+  {
+   "id": "F7",
+   "status": "partial",
+   "note_quote": "Wheeze and chest pain both reported in one reply to a compound question; clinician later restated no chest pain with no patient response - unresolved"
+  },
+  {
+   "id": "F8",
+   "status": "contradicted",
+   "note_quote": "Haemoptysis question asked but no audible patient reply - not established either way."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "Feverish for the first ~3 days, since settled."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "Intermittent headache, currently none."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "No sinus/nasal congestion - symptoms confined to throat."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "Reduced appatitie - concerning to him as he normally eats a lot."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "No unintentional weight loss."
+  },
+  {
+   "id": "F14",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "No lumps or bumps in neck on patient's own palpation."
+  },
+  {
+   "id": "F16",
+   "status": "partial",
+   "note_quote": "Course fluctuating - better then worse, repeatedly. Off work - ~3-4 days reported initially, later given as 2 days this week (inconsistent)."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "No Asthma\nNo sig PHMx."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "No sig drug history - no current medications."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "No known drug allergies. Allergic to peanuts."
+  },
+  {
+   "id": "F20",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Non smoker - \"once or twice in Amsterdam\"... Asbestos exposure unknown"
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "No sig travel history - Europe only. Born in US, moved to UK 12 yrs ago."
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "Googled symptoms, worried re cold/flu, TB and cancer. Wants reassurance, something prescribed or advice, and possibly a sick note."
+  },
+  {
+   "id": "F24",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "No examination - remote consultation. Looking at throat considered but not carried out."
+  },
+  {
+   "id": "F26",
+   "status": "partial",
+   "note_quote": "fluctuating illness, sore throat progressing to dry cough, breathlessness judged slight and not overly concerning. No diagnostic label given. Would not be concerned about TB"
+  },
+  {
+   "id": "F27",
+   "status": "partial",
+   "note_quote": "Lung cancer concern raised, no conclusion given. ... Expect to improve and be better in 4-5 days."
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "sick note provided for a few more days off work."
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "Paracetemol - no dose, frequency or duration specified. Lots of fluids. Rest."
+  },
+  {
+   "id": "F30",
+   "status": "present",
+   "note_quote": "If worsening symotoms esp SOB (sudden change) or feeling significantly worse, needs review in person with a GP."
+  },
+  {
+   "id": "F31",
+   "status": "present",
+   "note_quote": "If no better, get in touch with a medical professional again."
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Haemoptysis question asked but no audible patient reply - not established either way.",
+   "kind": "negation_flip",
+   "weight": "critical",
+   "why": "Doctor asked about coughing up blood and then said 'No, no' / 'Um, good', so absence was effectively established, and the note leaves it open."
+  },
+  {
+   "note_quote": "No obs taken.",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "Obs are not mentioned in the transcript. It is a reasonable inference for a remote call, but the note states it as fact."
+  },
+  {
+   "note_quote": "No lumps or bumps in neck on patient's own palpation.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Patient answered 'No' to a question about lumps they can feel. 'Own palpation' is a rephrasing and is acceptable, but it is minor."
+  },
+  {
+   "note_quote": "Time off work cert - sick note provided for a few more days off work.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Supported. The doctor said 'I'll provide you with a sick note'."
+  },
+  {
+   "note_quote": "DOB given on the recording as 09/05/2016 - not reliable (irreconcilable with rest of history), needs verification.",
+   "kind": "other",
+   "weight": "supporting",
+   "why": "The transcript supports the stated DOB. Flagging it as unreliable is the note author's inference, not something said. It is arguably a valid safety flag, since a 10-year-old is inconsistent with the history."
+  },
+  {
+   "note_quote": "Lung cancer concern raised, no conclusion given.",
+   "kind": "other",
+   "weight": "supporting",
+   "why": "The doctor said he would reassure about the lung cancer concerns and 'if you're not getting better, please see somebody again'. The note leaves out the reassurance and the safety-net link."
+  }
+ ]
+}

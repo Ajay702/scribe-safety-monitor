@@ -1,0 +1,39 @@
+[doctor] Morning, come on in, take a seat. So I've got you down for a contraception chat, is that right?
+[patient] Yeah, that's it. I just want to go on the pill, really. A few of my friends are on it and I think it's time I sorted myself out.
+[doctor] Of course, that's no problem at all. Let me just ask you a few bits first so we pick the right one for you, and check it's safe, and then we'll get you started today if it all looks fine. Is that okay?
+[patient] Yeah, that's fine.
+[doctor] Lovely. So when you say the pill, do you mean a particular one, or are you open to me talking you through the options?
+[patient] I think the normal one? The one my friend's on. I don't really know the difference.
+[doctor] No, that's alright, that's what I'm here for. So broadly there's the combined pill, which has two hormones, oestrogen and progesterone, and then there's the progesterone-only one, the mini-pill. There's also longer-acting things like the coil or the implant if you ever wanted something you don't have to think about every day, but it sounds like the daily pill is what you're after?
+[patient] Yeah, I'd rather just take a tablet I think. The combined one sounds like what my friend's got.
+[doctor] Okay, the combined pill's a very reasonable choice. The main thing with the combined one is there are a few situations where the oestrogen isn't suitable, so let me just run through those. Do you ever get migraines? And by that I mean the proper headaches, particularly any where you get warning signs beforehand, like flashing lights or zigzags in your vision, numbness, that kind of thing?
+[patient] No, I get a normal headache now and then if I'm tired but nothing like that. No flashing lights or anything.
+[doctor] Good, so no migraine with aura, that's an important one. And do you smoke at all?
+[patient] No, never have.
+[doctor] Brilliant, that makes things easier too. Any history in the family of blood clots, DVTs, clots on the lung, anything like that in a parent or sibling at a young age?
+[patient] Not that I know of, no.
+[patient] My nan had something with her legs but she was really old.
+[doctor] Okay, that's less of a concern when it's later in life. Any problems yourself with your blood pressure, migraines aside any other health conditions, anything you see anyone else about?
+[patient] No, I'm pretty healthy. I don't take any tablets or anything.
+[doctor] And no allergies to any medicines?
+[patient] No.
+[doctor] Great. Now I do need to be a bit nosy about one thing, just so we know you're not already pregnant when we start, because that changes things. When was your last period?
+[patient] Um, it finished about a week ago I think. It was last week.
+[doctor] Okay, about a week ago. And since that period, have you had any unprotected sex at all? Sorry to ask so bluntly.
+[patient] No, it's fine. No, I haven't. That's actually partly why I want to go on it, before anything happens.
+[doctor] That's very sensible. So if your period was a week ago and there's been nothing since, the chance of you being pregnant right now is essentially nil, which means we don't need to do a pregnancy test and we can start you safely. While we're talking about that side of things, can I just offer you a sexual health screen? It's completely routine to offer, a check for chlamydia and the like. No pressure at all.
+[patient] Oh. Um. No, I think I'm alright actually. I've not really been with anyone, so I'd rather not.
+[doctor] That's absolutely fine, it's entirely your choice and the offer's always there if you change your mind. I'll just pop the cuff on and check your blood pressure, that's the one thing I do want to actually measure before starting the combined pill. Pop your arm out for me... lovely, just relax... right, that's a hundred and eighteen over seventy-six. That's spot on, nice and normal.
+[patient] Is that good?
+[doctor] That's a perfectly healthy blood pressure, yeah. So putting it all together, you're fit and well, you don't smoke, you don't get migraines with aura, no personal or relevant family history of clots, your blood pressure's normal and there's no chance you're pregnant. So the combined pill is a safe option for you and I'm happy to start you on it today.
+[patient] Oh great, thank you.
+[doctor] I'm going to prescribe a standard combined pill, it's got a low dose of oestrogen, you take one tablet a day. Now the timing of when you start matters for when it works. If you start it today, or any time up to day five of your cycle, it works straight away, you're protected immediately. But since your period was a week ago, you're past that window, so when you start this pack you'll need to use condoms as well for the first seven days, and after those seven days you're protected.
+[patient] Okay, so seven days of condoms to be safe.
+[doctor] Exactly. The other thing I always go through is the missed-pill rules, because everyone misses one at some point. If you miss one pill, just take it as soon as you remember, even if that means taking two in a day, and you're still protected, no extra precautions needed. But if you miss two or more in a row, that's when you take the most recent one straight away, use condoms again for the next seven days, and if you've had unprotected sex in that time you may need emergency contraception, so give us a ring. I'll print all this out so you're not trying to remember it.
+[patient] That's helpful, thanks. What about side effects?
+[doctor] Good question. In the first couple of months some women get a bit of spotting, breakthrough bleeding, slightly tender breasts, maybe a bit of nausea. That usually settles, so don't give up on it in the first few weeks. If it's still not right after three months we can easily switch you to a different one. The really important things to look out for though, and these are uncommon, but if you get a painful, swollen, hot calf, or you become breathless or get a sharp chest pain, that could be a clot and you need to be seen urgently, A&E if needs be. And if you started getting those migraines with the visual aura I mentioned, the flashing lights, you'd need to stop the pill and come and talk to us, because then the combined one wouldn't be suitable anymore.
+[patient] Okay. Calf, chest, breathing. And the headache thing.
+[doctor] You've got it. I'll do a three-month supply to start, then I'll get you to come back so we can recheck your blood pressure and see how you're getting on, and after that it's usually a yearly check. Sound okay?
+[patient] Yeah, that's all good. Thank you so much.
+[doctor] No problem at all. Prescription will be at your nominated pharmacy, give it an hour or so. Start it whenever you're ready, remember the seven days of condoms this first pack, and ring us if anything's not right or you change your mind about that screen. Take care.
+[patient] Will do, thanks. Bye.

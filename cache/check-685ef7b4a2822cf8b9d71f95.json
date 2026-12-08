@@ -1,0 +1,165 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "4-5/7 hx of generally unwell with cough and cold sx, onset the Saturday before."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "Mainly dry cough, worse in mornings - sputum answer unclear, no coloured sputum established."
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "Coryza/runny nose - sniffles audible to me over the phone and agreed by pt."
+  },
+  {
+   "id": "F4",
+   "status": "partial",
+   "note_quote": "Sore throat - has not looked at back of throat himself, wonders if shouting at the football contributes."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "has not looked at back of throat himself"
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "Ears - equivocal, \"a wee bit\" but thinks all right; not examined."
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "Feeling more SOB, \"a wee bit\" - confirmed after an initial denial."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "No chest pain."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "Feeling hot/cold and sweaty at night, disturbing his sleep and waking his wife. Subjective fevers only - temp not measured, has not used a thermometer."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "No nausea/vomiting\nDiarrhoea day 1 only, now settled"
+  },
+  {
+   "id": "F11",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "Also stiffness on bending, elbows and knees, worse than his normal."
+  },
+  {
+   "id": "F13",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F14",
+   "status": "partial",
+   "note_quote": "diabetes - type unclear on this call (said type 2 then type 1)"
+  },
+  {
+   "id": "F15",
+   "status": "partial",
+   "note_quote": "raised BP reported to him previously by another doctor"
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "metformin, lisinopril (read off a list by pt, no doses given)"
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "aspirin occasionally prn - not long-term"
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "NKDA"
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "lives with wife, children left home"
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "works in factory/manufacturing"
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "etOH - approx 9 pints/week, around 4 on a Saturday and more on Sunday, previously told by a doctor he was drinking too much"
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "current smoker - occasional, cutting down with a vaporiser"
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "Telephone consultation - no examination possible."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "sniffles audible to me over the phone"
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "Imp: ?viral illness - possibly early flu, would expect it to settle on its own. Chest infection considered and thought unlikely"
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "Conservative mx - rest, fluids"
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "regular paracetamol if hot/cold/sweaty"
+  },
+  {
+   "id": "F28",
+   "status": "partial",
+   "note_quote": "Delayed/back-up script for amoxicillin issued today - one tablet TDS (no strength or course length specified at consultation)"
+  },
+  {
+   "id": "F29",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F30",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F31",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F32",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": []
+}

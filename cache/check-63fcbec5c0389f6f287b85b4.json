@@ -1,0 +1,175 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "she slipped on the stairs while doing laundry. She states she tried to catch herself with her arms outstretched."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "immediate onset of pain and swelling in her right wrist"
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "sustained this injury yesterday morning"
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "She denies any previous injuries to her right arm."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "rates her pain level as a 9/10"
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "partially eased by ibuprofen ... icing and wrapping her right wrist with an ACE wrap"
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "denies any radiation of the pain, which is localised along the wrist"
+  },
+  {
+   "id": "F8",
+   "status": "contradicted",
+   "note_quote": "Neurological: Denies any numbness or tingling to the digits of the right hand. (HPI does say: reports a little tingling in her right hand)"
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "aggravated by movement ... resting her arm straight on a pillow at about desk height alleviates some of her pain"
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "The patient has a 2-week vacation planned in 1 month."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "NECK: No adenopathy. No thyromegaly. ... No carotid bruit."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "No murmurs, gallops or rubs ... Lungs clear to auscultation bilaterally."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "No bilateral lower extremity edema ... Palpabale pulses to the bilateral lower extremities."
+  },
+  {
+   "id": "F14",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "Tenderness to palpation both medially and laterally. Pain on flexion and extension ... Pain with radial deviation. Pain with wrist abduction and adduction."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "is able to make a partial fist"
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "The metacarpals are intact. Obvious swelling and bruising. Tenderness on palpation throughout. Bony crepitus felt, with evidence of a potential fracture."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "Elevated at 140/70 mmHg, attributed to pain."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "80 beats per minute, mildly elevated"
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "97.2 degrees F. Afebrile."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Respiratory Rate: 20 breaths per minute."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "fracture appears extra-articular ... Dorsal angulation of the distal fracture fragment ... An ulnar styloid fracture is present."
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "Right wrist Colles fracture."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "has been placed in a brace to the right arm and wrist ... wearing a brace for 6 weeks"
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "recommended that we proceed with a right wrist ORIF with screw fixation ... as soon as possible to ensure adequate healing and to limit malformation"
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "admitted to the hospital for an overnight stay"
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "Ultram 50 mg every 6 hours to treat her pain"
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "A few weeks after surgery, the patient will initiate formal physical therapy ... approximately 3 times per week."
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "may have to postpone this ... follow up with me in 4 weeks for reassessment ... whether her planned vacation can go ahead."
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Neurological: Denies any numbness or tingling to the digits of the right hand.",
+   "kind": "negation_flip",
+   "weight": "critical",
+   "why": "Patient reported a little tingling in her fingers. The ROS reverses this and contradicts the HPI."
+  },
+  {
+   "note_quote": "Heart Rate: 80 beats per minute, mildly elevated, also attributed to pain.",
+   "kind": "fabrication",
+   "weight": "supporting",
+   "why": "The clinician attributed only the BP elevation to pain. He gave no cause for the heart rate."
+  },
+  {
+   "note_quote": "no date has been arranged today",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "Nothing was said about whether a surgery date was or was not arranged."
+  },
+  {
+   "note_quote": "right wrist ORIF with screw fixation",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The clinician said surgery to straighten the wrist and put in screws. He never named ORIF."
+  }
+ ]
+}

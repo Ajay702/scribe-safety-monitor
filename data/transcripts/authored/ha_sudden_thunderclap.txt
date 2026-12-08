@@ -1,0 +1,56 @@
+[doctor] Morning, come in, have a seat. So I've got you down for a headache today, is that right?
+[patient] Yeah. I've had this headache and it's just not really shifting, so I thought I'd better get it looked at.
+[doctor] Okay. Let's go right back to the start. When did it begin?
+[patient] That's the thing, I'm not totally sure. It was there when I woke up yesterday morning. I just sort of came round and it was already there.
+[doctor] Right, so it was present when you woke. This is an important one, so bear with me. Did it come on suddenly, like a switch being flicked, all at its worst in a second or two? Or did it sort of build up gradually over minutes or hours?
+[patient] Um... I honestly don't know. I was asleep, so I didn't feel it start. I just woke up and it was there.
+[doctor] That's a completely fair answer, I just want to be sure I'm not missing anything. Some people get a headache that hits like being struck on the back of the head, what we call a thunderclap, peaks instantly. Did it feel anything like that, at any point?
+[patient] I couldn't say. By the time I was properly awake it was just there, the same as it is now. I didn't feel a moment where it suddenly hit.
+[doctor] Okay. And would you say it's the worst headache you've ever had?
+[patient] I don't really get headaches normally, so I haven't got much to compare it to. It's bad, it's been there two days, but I don't know if it's the worst ever. I just don't know.
+[doctor] No, that's fine, I'd rather you said you don't know than guess. So just so I've got it straight, you can't tell me whether it started suddenly or gradually, because you were asleep when it began, and you're not sure if it's the worst ever. That's okay, I'll work with that.
+[patient] Yeah. Sorry I'm not being more helpful.
+[doctor] You're being very helpful, honestly. Where is the pain, can you point to it?
+[patient] It's sort of all over, but mostly the back of my head and into my neck a bit.
+[doctor] And what's it like, throbbing, pressing, tight?
+[patient] More of a pressure. Constant. It doesn't really throb.
+[doctor] Has it changed at all over the two days, better, worse, the same?
+[patient] Pretty much the same. Painkillers take the edge off for a bit and then it comes back.
+[doctor] What have you taken?
+[patient] Just paracetamol, couple of times a day. I had some ibuprofen this morning too.
+[doctor] Okay. Now some specific things I need to ask. Have you been sick, or felt sick with it?
+[patient] No, not sick. A little off my food maybe but no vomiting.
+[doctor] Any problem with your vision, blurring, double vision, blind spots, anything like that?
+[patient] No, vision's been fine.
+[doctor] Does light bother you, or noise?
+[patient] Not really, no more than usual.
+[doctor] Any weakness or numbness anywhere, in your face, an arm, a leg? Any trouble with your speech, or anyone said you've seemed muddled?
+[patient] No, nothing like that. I feel normal in myself, just this headache.
+[doctor] Any fever, have you felt hot and shivery, or had a temperature?
+[patient] No, I don't think so. I've not felt feverish.
+[doctor] Any rash come up anywhere?
+[patient] No, no rash.
+[doctor] And your neck, is it stiff, does it hurt to put your chin to your chest?
+[patient] It aches a bit where the headache goes into it, but I can move it alright.
+[doctor] Okay. Any recent head injury, a bump or a fall?
+[patient] No, nothing.
+[doctor] Are you on any regular medications? Anything for blood pressure, any blood thinners?
+[patient] No, nothing regular. I don't take anything usually.
+[doctor] Any allergies to medicines?
+[patient] No, none that I know of.
+[doctor] Right. Let me have a look at you. I'm going to check your blood pressure, have a look in the backs of your eyes, and test a few things. Just look straight ahead at the wall for me... okay. Follow my finger with your eyes, keep your head still... good. Big smile, show me your teeth... push against my hands... and this side... good. Now let me just feel and move your neck gently. Chin down towards your chest for me, does that bring the headache on sharply?
+[patient] No, it's a bit achy but it doesn't shoot.
+[doctor] Okay, you can relax. So, your blood pressure's fine, the backs of your eyes look normal, no swelling there, your power's normal and equal on both sides, your face is symmetrical, your eye movements are normal, and your neck moves reasonably without that sharp meningitis-type stiffness. There's no fever today and no rash. All of that is reassuring as far as it goes.
+[patient] So it's probably nothing serious then?
+[doctor] Here's where I've got to be straight with you. Most headaches like this turn out to be benign, tension-type or similar. But there's one thing I genuinely can't rule out, and that's whether this came on suddenly, because you were asleep when it started and can't tell me. A sudden, severe, came-on-in-an-instant headache can occasionally be a bleed around the brain, a subarachnoid haemorrhage, and the examination being normal does not exclude that. Because I can't confidently say this wasn't sudden in onset, I'm not willing to just reassure you and send you home.
+[patient] Oh. Okay, that's a bit scary.
+[doctor] I don't want to frighten you, and the odds are still that this is something far more ordinary. But the safe thing, and what I'm going to arrange, is for you to be assessed urgently today. I'm going to refer you to the same-day acute medical team at the hospital. They can examine you again and, if they feel it's warranted, do a scan of your head and potentially other tests to look for or rule out a bleed. I want that to happen today, not in a few days.
+[patient] Right. So I should go to the hospital now?
+[doctor] Yes. I'll ring through and send the referral while you're here so they're expecting you. Is there someone who can take you, rather than you driving yourself?
+[patient] Yeah, my partner can take me.
+[doctor] Good. Now, importantly, while you're waiting or on the way, I want you to know what would mean you need to call 999 straightaway rather than wait for the appointment. So: if the headache suddenly becomes much, much worse, the worst you've ever felt, like being hit; if you start vomiting; if your neck becomes stiff and painful; if you get any change in your vision, or weakness, numbness, slurred speech; or if you become drowsy, confused or hard to wake, or you have a seizure. Any of those, it's 999, do not wait.
+[patient] Worst ever, vomiting, stiff neck, vision or weakness, drowsy. Got it.
+[doctor] That's exactly it. And nothing's been ruled out yet today, this is the start of the process, not the end. The hospital team will take it from here. You can keep taking the paracetamol in the meantime, but no more than the packet says. Are you alright to head over now?
+[patient] Yeah. Thank you. I'm glad I came in.
+[doctor] You did the right thing. I'll get that referral sent now. Take care, and go straight there.
+[patient] Thanks. Bye.

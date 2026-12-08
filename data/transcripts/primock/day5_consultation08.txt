@@ -1,0 +1,144 @@
+Patient: Hello.
+Doctor: Hi there, it's Doctor Smith from Babylon. Can you confirm your name, date of birth and your address, please?
+Patient: Uh, <UNIN/> date of birth twenty second of december, nineteen ninety. Uh, address, uh, <INAUDIBLE_SPEECH/> sixteen <UNIN/> avenue.
+Doctor: OK, that's fine. <UNIN/> Are you in a private place so you can have a consultation?
+Patient: Yeah, sure.
+Doctor: What can I do for you today?
+Patient: So, um, recently I'm wheezy. Uh, I have feel like kind of short of breath.
+Doctor: OK, and how long has that been going on for?
+Patient: Mmm, two, three days. Yeah, quite recently.
+Doctor: And have you ever had similar symptoms in the past?
+Patient: Um, I think so. It was a while before, yeah, but I can't remember.
+Doctor: As, was that as an adult or as a child?
+Patient: Sorry? Oh, as a <UNIN/>, as a adult, yeah.
+Doctor: How long ago was that?
+Patient: Sorry?
+Doctor: How long ago was that, that you had similar symptoms?
+Patient: I can't remember, sorry.
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: And any problems with wheezing when you were a child or any asthma?
+Patient: Uh, yes, I had asthma. I also had, uh, <UNIN/> hay fever and <UNIN/> <UNSURE>eczema</UNSURE> <UNIN/>, sorry.
+Doctor: OK, and <UNIN/> when you were a child how bad was your asthma?
+Patient: Uh, it's quite bad.
+Doctor: Did you have to take medication?
+Patient: Yeah, I take the asthma inhaler.
+Doctor: Do you know which ones you took?
+Patient: No, I can't remember.
+Doctor: And did you ever have to go to hospital with it?
+Patient: Yeah, sometimes.
+Doctor: Did you ever get severely unwell, have to be on intensive care unit or anything like that?
+Patient: No, not that bad but still, sometimes, need to go to hospital to check if it goes well.
+Doctor: Did you have to miss school?
+Patient: Uh, yeah, occasionally.
+Doctor: OK. And when do you think it last, when do you think that asthma stopped? At what age did you get to a point where you weren't taking medication anymore?
+Patient: Mmm.
+Patient: Few years ago, like, three or four years ago I think? Yeah.
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: And so this time, how did it start? Did you have any other symptoms? Any chest pain, temperature, cold symptoms, anything like that?
+Patient: Yeah, so I have, I have cough and cough a lot, and I have a fever. Um, I also used to walk to work but recently I can't because it's, I, I feel like very short of breath and sometimes I feel like I can't even finish <UNIN/> sentence is quite difficult to, to complete the, the the talking sometimes, yeah. Occasionally.
+Doctor: Right. Have you coughed any phlegm up or anything like that?
+Patient: No.
+Doctor: Any, any, um, blood in there when you cough?
+Patient: No, I don't think so.
+Doctor: OK. And any chest pain?
+Patient: No chest pain, no.
+Doctor: Have you been woken up at night time at all?
+Patient: No, just daytime working, yeah.
+Doctor: Have you been able to do any exercise?
+Patient: No, I can't.
+Doctor: OK, and do you have a peak flow meter at home, where you measure your breathing?
+Patient: Sorry?
+Doctor: You have what's called a peak flow meter, which you breathe into to get a score on your breathing?
+Patient: No, no.
+Doctor: And do you normally take any asthma inhalers over the last few years?
+Patient: Yes, yeah.
+Doctor: You do? So you said you stopped them three to four years ago?
+Patient: <INAUDIBLE_SPEECH/>
+Patient: Ohh, um, when I had asthma I used to take this inhaler, yeah.
+Doctor: OK. How about over the last three to four years?
+Patient: Yeah.
+Doctor: Have you taken any medication?
+Patient: Um, I took salbutamol? Salbutamol? Yeah.
+Doctor: OK, so you, you normally take that do you? Or is that just recently?
+Patient: Normally, yeah.
+Doctor: OK, and how often do you normally need it?
+Patient: Every, every few weeks? I'm not sure.
+Doctor: OK. What about when you exercise normally, do you have to use medication? Uh, inhalers?
+Patient: <UNIN/> Yeah, yeah, a bit.
+Doctor: Pardon?
+Patient: Yeah.
+Doctor: OK, um, and do you take any other medications?
+Patient: No, nothing else.
+Doctor: Any other medical problems?
+Patient: Uh, I have, uh, hay fever as well.
+Doctor: OK, do you take anything for that?
+Patient: No.
+Doctor: And any allergies to medications?
+Patient: No, no allergies.
+Doctor: Do you smoke?
+Patient: No, I don't smoke.
+Doctor: Do you drink any alcohol regularly?
+Patient: Yeah, one glass.
+Doctor: How often? Have a glass of what?
+Patient: Today, yeah.
+Patient: Uh, one glass of wine.
+Doctor: Every, how often did you say?
+Patient: Every two or three days? Depends, yeah.
+Doctor: And who do you live with at home?
+Patient: Yeah.
+Doctor: Who do you live with at home?
+Patient: Yeah, <UNIN/>.
+Doctor: Who do you live with, do you live on your own, or do you live with
+Patient: I live with my partner.
+Doctor: OK, and what's your job, day-to-day?
+Patient: Uh, I'm engineer.
+Doctor: And have you been at work in the last few days?
+Patient: No I can't because I used to walk <INAUDIBLE_SPEECH/> walk to work, but recently I, I work from home or sometimes I take sick leave, yeah.
+Doctor: OK, and when, at the moment, are you, um, feeling short of breath when you're sitting still? Or just when you walk?
+Patient: No.
+Patient: Just walk or sometimes, but currently I feel, I feel well.
+Doctor: Are you able to get <UNIN/> up and down the stairs OK?
+Patient: Yeah.
+Doctor: Right, OK. Um, and did you say you were finding it hard to complete your sentences?
+Patient: Yeah, sometimes.
+Doctor: OK, um.
+Patient: Yeah, <INAUDIBLE_SPEECH/>, days, yeah.
+Doctor: Right, OK. Um, I mean, it sounds like you've had a flare up of your asthma. It could be, um, triggered by, if there's more pollen around, or there may be, you may have a viral infection, causing it to get worse.
+Patient: Mm-hmm.
+Patient: Mm-hmm.
+Doctor: Did you say you checked your temperature already?
+Patient: Yes, I checked, I have fever <INAUDIBLE_SPEECH/>.
+Doctor: Was it normal?
+Patient: Yeah, yeah.
+Doctor: <UNIN/> What was your temperature?
+Patient: Uh, thirty seven, yeah.
+Doctor: OK, that's fine. Um, have you got an asthma inhaler at home?
+Patient: Yeah.
+Doctor: OK. So what I would suggest is you take it more regularly than you are doing at the moment. Have you got, um, a spacer at home?
+Patient: Mm-hmm.
+Patient: Um, do you want to show me how to do it or somehow?
+Doctor: Um, do you have a spacer at home?
+Patient: No.
+Doctor: OK. Um, what I can do is, I can prescribe you a peak flow meter so we can check your breathing level and a spacer to use your inhaler a bit more efficiently, which the pharmacist can show you how you use that when you pick it up.
+Patient: Yeah, sure.
+Doctor: Um, and if you increase it so you're taking it two to four puffs, like, every four hours?
+Patient: Mm-hmm.
+Doctor: Initially, um, if you get a high temperature or your wheezing is getting worse, you need to call us back straightaway so we can just advise you further with that.
+Patient: OK.
+Doctor: And it will be a good idea when you're feeling better if we can arrange just a review, just to see how your asthma is, because we may need to start some other medication for you.
+Patient: OK, sounds good, yeah.
+Doctor: You could arrange a review in a week or so, um, but, but before that and if you're, if you're feeling worse.
+Patient: In a week, right? OK.
+Doctor: OK, and the other thing to do would be to take a regular antihistamine.
+Patient: Mm-hmm.
+Doctor: Which you can get from the pharmacy, I can put a <UNIN/> on your notes about what to take.
+Patient: Yeah.
+Patient: Yeah, they'll be helpful.
+Doctor: And then if you, when you get the peak flow meter, if you can take, the pharmacist can show you how to use it, and if you can record a value first thing when you wake up.
+Patient: Mm-hmm.
+Doctor: And in the evening over the next week, and then we can discuss that over the phone when we look at the figures and see whether you need to go on another inhaler as well.
+Patient: Oh, awesome, thank you.
+Doctor: Have you got any questions?
+Patient: Um, no, that's fine, yeah, thank you very much.
+Doctor: Thanks a lot, bye.
+Patient: <INAUDIBLE_SPEECH/>

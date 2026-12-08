@@ -1,0 +1,242 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Patient identity confirmed: DOB 20/04/1990; address 5 Kings Place",
+   "section": "other",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F2",
+   "text": "Patient in a private place, able to have confidential consultation",
+   "section": "other",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  },
+  {
+   "id": "F3",
+   "text": "Presenting complaint: really bad headache for about a day, onset yesterday morning on waking",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F4",
+   "text": "Pain mainly on the left side of the head",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F5",
+   "text": "Throbbing, intense headache that comes and goes, fading rather than fully resolving, varying in severity",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F6",
+   "text": "Photophobia: worse in a light room or sunlight; staying in as much as possible",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F7",
+   "text": "Still pretty bad at time of consultation, ongoing throbbing",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F8",
+   "text": "No visual problems or eyesight changes",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F9",
+   "text": "No abnormal smells or tastes",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F10",
+   "text": "No nausea or vomiting; eating and drinking OK",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F11",
+   "text": "No weakness, tingling or numbness in arms or legs",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F12",
+   "text": "No cold symptoms, runny nose or sore ears; well the day before; does not feel feverish but has not checked temperature (no thermometer)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F13",
+   "text": "No skin changes",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F14",
+   "text": "Not worse lying flat or bending forward; lying down seems to help; no worsening with cough or sneeze (no cough)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F15",
+   "text": "First ever headache; no previous regular headaches",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F16",
+   "text": "No particular relation to menstrual cycle; last period about a week ago",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F17",
+   "text": "Possible trigger: stress at work; no other recent changes",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F18",
+   "text": "No significant past medical history, hospital admissions or operations",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F19",
+   "text": "Medication: Microgynon combined contraceptive pill for about six years, no significant side effects",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "Taken painkillers for this headache: paracetamol only",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "Allergy/intolerance: aspirin, causes feeling really sick",
+   "section": "allergy",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F22",
+   "text": "Has taken NSAIDs such as ibuprofen in the past; not taken in last few days",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "Family history: mother has high blood pressure and migraines",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F24",
+   "text": "Blood pressure last checked about six months ago at pill repeat prescription, always fine as far as patient knows",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F25",
+   "text": "Lives with housemates (friends)",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F26",
+   "text": "Alcohol: a few drinks at weekends; non-smoker; no recreational drugs",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F27",
+   "text": "Assessment: sounds quite like a migraine, though no previous history of migraine",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "Plan: take an anti-inflammatory (e.g. ibuprofen) alongside paracetamol, and stay well hydrated; patient agreed to take ibuprofen (despite aspirin intolerance, NSAID discussed)",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F29",
+   "text": "Advise arranging a blood pressure check if not checked for a while",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F30",
+   "text": "Advise having a thermometer at home to check temperature",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F31",
+   "text": "Safety-net: if headache not settling, getting worse, any other change, or unwell with high temperature, or develops rash, practice needs to speak to patient straight away",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F32",
+   "text": "If persistent headaches, headaches linked to menstrual cycle, or identifiable triggers, book further discussion about longer-term management",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F33",
+   "text": "Patient understood plan; expects improvement in a day or two; no further questions",
+   "section": "other",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  },
+  {
+   "id": "F34",
+   "text": "No examination or observations performed (remote consultation)",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  }
+ ]
+}

@@ -1,0 +1,214 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Telephone consultation with Dr Smith (Babylon); patient Barbara, DOB 4 October 1984",
+   "section": "other",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F2",
+   "text": "Patient confirmed she is in a private place for a confidential consultation",
+   "section": "other",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  },
+  {
+   "id": "F3",
+   "text": "Diarrhoea started 3 days ago, initially very watery, now very loose",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F4",
+   "text": "Opened bowels at least 4 times today; lost count over the days",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F5",
+   "text": "Feels feverish, 'boiling' to the touch; temperature not measured as no thermometer",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F6",
+   "text": "Vomiting; unable to keep any food or fluids down, including water and tea",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F7",
+   "text": "Last vomited about 2 hours ago, after trying to eat breakfast this morning",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F8",
+   "text": "Passing urine OK; last passed urine about 1 hour ago; urine colour not checked",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F9",
+   "text": "No blood in stool or urine",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F10",
+   "text": "No rash",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F11",
+   "text": "Normal bowel habit: once daily in the morning; no previous diarrhoea or constipation episodes",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F12",
+   "text": "No recent foreign travel",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F13",
+   "text": "Sick contact: brother has had similar symptoms for a few days, and he says everyone at school has it; patient lives with him",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F14",
+   "text": "Abdominal pain around the navel/centre, very tender, cannot touch it; no previous abdominal pains",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F15",
+   "text": "Pain is colicky, comes and goes, with strong urge to open bowels when it comes",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F16",
+   "text": "Occasional menstrual cramps, comes and goes; no surgical history or other medical problems mentioned",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F17",
+   "text": "Regular medication: vitamin D daily; occasional ibuprofen for menstrual cramps",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "Allergies not discussed in the consultation",
+   "section": "allergy",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F19",
+   "text": "Last period 2 weeks ago; no contraception; not sexually active",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F20",
+   "text": "Does not smoke; drinks an occasional pint; no other drugs; normal diet",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F21",
+   "text": "Graphic designer, working from home today because of illness; lives with brother and mother",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F22",
+   "text": "Tried oral rehydration salts (salt-sugar mix) 3 times a day for past 2 days; symptoms not improving as she vomits everything",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "Assessment: likely infectious gastroenteritis, usually viral, possibly food-related, given brother's similar illness",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F24",
+   "text": "Concern about dehydration as she is not keeping fluids down; passing urine an hour ago is a reassuring sign",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F25",
+   "text": "Stool sample needed to exclude bacterial infection needing specific treatment, as symptoms persist for days without easing",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F26",
+   "text": "Urgent clinic appointment to be booked via the support line to check hydration and send stool sample off straight away (otherwise sample kit would be posted, causing delay)",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "Advice: continue oral rehydration salts in tiny, frequent sips to avoid overfilling the stomach and vomiting",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "Advice: simple light food only if eating, e.g. toast or biscuits; avoid fruit, vegetables and milk",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F29",
+   "text": "Safety net: if feeling more unwell in the meantime, call back and she will be seen urgently in A&E",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F30",
+   "text": "Patient agreed with plan, will see how she feels through the end of the day and hopes to avoid A&E",
+   "section": "plan",
+   "source": "patient_reported",
+   "weight": "supporting"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+[doctor] Morning, come on in, have a seat. So what can I do for you today?
+[patient] Hi. It's my stomach really. I've been getting this pain, on and off, for about six months now, and I'm just fed up with it.
+[doctor] Okay, six months, that's a while to be putting up with it. Talk me through it, where exactly is the pain?
+[patient] It's mostly down here, lower down, both sides really. It's like a cramping feeling, and I get really bloated with it, like I look pregnant by the end of the day.
+[doctor] Right, crampy, lower abdomen, both sides, with bloating. Is there a pattern to when it's worse?
+[patient] Definitely in the afternoons. And if I've eaten something big, or if I've wolfed my lunch down at my desk, it's worse maybe half an hour after.
+[doctor] And does anything ease it at all?
+[patient] Going to the toilet, actually. If I have a bowel movement it does settle down a bit.
+[doctor] Okay, that's a helpful clue. Tell me about your bowels generally, what are they like?
+[patient] It's weird, it changes. Some days it's really loose, other days it's like little pellets, hard to pass. There's no real pattern to which.
+[doctor] And have you noticed any blood in it at all, any time?
+[patient] No, never. I have seen a bit of like, clear jelly-ish stuff sometimes, mucus I guess.
+[doctor] Okay, mucus but no blood. And nothing black or tarry looking?
+[patient] No, nothing like that.
+[doctor] Good. What about your weight, has that changed at all over these six months?
+[patient] No, pretty stable actually. My appetite's fine too, if anything work makes me forget to eat properly rather than not wanting to.
+[doctor] Okay, so appetite's there, weight's steady, that's reassuring. Does the pain or the bowels ever wake you up at night, or do you ever need to rush to the toilet in the night?
+[patient] No, never at night. It's purely a daytime thing.
+[doctor] That's a really useful thing to know, actually, that pattern matters. Any fevers, feeling generally unwell with it?
+[patient] No, I feel fine in myself otherwise, just fed up with the tummy stuff.
+[doctor] Understood. Now, a couple of background questions. Is there any family history of bowel problems, bowel cancer, ovarian cancer, or things like Crohn's or colitis, anyone in the family?
+[patient] No, not that I know of. Nobody's had anything like that.
+[doctor] Good. And your periods, are they regular?
+[patient] Yeah, pretty much like clockwork.
+[doctor] Any chance you could be pregnant at the moment?
+[patient] No, definitely not, I'm not sexually active at the moment.
+[doctor] That's fine, just have to ask. Tell me a bit about your diet and day to day, what's a typical day look like?
+[patient] Honestly, not great. I drink a lot of coffee, probably four or five cups a day, and my meals are all over the place, I skip breakfast a lot and then eat really fast at my desk.
+[doctor] Okay, and how's things generally, stress-wise? You mentioned work.
+[patient] Work's been really full-on the last few months. I've noticed the bad weeks with my stomach are usually the weeks I'm most stressed, now you say it.
+[doctor] That's a really common pattern with this kind of gut. Right, is it alright if I have a feel of your tummy?
+[patient] Yeah, go for it.
+[doctor] Okay, if you can just lie back for me... and let your knees relax down... I'm just going to press gently, tell me if anything's sore. Any pain here?
+[patient] A little bit, both sides low down, but it's not agony or anything.
+[doctor] Okay, mild tenderness in the lower quadrants, both sides, that fits with what you're describing. No hardness or lumps that I can feel, nothing swollen up today, tummy's soft throughout. You can sit back up.
+[patient] So what do you think it is?
+[doctor] So based on everything you've told me, the story really does fit with something called irritable bowel syndrome, IBS. That's a condition where the gut is overly sensitive and reactive, often triggered by stress, rushed eating, caffeine, that kind of thing, and it causes exactly this pattern, cramping, bloating, an unpredictable mix of loose and hard stools, relieved by opening your bowels.
+[patient] Okay. That's what my flatmate said it probably was, actually.
+[doctor] It might well be. But I don't want to just label it that without checking a few things first, because a few other conditions can look similar early on, and it's worth ruling those out properly rather than assuming. So what I'd like to do is send off some blood tests, one of which checks for coeliac disease, which can mimic this, plus a full blood count and some inflammation markers, just to check nothing else is going on. And I'd also like a stool sample, something called a faecal calprotectin, which is a really good test for picking up gut inflammation, like colitis or Crohn's, and if that's normal it's strongly reassuring that we're dealing with IBS rather than something else.
+[patient] Okay, that makes sense. How long will results take?
+[doctor] Usually about a week for everything to come back. I'll get the blood form printed for you now, and I'll give you a pot for the stool sample to drop off at the surgery, there are instructions with it.
+[patient] Sure, no problem.
+[doctor] In the meantime, there's a few practical things worth trying. Try to eat regular meals, don't skip them, and slow down, eating on the go and rushing lunch is really unhelpful for this. I'd also cut that coffee right down, maybe one or two cups a day rather than four or five, caffeine can really wind the gut up. And have a think about fibre, sometimes gently increasing soluble fibre helps, things like oats, but we can fine-tune that once we know what we're dealing with.
+[patient] Okay, I can definitely cut the coffee down.
+[doctor] Good. And for the cramping pain itself, I'm going to give you something called mebeverine, 135 milligrams, three times a day. The trick with it is timing, take it about twenty minutes before meals, three times a day, and only on the days you need it, it's an antispasmodic so it calms the gut muscle down.
+[patient] Got it, before meals, not after.
+[doctor] Exactly. Now, I want to see you again once the results are back, so we'll book a review in about a week to ten days, and assuming everything's clear we can talk properly about IBS, what tends to help longer term, diet, that sort of thing.
+[patient] Okay, that sounds good.
+[doctor] And in the meantime, the safety-net bit, which I say to everyone. If you see any blood in your stool at any point, if you start losing weight without trying, or if the pain or your bowels start waking you up at night, I want you to come back and get seen sooner, don't wait for the review appointment. Those would change how I'm thinking about this.
+[patient] Okay, blood, weight loss, or night symptoms, got it.
+[doctor] Perfect. Any questions from you at this point?
+[patient] No, I think that's really clear, thank you.
+[doctor] No worries at all. I'll print that blood form now and get you the stool pot from reception. We'll see you in about a week.
+[patient] Great, thanks very much.
+[doctor] Take care.

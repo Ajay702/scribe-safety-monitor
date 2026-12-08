@@ -1,0 +1,145 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "Adult female patient Claire; DOB confirmed."
+  },
+  {
+   "id": "F3",
+   "status": "partial",
+   "note_quote": "No observations taken."
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "2 days of burning/stinging on passing urine"
+  },
+  {
+   "id": "F5",
+   "status": "partial",
+   "note_quote": "urinary frequency and urgency, passing small amounts"
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "urinary frequency and urgency"
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "Urine cloudy and possibly stronger-smelling. No visible blood/haematuria."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "Urine cloudy and possibly stronger-smelling."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "No fever, rigors/shivering, back/loin/flank pain, nausea or vomiting. Eating normally and well in herself otherwise."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "Suprapubic/low front discomfort on voiding only; ... No fever, rigors/shivering, back/loin/flank pain"
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "nausea or vomiting. Eating normally"
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "Suprapubic/low front discomfort on voiding only; no significant lower abdominal pain."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "Not pregnant; hormonal coil/IUS in situ."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "No vaginal discharge or itch."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "Previous 2-3 UTIs, last approx. 2 years ago, treated with antibiotics and resolved. ... Tolerated previous antibiotics."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "No known drug allergies; penicillin specifically denied."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "No regular medication other than coil."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "No known kidney problems."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "Clinical impression of uncomplicated lower urinary tract infection/bladder infection. No features of pyelonephritis"
+  },
+  {
+   "id": "F20",
+   "status": "partial",
+   "note_quote": "Discussed options: attend for urine dipstick first, self-care with fluids/analgesia alone, or back-up/delayed antibiotic prescription. Patient chose back-up prescription."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Electronic prescription sent to usual pharmacy for nitrofurantoin 100mg modified-release capsules twice daily for 3 days. Advised to take with food."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "To start only if not improving over next day or two, or sooner if worsening; once started, complete full 3-day course."
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "Advised nitrofurantoin can harmlessly discolour urine darker/brown."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "Encourage plenty of fluids and paracetamol/ibuprofen for symptom relief if tolerated."
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "Seek same-day review if fever, rigors, loin/back pain, vomiting, or feeling generally very unwell."
+  },
+  {
+   "id": "F26",
+   "status": "partial",
+   "note_quote": "If heavy visible blood in urine, confusion or marked drowsiness, use 111/A&E."
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "Return/provide urine sample for MSU to lab if no better after 3-day course or if symptoms recur."
+  },
+  {
+   "id": "F28",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": []
+}

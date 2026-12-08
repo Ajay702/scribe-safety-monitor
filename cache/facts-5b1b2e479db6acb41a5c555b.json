@@ -1,0 +1,277 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "45-year-old male with history of type 2 diabetes and mild intermittent asthma",
+   "section": "history",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F2",
+   "text": "Patient consented to recording of the consultation with an app",
+   "section": "other",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  },
+  {
+   "id": "F3",
+   "text": "Presents with right elbow pain for about 3 weeks",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F4",
+   "text": "Recently increased tennis activity (playing a lot more at a country club) before onset",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F5",
+   "text": "Pain located at the outside (lateral) part of the elbow",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F6",
+   "text": "Pain does not radiate to arm or shoulder",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F7",
+   "text": "Pain severity 8/10 with use (even reaching into cupboard), 3/10 at rest",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F8",
+   "text": "Pain character: sharp, shooting, stabbing",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F9",
+   "text": "No recent trauma, fall or pop that patient can recall",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F10",
+   "text": "Pain worse with movement, better with rest",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F11",
+   "text": "Tylenol and ibuprofen taken with little benefit; pain returns as soon as they wear off",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F12",
+   "text": "Tried ice a little without noticeable help",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F13",
+   "text": "No recent fever",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F14",
+   "text": "Home blood sugars running about 150-160, with increased candy intake after Easter",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F15",
+   "text": "Taking metformin 500 mg twice daily (increased at last visit)",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F16",
+   "text": "Asthma well controlled, no attacks; on Flovent twice daily and albuterol as needed",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F17",
+   "text": "Allergy to penicillin",
+   "section": "allergy",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "Surgical history: cholecystectomy about 10 years ago by Dr. Nelson",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F19",
+   "text": "Former high school state champion tennis player",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  },
+  {
+   "id": "F20",
+   "text": "Cardiovascular exam: grade 3/6 systolic ejection murmur, unchanged from prior exam, being monitored; otherwise normal",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "Right elbow: moderate lateral epicondylar tenderness",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F22",
+   "text": "Moderate pain with passive range of motion of right elbow",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "No palpable joint effusion of right elbow",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F24",
+   "text": "Mild pain with resisted right wrist extension",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F25",
+   "text": "Rest of physical exam normal/unremarkable",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F26",
+   "text": "Right elbow x-ray today: no acute fracture or bony abnormality, no malalignment, no joint effusion; normal",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "Assessment: acute lateral epicondylitis (tennis elbow) of right elbow, due to overuse from increased tennis",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "Rest right arm, stop tennis for 4-6 weeks, avoid repetitive stress to right arm",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F29",
+   "text": "Ice right elbow 20 minutes at least 3 times per day",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F30",
+   "text": "Brace for right forearm to be given by nurse before leaving",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F31",
+   "text": "Prescribe Ultram (tramadol) 50 mg once per day for elbow pain",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F32",
+   "text": "Follow-up in 4 weeks to reevaluate elbow; consider additional imaging and possible physical therapy referral depending on progress",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F33",
+   "text": "Assessment: type 2 diabetes with blood sugar a little out of control",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F34",
+   "text": "Increase metformin to 1000 mg twice daily",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F35",
+   "text": "Check blood sugar twice daily for next 2 weeks and report back for possible further adjustment",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F36",
+   "text": "Order hemoglobin A1c, CBC and chem-12 blood tests today",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F37",
+   "text": "Assessment: mild intermittent asthma remains under good control",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F38",
+   "text": "Continue Flovent and albuterol as tolerated, no changes; prescription refill for albuterol to pharmacy",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F39",
+   "text": "Patient understands plan; advised to ease back into activity after break and to contact if other problems arise",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  }
+ ]
+}

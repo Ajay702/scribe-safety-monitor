@@ -1,0 +1,235 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Presenting complaint: palpitations, on and off for about three weeks",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F2",
+   "text": "Palpitations described as heart racing plus flip-flop sensation, like skipping or an extra beat",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F3",
+   "text": "Sudden onset ('bang, off it goes'), often while sitting at desk",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F4",
+   "text": "Episodes usually last a couple of minutes or less; once or twice maybe 5-10 minutes (not timed)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F5",
+   "text": "No chest pain or tightness during episodes",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F6",
+   "text": "Mildly dizzy once during an episode; never fainted or lost consciousness",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F7",
+   "text": "Occurs in the daytime, usually at desk or after coffee; does not wake him/her at night",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F8",
+   "text": "Caffeine intake 5-6 cups of coffee per day plus occasional energy drinks; work stress high",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F9",
+   "text": "Alcohol: a few pints on Friday and Saturday",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F10",
+   "text": "Started pre-workout powder about a month ago, taken before the gym",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F11",
+   "text": "Medication: occasional paracetamol only",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F12",
+   "text": "No weight loss, heat intolerance, hand tremor or bowel changes",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F13",
+   "text": "Sleeping poorly, attributed to stress",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F14",
+   "text": "No personal history of heart problems; AF and stent are father's history, not the patient's",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F15",
+   "text": "Father: stent in late fifties, atrial fibrillation from early sixties, on warfarin for years",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F16",
+   "text": "No family history of sudden young death or pacemakers known; mother's side healthy and long-lived",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F17",
+   "text": "Patient is 34 years old",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F18",
+   "text": "Ex-smoker, quit two years ago; occasional vaping, trying to stop",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F19",
+   "text": "Patient worried about heart condition because of father's history",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F20",
+   "text": "No allergies discussed/recorded",
+   "section": "allergy",
+   "source": "clinician_observed",
+   "weight": "peripheral"
+  },
+  {
+   "id": "F21",
+   "text": "BP 128/78",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F22",
+   "text": "Pulse 72, regular, no obvious ectopics at the time of exam",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "Heart sounds normal, no murmurs; chest clear",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F24",
+   "text": "No ankle swelling; thyroid normal on neck palpation",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F25",
+   "text": "Assessment: examination normal; palpitations likely benign, stimulant (caffeine, energy drinks, pre-workout) picture likely, but paroxysmal arrhythmia not excluded as no episode captured",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F26",
+   "text": "12-lead ECG today as baseline, reception to arrange slot (about 5 minutes); patient agreed to wait",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "Refer for longer ambulatory heart rhythm monitor (24 hours to a few days depending on device)",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "Bloods: full blood count (anaemia), thyroid function, urea/electrolytes and kidney function; form printed, taken on way out",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F29",
+   "text": "Advice: cut caffeine right down; stop pre-workout and energy drinks completely for a couple of weeks and see if symptoms settle; patient agreed",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F30",
+   "text": "Advice: keep phone diary of episodes with timing, duration, and preceding food/drink",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F31",
+   "text": "Safety-net: return urgently or go to A&E if severe symptoms, chest pain, blackout or near-blackout, marked shortness of breath, or racing that doesn't stop (over half an hour) or is relentless; patient repeated back understanding",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F32",
+   "text": "Review after monitor and bloods are back, in about 2-3 weeks; come back sooner if anything changes",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F33",
+   "text": "Reassured patient that father's AF/stent history differs from his situation at 34 with normal cardiac exam; investigations being done to be sure",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  }
+ ]
+}

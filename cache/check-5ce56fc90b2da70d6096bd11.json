@@ -1,0 +1,193 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "partial",
+   "note_quote": "Telephone consultation - no examination possible.",
+   "quote_note": ""
+  },
+  {
+   "id": "F2",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "2-3/7 hx diarrhoea (pt says \"couple of days\", then 3 days). Initially watery, now very loose."
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "today already at least 4 x, has lost count"
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "Feels hot but hasn't checked temperature - no thermometer."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "Unable to keep anything down incl water and other fluids."
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "last vomited approx 2 hrs ago after attempting breakfast"
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "Still PUing ok. Last 1 hr ago - taken as reassuring re hydration. Not sure of colour."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "No blood in stool or urine."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "No rash."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "BH normally regular. 1 x day."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "No foreign travel."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "Brother, who lives with her, has had similar symptoms for past few days; says illness is going round his school."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "Periumbilical cramps, comes in waves with strong urge to go to the toilet, area too sore to touch."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "comes in waves with strong urge to go to the toilet"
+  },
+  {
+   "id": "F16",
+   "status": "partial",
+   "note_quote": "occasional ibuprofen for period pain."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "Vitamins incl vitamin D daily; occasional ibuprofen for period pain."
+  },
+  {
+   "id": "F18",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "LMP 2/52 ago. No regular SI. Not using contraception."
+  },
+  {
+   "id": "F20",
+   "status": "partial",
+   "note_quote": "Non smoker. Occasional alcohol - a pint from time to time."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Working from home today. ... Lives with brother and mother. ... Works as graphic designer."
+  },
+  {
+   "id": "F22",
+   "status": "contradicted",
+   "note_quote": "Has been taking own salt/sugar ORT, once daily for past 2/7, difficulty keeping down."
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "?Infective gastroenteritis - ?viral (usual cause)/?food poisoning, bacterial cause not excluded. Suggested by brother's similar illness."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "Main risk is dehydration, as not keeping fluids down. Last 1 hr ago - taken as reassuring re hydration."
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "needs stool culture sent to exclude bacterial origin - would need specific treatment if positive"
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "Urgent face-to-face appointment to be arranged via support line (no time confirmed in call) to assess hydration status and hand in stool sample, as sample can be sent straightaway from clinic rather than posting a kit out."
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "Advised to continue taking small sips ORT constantly so stomach not overfilled."
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "Bland diet only - toast/biscuits; avoid fruit, veg, milk."
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "If feels more unwell in meantime, to contact us to arrange urgent A&E assessment."
+  },
+  {
+   "id": "F30",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Has been taking own salt/sugar ORT, once daily for past 2/7",
+   "kind": "wrong_value",
+   "weight": "critical",
+   "why": "Patient said three times a day for the past two days, not once daily."
+  },
+  {
+   "note_quote": "Very regular BO, today already at least 4 x, has lost count.",
+   "kind": "wrong_value",
+   "weight": "supporting",
+   "why": "'Very regular BO' is not what the patient said. She described diarrhoea and lost count."
+  },
+  {
+   "note_quote": "As ongoing with subjective fever, needs stool culture sent",
+   "kind": "fabrication",
+   "weight": "supporting",
+   "why": "The doctor justified the sample by symptoms lasting days without easing, not by fever."
+  },
+  {
+   "note_quote": "no antibiotics given today",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "The doctor never said this. It is only implied."
+  },
+  {
+   "note_quote": "Urgency.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Urgency to open bowels was linked to pain episodes. It is reasonable but stated as a separate symptom."
+  },
+  {
+   "note_quote": "Asked about previous surgery in same question - not answered, surgical hx not established.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Accurate meta-commentary. Patient did not answer surgery, so this is supported."
+  }
+ ]
+}

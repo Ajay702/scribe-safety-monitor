@@ -1,0 +1,172 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "partial",
+   "note_quote": "Mr. Cook is a 60-year-old right-handed male referred today for evaluation of numbness and tingling of both hands.",
+   "note_quote_extra": ""
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "numbness, tingling, and pain in both hands for the past few weeks... Both hands have got worse over the last month."
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "He broke both wrists in a motor vehicle accident in 12/2019 and noticed the symptoms more once the fractures had healed."
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "his right wrist was in worse shape when he broke them. Symptoms are worse on the right than the left."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "He continues to wear a splint on the right wrist and also wears one on the left at times; he reports the splint helps."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "He reports mild stiffness in his neck."
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "he did hit his head during the car accident and was diagnosed with a contusion."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "On the right the tingling and numbness involve the middle and ring fingers and extend up the forearm; on the left they involve the ring and little fingers"
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "his fingers are sore and sometimes throb, and that they seem weaker than before, particularly when he is using them. The tingling is worse when the hands hurt, and when the pain settles the tingling seems \"dull\"."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "The symptoms are worse at night and come and go throughout the day."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "He denies complete loss of sensation in any of his fingers and can still feel, but states that they seem less sensitive than they should be."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "has been given \"nerve pain medicine\" (no name or dose given) but has not been taking it as directed."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "He currently takes Coreg for his hypertension and Lexapro for his anxiety"
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "history of prediabetes, which he has brought under control via dietary changes."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "He denies any history of thyroid issues."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Easily fatigued, weight gain... Remainder of the review of systems negative, confirmed with the patient."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "Sensation is normal on the right except pinprick sensation diminished in the 3rd and 4th fingers."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "Sensation is decreased in the 4th and 5th fingers on the left."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "Reflexes are 1+ and symmetric, 2+ knees. Toes down going bilaterally."
+  },
+  {
+   "id": "F20",
+   "status": "partial",
+   "note_quote": "Tinel's sign positive at both wrists and both elbows."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Remainder of the examination is normal."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "His symptom presentation suggests this is bilateral carpal tunnel syndrome... the nerves in his wrists are aggravated by the past trauma"
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "bilateral cubital tunnel syndrome remains a possibility."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "EMG/nerve conduction studies to be scheduled, results awaited."
+  },
+  {
+   "id": "F25",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "If still symptomatic, we can consider a referral to our Hand Clinic possibly for injections or carpal tunnel release surgery. We could also refer to an orthopedist for the same treatment."
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "Continue wearing the wrist splints in the interim."
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "in 12/2019",
+   "kind": "wrong_value",
+   "weight": "supporting",
+   "why": "Transcript says only 'last December'; the year 2019 is never stated (and DOB 1960 with age 60 is inconsistent with this)."
+  },
+  {
+   "note_quote": "numbness, tingling, and pain in both hands",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Patient described soreness/throbbing; 'pain' is a reasonable summary, so minor."
+  },
+  {
+   "note_quote": "Nerve conduction testing is required before the diagnosis can be settled.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The doctor said EMG is to pinpoint where irritation comes from; 'required before diagnosis can be settled' and 'not yet differentiated' is a mild embellishment."
+  },
+  {
+   "note_quote": "No referral has been made at this stage.",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "Not stated, though implied by referral being only a future consideration."
+  },
+  {
+   "note_quote": "(distributions as verbalised by the examiner from the patient's gestures)",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Accurate meta-comment, not a clinical claim; harmless."
+  }
+ ]
+}

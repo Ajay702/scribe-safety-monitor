@@ -1,0 +1,174 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "partial",
+   "note_quote": "Age forty eight (48)... DOB given as 01/01/1992, which is inconsistent with the confirmed age - DOB unverified",
+   "pnote": ""
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "diarrhea for 3/7"
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "Not getting better or worse since onset."
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "with central abdominal pain and vomiting"
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "central/below umbilicus, no radiation"
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "partly eased after opening bowels... Feeling of \u201cgas\u201d; says he can sometimes hear his stomach"
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "very frequent (says he needs to go again as soon as he has finished, \u201cevery ten minutes\u201d)... Now unable to go to work... Needs to stay close to a toilet."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "no blood"
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "confirmed he had some fruit (strawberries) this morning; became nauseated afterwards and vomited; no vomiting since as he is not eating"
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "Initially wondered if there was blood in the vomit but retracted this... no haematemesis."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "still eating and drinking but deliberately eating less because of toilet frequency, and thinks he is not drinking enough water"
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "PMHx : asthma, on inhaler."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "NKDA (utterance partly unclear on the recording)"
+  },
+  {
+   "id": "F14",
+   "status": "partial",
+   "note_quote": "Patient wondered whether a newly bought inhaler of a different brand caused his symptoms"
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "father died of bowel Ca approx. 10 years ago. Patient's main concern is his own risk."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Breathing at his usual asthma baseline, using inhaler a little, nothing beyond normal."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "No chest pain."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "Says walking and talking are OK, but does not walk far and is spending time at home to stay near a toilet."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "reports mild sweating over the last 4/7 and is unsure whether he had a slight temperature"
+  },
+  {
+   "id": "F20",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Reports mild pain when he presses on his own abdomen (patient-reported, not examined)."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "Remote consultation (telephone/video) - no physical examination possible."
+  },
+  {
+   "id": "F23",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "advised very unlikely to cause tummy pain of this sort"
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "less likely to be what his father had, with GP follow-up if things do not settle."
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "fluids - drink plenty because of ongoing losses."
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "Stay at home until slightly better."
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "Advised antibiotics normally do not help and can make things worse - none prescribed"
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "Safety-net: look out for developing fever/temperature"
+  },
+  {
+   "id": "F30",
+   "status": "present",
+   "note_quote": "if symptoms get much worse, see own GP in person for abdominal examination."
+  },
+  {
+   "id": "F31",
+   "status": "present",
+   "note_quote": "patient intends to wait a day or two and book if not settling."
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "DOB given as 01/01/1992, which is inconsistent with the confirmed age - DOB unverified, to be checked against the record.",
+   "kind": "wrong_value",
+   "weight": "supporting",
+   "why": "Patient corrected the birth year to 1990 in the same turn (age 48). The note keeps the retracted 1992 and raises a discrepancy that was resolved."
+  },
+  {
+   "note_quote": "no change made to inhaler therapy",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "The doctor never discussed changing or keeping the inhaler therapy."
+  }
+ ]
+}

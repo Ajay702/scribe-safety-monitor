@@ -1,0 +1,214 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Patient Jack presents with neck pain after a car accident about a week ago",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F2",
+   "text": "Mechanism: patient was hit from behind; neck and head went forward quickly (whiplash-type mechanism)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F3",
+   "text": "Pain severity 7/10",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F4",
+   "text": "Pain is not constant; felt whenever he moves his head, which is often",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F5",
+   "text": "Pain located in the back of the neck",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F6",
+   "text": "Ibuprofen tried, helped a little, pain reduced to about 5/10",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F7",
+   "text": "Pain has stayed the same, not worsening; worse with neck movement",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F8",
+   "text": "Can mostly turn neck side to side but with pain",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F9",
+   "text": "A couple of headaches early on after the accident; none lately",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F10",
+   "text": "Pain does not radiate to upper back or shoulder; stays in the neck",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F11",
+   "text": "No hearing problems or visual disturbances",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F12",
+   "text": "Past football player years ago with no neck problems",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F13",
+   "text": "Did not go to the emergency room after the accident because of cost",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F14",
+   "text": "No swelling or bruising of the neck that patient is aware of (cannot see the back of his neck)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F15",
+   "text": "Tenderness to palpation of soft tissues of the side of the neck",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F16",
+   "text": "No tenderness on palpation of the back or shoulders",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F17",
+   "text": "Pain with neck flexion",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "Severe pain with neck extension (worse than flexion)",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "Pain with neck rotation",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "Pain on lateral bending; patient unable to touch ear to shoulder",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "X-ray reviewed: no fracture or bony abnormality",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F22",
+   "text": "Assessment: neck strain / whiplash causing neck pain",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "Conservative treatment plan",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F24",
+   "text": "Prescribe Motrin (ibuprofen) 600 mg every 6 to 8 hours",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F25",
+   "text": "Prescribe Flexeril (cyclobenzaprine) 10 mg every 12 hours as needed as muscle relaxant",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F26",
+   "text": "Advised to avoid straining the neck and to move conservatively",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "Order MRI because patient did not go to hospital, to exclude concussion",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "Plan to refer to physical rehab/physical therapy or a chiropractor after MRI results, to check for nerve impingement",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F29",
+   "text": "Patient has reservations about chiropractors; doctor reassured and offered rehab/physical therapy as an alternative; patient agreed",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F30",
+   "text": "No other questions from patient",
+   "section": "other",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  }
+ ]
+}

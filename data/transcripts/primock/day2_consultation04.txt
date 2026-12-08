@@ -1,0 +1,153 @@
+Doctor: Hi there. Good morning.
+Patient: Hello.
+Doctor: Um, I'm Doctor <UNSURE>Deen Mirza</UNSURE> from GP at Hand. Nice to see you.
+Patient: Lovely to meet you.
+Doctor: OK. So, before we start your appointment. Can I please confirm your full name and date of birth?
+Patient: Uh my name is, Tracy Chapman, and, um, my date of birth is.
+Patient: <UNSURE>God</UNSURE> <INAUDIBLE_SPEECH/>. <UNIN/>, I'm forty five.
+Doctor: Just tell me how old you are.
+Doctor: <INAUDIBLE_SPEECH/>, OK. Uh, <UNSURE>and</UNSURE> could you <UNSURE>just</UNSURE> confirm the first line of your address, and your postcode?
+Patient: Uh, fifteen Babylon Street. Um, W six five <INAUDIBLE_SPEECH/>.
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: That's great, OK, thank you. Um, are you in a private place where you're OK to speak at the moment?
+Patient: Yes.
+Doctor: OK, fantastic. All right, so tell me what's been going on. You said you're, a bit short of breath. Is that right?
+Patient: Yeah, yeah, feeling very sort of breathless recently.
+Patient: Um, <UNIN/> like, I don't know, whenever I like breathe deeply, I, it sort of catches in, in the, right-hand side of my back.
+Doctor: Right, OK, OK. And how long has this been going on for now?
+Patient: Just, just today really.
+Doctor: Right, OK. Any other symptoms at the same time, uh, that you've had this pain?
+Patient: Um, well I've had a <UNIN/>, I've got a bit of slight fever, um, and, and, uh, well like, I coughed up a bit of blood on, on two occasions.
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: Right, OK.
+Patient: <INAUDIBLE_SPEECH/> what that means.
+Doctor: OK, all right. <UNIN/>, well it might, it might all be connected then. Um, and um, yesterday, before this, all of this, were you completely fine?
+Patient: Um, yeah, yeah, kind of, I <UNIN/>, I, I can sort of feel my heart beating, but <UNIN/>, other than that, no, sort of fine.
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: OK. So you can feel your heart kind of, um, beating a little bit, bit faster, do you think than normal? Is that?
+Patient: <INAUDIBLE_SPEECH/>
+Patient: <UNIN/>, I don't know I can just sort of feel it, more <UNIN/>, you know. Um, but I've, I've also, I've been feeling a bit, like a bit tired at work.
+Doctor: <UNSURE>OK</UNSURE>. Sure.
+Patient: Haven't really been, like exercising has been a bit difficult, because I've been feeling tired.
+Patient: Um, and, <UNIN/>, yeah <UNSURE>performing</UNSURE>, <UNIN/>, performing daily activities has, has been a bit harder than usual.
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: <INAUDIBLE_SPEECH/>. OK, all right. <UNIN/>, and um, how long has that been for? The tiredness and, you know, <UNIN/>, not wanting to exercise <UNSURE>and</UNSURE>.
+Patient: Um, <UNIN/>, only after, only for a couple of weeks or so.
+Doctor: Couple of weeks, OK. And then, and the last day or so that's when you get the cough and the pain in the side? And you've cough <INAUDIBLE_SPEECH/> blood, OK, all right. Um, you said you felt a bit warm. <UNIN/>, have you measured your temperature at all?
+Patient: Yep.
+Patient: Um, with the back of <UNSURE>my</UNSURE>, my hand, yes.
+Doctor: <INAUDIBLE_SPEECH/> just <INAUDIBLE_SPEECH/> with that, OK, fair enough, all right. Um, OK. And now, can I just ask? Um, do you smoke at all?
+Patient: Uh, no.
+Doctor: OK. What do you work as?
+Patient: Um, I work in an office, just a, desk job.
+Doctor: OK, all right. And, um, do you live alone?
+Patient: Uh, yes.
+Doctor: Yeah. In a flat or a house?
+Patient: Flat.
+Doctor: OK. Do you have any pets?
+Patient: Cat.
+Doctor: A cat, OK. Um, uh, uh, are you on, any medication at all? Regular medication?
+Patient: <INAUDIBLE_SPEECH/>
+Patient: Uh, yeah, um, <UNIN/>, Methotrexate, Methotrexate, that's.
+Doctor: Methotrexate. OK. <UNIN/>, what are you on that for?
+Patient: Um, I've, I've got SLE.
+Doctor: SLE, OK. Do you have any other <UNIN/>, diagnoses? Any other illnesses at all?
+Patient: No.
+Doctor: Right, OK. Um, and do you have any allergies to any medication?
+Patient: No.
+Doctor: Any other allergies at all?
+Patient: No.
+Doctor: OK. So, um, you're on, you're taking Methotrexate at the moment. When was the last time you had Methotrexate?
+Patient: Uh, this morning.
+Doctor: Ohh, you had it this morning. OK, <UNSURE>ohh</UNSURE> right, all right.
+Patient: <INAUDIBLE_SPEECH/>
+Patient: <INAUDIBLE_SPEECH/>
+Doctor: OK. Um <UNIN/>, um, couple of things I'd like to do in order to try and um, get an idea of how, unwell you are.
+Doctor: OK. Um, the first thing I'd like to do, is to try and measure your pulse.
+Doctor: So, what, the way we're gonna do this, is that, if you're, if I can get you to try and locate the pulse in your wrist.
+Doctor: <UNIN/>. Not everyone can do this, so don't worry if you can't.
+Doctor: But if you, if you can tell me whether you can feel the regular pulse. It's just under the thumb. If you put two fingers up and down like that, you might be able to feel the pulse.
+Patient: I've got it.
+Doctor: You got it, OK. Are you sure?
+Patient: Yep.
+Doctor: All right. So what I'm going to do, is I'm going to tell you when to start counting, and when to stop counting OK. So I'll just get my stopwatch up.
+Doctor: OK. So if you can, um, you've still got the pulse?
+Patient: Yep.
+Doctor: OK. So if you can start counting, now please.
+Patient: One, two, three.
+Patient: Five, six, <UNIN/>, eight, <UNIN/>, ten, <UNIN/>.
+Patient: <INAUDIBLE_SPEECH/>
+Doctor: If you can stop now, <UNIN/>. That, I think that was about eleven or twelve. Um, so that would make your heart rate about, sixty six to seventy four, that's, that's OK, good.
+Doctor: Fantastic. And the next thing I'd like you to try and do, OK. Um, it depends on the lighting, so it may not be possible.
+Doctor: But <UNSURE>the</UNSURE> next thing I'd like you to try and do is just, to get you to squeeze the tip of your finger.
+Doctor: And then let me see how quickly the redness come back. OK, so if you can see what I'm doing now. My finger's come, right behind the screen, I'm squeezing it, OK. <UNIN/>, just watch me first, it's all right, just watch me first. Yeah, I'm, I'm squeezing it.
+Doctor: And then you can see, that, it goes, pale and then it goes back to the normal red colour, OK.
+Doctor: So if I can get you just to put your finger up to the, your camera. And then with the other hand, just try and squeeze it, and <UNSURE>see</UNSURE><INAUDIBLE_SPEECH/>.
+Patient: <INAUDIBLE_SPEECH/>
+Patient: You <UNSURE>look</UNSURE> like you've got very good circulation.
+Patient: <INAUDIBLE_SPEECH/>
+Doctor: OK, perfect, that's great. Thank you so much.
+Doctor: The last thing I'd like to do, is I'd like <UNIN/>, to <UNIN/>, try and have a look down your throat.
+Doctor: OK. Are, are you doing this consultation via, um, a phone or a <UNIN/>, laptop?
+Patient: Phone.
+Doctor: A phone?
+Patient: <INAUDIBLE_SPEECH/> rested it on my laptop, so I think we're good to go.
+Doctor: <UNIN/>, sorry, say that again.
+Patient: Got it rested the laptop but I can.
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: OK, <UNIN/>, OK. So if you, if you, um, position your device up above your head, put your head back, mouth open wide, and let me see if I can have a <UNIN/>. That's, <UNSURE>fantastic</UNSURE>. And say ah.
+Patient: Ah.
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: Perfect. Thank you for that. Excellent.
+Patient: Lovely.
+Doctor: OK. Last thing, is if I can get you to feel inside your neck. Just on the sides here, OK, um, by your Adam's apple. Tell me whether you can feel any enlarged glands or not.
+Patient: No, they feel pretty normal to me.
+Doctor: <INAUDIBLE_SPEECH/>. OK.
+Patient: I think.
+Doctor: All right. Um.
+Doctor: Now, um, uh, <UNIN/>. Sorry, I've forgotten your name.
+Patient: Um, Doris.
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: Doris, OK Doris. Um, so, so Doris, um, what, what I think we need to do, is um. This sounds like you might have a chest infection.
+Doctor: OK. If you're coughing up blood, and you're feeling your heart racing. Um.
+Doctor: Uh, I think, you need to be examined today, someone needs to listen to your chest.
+Doctor: And, um, maybe check your blood pressure as well, check that, you're stable. I have to say examining you now, from what limited, examination I could do online.
+Patient: <INAUDIBLE_SPEECH/>
+Doctor: You're, everything does seem to be OK, in terms of, you, you don't seem acutely unstable.
+Doctor: However, if you've got, this kind of pain, um, when taking a deep breath in and you're coughing up blood. We do, do, we do need to assess you to figure out whether you have <UNSURE>a</UNSURE> Pneumonia or chest infection.
+Doctor: And um, that would involve someone listening to your chest with a stethoscope, and you may need um, an antibiotic. Uh, there's one thing I need to ask you. Have you been, on any long-haul flight recently?
+Patient: <INAUDIBLE_SPEECH/>
+Patient: No, no.
+Doctor: No, OK. Have you ever had any clots in your legs, or clots in your lung? Blood clots?
+Patient: Not that I know of, no.
+Doctor: No, OK. Anyone in the family have that?
+Patient: No.
+Doctor: No, OK. All right. Um, what I think we'll do is um, we'll arrange for you to get reviewed in a clinic today.
+Doctor: OK. Um, I would like someone to listen to your chest, and check your blood pressure.
+Doctor: And to, to recheck your pulse as well. Just make <UNSURE>sure</UNSURE>, and check your temperature, make sure all those parameters <UNSURE>are</UNSURE> OK.
+Doctor: You may well need an antibiotic, OK. Um, do you have any allergies to any antibiotics?
+Patient: No.
+Doctor: No, OK. Um, I, I'm not, I'm gonna, not, I'm not going to prescribe anything for you now, because I think you need to have that, basic assessment first.
+Doctor: Um, before we proceed to the next step. But the, that's what I would predict the next step might be. Um, I'm going to leave the number in the notes for this appointment, for you to ring our support team.
+Doctor: And then, they will, book you in for a face-to-face appointment with one of our GPs today.
+Doctor: And <UNSURE>then</UNSURE>, they'll do that assessment, and then we'll take it from there, OK.
+Patient: OK.
+Patient: But we don't think I'm dying of lung cancer.
+Doctor: Um, uh, given the, the way in which you uh, have presented now. Just one day, with a fever and, this slight pain, <UNIN/>, concurrent with the, the blood in the, the, the flem.
+Doctor: That's not usually how lung cancer is <UNSURE>presented</UNSURE>. It's more insidious, over a longer period of time, with other symptoms.
+Doctor: Um, however, we might need to get some investigations to exclude that. It depends on the examination finding, when we see you.
+Patient: OK.
+Doctor: All right. <UNIN/>, are you worried about lung cancer?
+Patient: Well you know, you start coughing up blood and you think you're, gonna, die of lung cancer, so.
+Doctor: <INAUDIBLE_SPEECH/>. Sure, of course yeah. So, just remind me how old you are again. I'm sorry.
+Patient: Forty five.
+Doctor: Forty five, OK. It's something we do need to be cognisant of, OK. Um, and, we may end up having to do a follow-up chest X-ray, if things don't settle down. But at the moment, it, it seems more like a chest infection, rather than a lung cancer.
+Patient: That's good to know.
+Doctor: Yeah, that, that is good to know, yeah, so that's, 'cause that's easier to treat. But we still need to make sure that things are OK because, chest infections can become nasty as well.
+Doctor: <UNSURE>It</UNSURE> can lead to infection inside the body, <UNIN/>, we want to avoid that as well. So, let's get you checked out today, and hopefully we can put your mind to rest, <UNSURE>and</UNSURE> get you on the right course of treatment.
+Patient: Yep.
+Patient: Perfect. Thank you very much.
+Doctor: All right, you're welcome. All right, take care then. All the best.
+Patient: <INAUDIBLE_SPEECH/>
+Doctor: Bye.

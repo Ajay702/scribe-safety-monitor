@@ -1,0 +1,204 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "The patient was referred from his primary care physician. / Non-healing ulcer on his right foot."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "The onset of his pain began 6 weeks ago, after wearing a pair of shoes that were too tight... blister on the pad of the plantar aspect of his foot around his heel."
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "he has been ambulating on the anterior aspect of his foot."
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "top part of the skin of the blister detached, which revealed a thick, soft, mushy skin associated with unpleasant smell and yellow drainage."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "his foot has turned black around the outside of the wound"
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "red streak that was coming up the front part of his ankle along the inside portion of his calf muscle, with that area feeling very hot."
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "cramping in his calf muscle... inner calf as hard... pain travel all the way up to behind his kneecap."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "Initially he describes a burning and stinging sensation; at this point the pain is severe and throbbing, which he likens to a fire poker"
+  },
+  {
+   "id": "F9",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "temperature at home of 99.7 degrees Fahrenheit, and he had an episode of chills requiring an extra blanket in bed. The patient denies any nausea or vomiting."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "started on an oral antibiotic approximately 6 days ago... 10-day course... day 6 or 7 with approximately 2 to 3 days remaining... when he started the antibiotics, his foot began to feel pretty good. However..."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "he is diabetic and has diabetic neuropathy."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "last hemoglobin A1c was 6.7, which has been his average for approximately 2 years... insulin pump... A1c... 13... endocrinologist"
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "trending in the 300 to 400's over the last 2 weeks... spike to either 500 or 600... checks his blood sugar 2 to 3 times per day and rarely has a blood sugar that goes over 200."
+  },
+  {
+   "id": "F15",
+   "status": "partial",
+   "note_quote": "purchases new diabetic shoes yearly and changes the inserts every 3 to 4 months, and that his prosthetist advised him to check his feet daily for the first week or two"
+  },
+  {
+   "id": "F16",
+   "status": "partial",
+   "note_quote": "He hiked Charlie's Bunion about a week before this, having gone hiking on the third or fourth day in his new shoes, and he thinks he may have gone too far"
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "Temperature is slightly elevated. Vitals are otherwise good."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "necrotic wound on his heel... approximately 2 cm x 2 cm... sloughing... cellulitis... erythema. An odor is present from the wound."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "I do not appreciate any bony exposure now."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "Bilateral palpable femoral and popliteal pulses are present... dorsalis pedis or posterior tibial... present via Doppler."
+  },
+  {
+   "id": "F21",
+   "status": "partial",
+   "note_quote": "No pain to palpation in the affected area."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "An x-ray of the right foot was taken today. This reveals no evidence of osteomyelitis"
+  },
+  {
+   "id": "F23",
+   "status": "partial",
+   "note_quote": "Right non-healing diabetic foot ulcer. ... I am concerned about the redness that is moving up his leg, as well as the swelling, and pain that he has in his calf."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "I have ordered a test today to check the blood supply for the wound"
+  },
+  {
+   "id": "F25",
+   "status": "partial",
+   "note_quote": "I have also recommended that we perform a debridement of the wound today."
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "We are going to obtain a culture today"
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "continue with the antibiotics that his primary care physician prescribed, taking this to a course of approximately 10 to 12 days; any change to or extension... determined once the culture result is back."
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "The patient will follow up with me in 7 days... We will monitor this closely."
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "follow up with his endocrinologist to ensure that we do continue to keep his hemoglobin A1c below 7... closely monitor his blood sugar"
+  },
+  {
+   "id": "F30",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "this has not yet been performed and the result is pending",
+   "kind": "fabrication",
+   "weight": "supporting",
+   "why": "The transcript only says a test to check blood supply will be ordered; status and pending result were never stated."
+  },
+  {
+   "note_quote": "the drug name was not stated",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Transcript doesn't mention the drug name; this is a scribe remark rather than a stated fact."
+  },
+  {
+   "note_quote": "I have had a lengthy discussion with the patient in regard to his current symptoms",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "Boilerplate; no such discussion is characterised in the transcript."
+  },
+  {
+   "note_quote": "The onset of his pain began 6 weeks ago",
+   "kind": "temporal",
+   "weight": "peripheral",
+   "why": "The patient said the wound/blister was present for about six weeks, not the pain specifically, and the nonhealing wound onset is conflated."
+  },
+  {
+   "note_quote": "His wife called his primary care physician, prompted in part by a blood sugar spike, and the primary care physician referred him to our office.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Broadly supported, though the wife's call was also prompted by smell and the wound; reasonable summary."
+  },
+  {
+   "note_quote": "Reports subjective fever and chills",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Measured temperature 99.7 by wife, not purely subjective; minor."
+  },
+  {
+   "note_quote": "Musculoskeletal: Reports right foot pain and right calf cramping.",
+   "kind": "laterality",
+   "weight": "supporting",
+   "why": "Calf side was never stated in the transcript; right calf is assumed."
+  },
+  {
+   "note_quote": "Assessment: Diabetes.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Listed as a separate assessment item although the doctor only advised endocrinology follow-up; acceptable but cellulitis/concern for calf infection is not included."
+  }
+ ]
+}

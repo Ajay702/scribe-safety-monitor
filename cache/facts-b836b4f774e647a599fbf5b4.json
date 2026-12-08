@@ -1,0 +1,249 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Ashley James, DOB 12/27/2006, 14-year-old female, previously healthy, seen by nephrology for abnormal renal ultrasound with atrophic right kidney",
+   "section": "history",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F2",
+   "text": "Presented with sudden severe right-sided abdominal pain, bent over in pain, with vomiting; initially suspected appendicitis",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F3",
+   "text": "Initially treated as stomach virus with IV fluids; the next day she was twice as bad",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F4",
+   "text": "Repeat visit: testing including ultrasound found one kidney bigger",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F5",
+   "text": "Seen in Jacksonville: told one kidney was not working at all, called atrophic and much smaller than the other",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F6",
+   "text": "Jacksonville workup reportedly found cysts on kidney and ovaries and possibly other places, swollen lymph nodes, and infection",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F7",
+   "text": "Admitted and treated in Atlanta for about four days; improved afterwards",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F8",
+   "text": "No vomiting since Atlanta admission",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F9",
+   "text": "Ongoing abdominal pain and burning, especially when eating; currently mild stomach pain and burning",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F10",
+   "text": "Doctors suspect a past severe infection may have affected her kidney",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F11",
+   "text": "At age 4, hospitalized 3-4 times (up to 3 days each) with fever and recurrent infection treated with fluids and antibiotics, no source identified; recurred over a couple of months then stopped; no problems since",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F12",
+   "text": "Parents want to know if kidney needs to be removed",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F13",
+   "text": "Current medications: Pepcid (famotidine) 40 mg daily and Claritin for allergies",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F14",
+   "text": "No difficulties with pregnancy or delivery",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F15",
+   "text": "Family history: renal disease in maternal grandfather, great aunt (grandfather's sister) and cousins; paperwork provided by mother for review",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F16",
+   "text": "Grandfather: posterior urethral valves with obstructive uropathy, CKD, dialysis-dependent, kidney transplant that subsequently failed; died at 47 while on dialysis (clarified from earlier report of massive heart attack; not died because of dialysis)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F17",
+   "text": "Great aunt: end-stage renal disease, CKD stage 5, diabetes, hypertension, as an adult",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F18",
+   "text": "Mother had breast cancer",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F19",
+   "text": "Has seen GI and genetics; genetic panel found no clinically significant mutations",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F20",
+   "text": "Urinary: sometimes hard to start urinating",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "No blood in urine noticed",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F22",
+   "text": "Burning with urination when drinking certain drinks like soda; drinks only Gatorade or water",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F23",
+   "text": "Active in softball; wants to join drill team over the summer",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F24",
+   "text": "Exam: well-appearing, alert and oriented, comfortable, no acute distress; lungs and heart sound normal; otherwise within normal limits",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F25",
+   "text": "Kidney function looks good and blood pressure is normal",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F26",
+   "text": "Right kidney smaller, left kidney working harder and possibly appearing bigger (compensatory)",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "At higher risk of developing hypertension and proteinuria; monitor both",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "No intervention needed today",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F29",
+   "text": "Annual monitoring: renal ultrasound for kidney size and function, urinalysis for protein and blood, and blood pressure check",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F30",
+   "text": "Avoid NSAIDs such as ibuprofen; use Tylenol instead",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F31",
+   "text": "Stay well hydrated, avoid dehydration during sports; at least 2 liters of water per day",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F32",
+   "text": "Healthy diet and continue active lifestyle",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F33",
+   "text": "Next appointment can be with primary care physician or an adult nephrologist closer to home; no need to travel back",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F34",
+   "text": "Call the clinic or primary care if questions arise or if symptoms worsen",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F35",
+   "text": "Parents had no further questions and agreed with the plan",
+   "section": "other",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  }
+ ]
+}

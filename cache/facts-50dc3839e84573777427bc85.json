@@ -1,0 +1,228 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Feeling unwell and run-down for a good few days; onset Saturday, about 4-5 days ago (consultation on Wednesday)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F2",
+   "text": "Cough, mostly dry, slightly worse in the morning (patient also agreed to a little phlegm; answer was unclear)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F3",
+   "text": "Runny nose / sniffles, cold symptoms",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F4",
+   "text": "Sore throat and hoarseness; has been shouting a lot watching football, unsure if related",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F5",
+   "text": "Has not looked at back of throat, so no report of white spots or redness",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  },
+  {
+   "id": "F6",
+   "text": "Ears: possibly a little dull/blocked; hearing not as good as it was at age 50 but thinks it is all right; no clear ear pain",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F7",
+   "text": "Feels short of breath (a wee bit), after initially saying breathing was 'not good'; confirmed feeling more short of breath",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F8",
+   "text": "No chest pain; shortness of breath is not painful",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F9",
+   "text": "Feeling hot and cold and sweaty, getting blanket on and off in bed, disturbing wife's sleep; temperature not measured with a thermometer",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F10",
+   "text": "Diarrhoea on the first day, now resolved; no other GI symptoms reported (nausea, vomiting, abdominal pain not reported)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F11",
+   "text": "Appetite all right; trying to keep fluids up",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F12",
+   "text": "Mild stiffness in elbows and knees on bending, thinks it is part of this illness or age; no true muscle or joint pain described",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F13",
+   "text": "No identified trigger; had a restaurant dinner on Saturday with wife, food was good, no suspicion of dodgy food",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F14",
+   "text": "PMH: type 2 diabetes (patient initially said type one, then settled on type two)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F15",
+   "text": "PMH: high blood pressure, found raised by a previous doctor; overweight with central obesity",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F16",
+   "text": "Regular medications: metformin and lisinopril (doses not stated)",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F17",
+   "text": "Occasional aspirin, nothing long-term",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F18",
+   "text": "No known drug allergies",
+   "section": "allergy",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "Lives with wife; children have left home",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F20",
+   "text": "Works in a local factory manufacturing steel parts",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F21",
+   "text": "Alcohol: about 9 pints a week (around 4 on Saturday and some on Sunday); previously told by a doctor he drinks a bit too much",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F22",
+   "text": "Smoker, occasional cigarettes, cutting down using a vaporiser (vape)",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F23",
+   "text": "Consultation by phone; no examination performed",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F24",
+   "text": "Sniffling audible on the phone",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "peripheral"
+  },
+  {
+   "id": "F25",
+   "text": "Assessment: probable viral illness, possibly early flu; doctor does not think there is a chest infection",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F26",
+   "text": "Advice: rest, drink plenty of fluids, expected to settle on its own over time",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "Take regular paracetamol for feeling hot, cold and sweaty (dose not stated)",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "Delayed (standby) antibiotic script issued today: amoxicillin, one tablet three times a day (strength and duration not stated); start if still breathless and run-down after 24-48 hours",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F29",
+   "text": "Follow-up: if not better by next week, come back for review",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F30",
+   "text": "Encouraged to continue cutting down smoking",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F31",
+   "text": "Patient understood and agreed with the plan",
+   "section": "plan",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F32",
+   "text": "Wife recently promoted to primary school head teacher; celebrated Saturday; supports Partick Thistle",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  }
+ ]
+}

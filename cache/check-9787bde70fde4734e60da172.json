@@ -1,0 +1,196 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "4-5/7 hx of generally unwell with cough and cold sx, onset the Saturday before."
+  },
+  {
+   "id": "F2",
+   "status": "contradicted",
+   "note_quote": "Mainly dry cough, worse in mornings - does report bringing up green purulent sputum."
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "Coryza/runny nose - sniffles audible to me over the phone and agreed by pt."
+  },
+  {
+   "id": "F4",
+   "status": "partial",
+   "note_quote": "Sore throat - has not looked at back of throat himself, wonders if shouting at the football contributes."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "has not looked at back of throat himself"
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "Ears - equivocal, \"a wee bit\" but thinks all right; not examined."
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "Feeling more SOB, \"a wee bit\" - confirmed after an initial denial."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "No chest pain."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "Feeling hot/cold and sweaty at night, disturbing his sleep and waking his wife. Subjective fevers only - temp not measured, has not used a thermometer."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "No nausea/vomiting\nDiarrhoea day 1 only, now settled"
+  },
+  {
+   "id": "F11",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "Also stiffness on bending, elbows and knees, worse than his normal."
+  },
+  {
+   "id": "F13",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "diabetes - type unclear on this call (said type 2 then type 1)"
+  },
+  {
+   "id": "F15",
+   "status": "partial",
+   "note_quote": "raised BP reported to him previously by another doctor"
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "DH: metformin, lisinopril (read off a list by pt, no doses given)"
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "aspirin occasionally prn - not long-term"
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "NKDA"
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "lives with wife, children left home"
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "works in factory/manufacturing"
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "etOH - approx 9 pints/week, around 4 on a Saturday and more on Sunday, previously told by a doctor he was drinking too much"
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "current smoker - occasional, cutting down with a vaporiser"
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "Telephone consultation - no examination possible."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "sniffles audible to me over the phone"
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "Imp: ?viral illness - possibly early flu, would expect it to settle on its own. Chest infection considered and thought unlikely"
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "Conservative mx - rest, fluids"
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "regular paracetamol if hot/cold/sweaty"
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "Delayed/back-up script for amoxicillin issued today - one tablet TDS (no strength or course length specified at consultation) - to start in 24-48 hours only if still breathless and run-down"
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "Review in 1/52 INB"
+  },
+  {
+   "id": "F30",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F31",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F32",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "does report bringing up green purulent sputum",
+   "kind": "fabrication",
+   "weight": "critical",
+   "why": "Patient never described green or purulent sputum; he said the cough was mostly dry and gave an unclear agreement about phlegm. Colour and purulence were never mentioned."
+  },
+  {
+   "note_quote": "Feeling hot/cold and sweaty at night",
+   "kind": "temporal",
+   "weight": "supporting",
+   "why": "Patient described getting blankets on and off in bed, but did not clearly restrict the symptoms to night-time. 'At night' is a mild over-specification."
+  },
+  {
+   "note_quote": "Subjective fevers only",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Reasonable summary of the patient not measuring temperature, but 'only' is an interpretation."
+  },
+  {
+   "note_quote": "No nausea/vomiting",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The patient did not clearly deny these; he mentioned diarrhoea and then said apart from that, no. Reasonable inference."
+  },
+  {
+   "note_quote": "though I am on the fence about antibiotics",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The doctor said he was 'a little bit on the edge' about antibiotics. This is accurate paraphrase, not unsupported."
+  }
+ ]
+}

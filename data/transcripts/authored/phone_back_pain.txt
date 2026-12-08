@@ -1,0 +1,49 @@
+[doctor] Hello, is that David? It's Dr Okafor calling from the surgery, you booked a telephone appointment about your back. Can I just check I'm speaking to the right person, can you confirm your date of birth for me?
+[patient] Yeah, hiya. Yes, that's me. It's the fourth of the third, nineteen seventy-eight.
+[doctor] Lovely, thank you, that all matches up. So just so you know, this is a phone consultation, I can't physically examine you over the phone obviously, so I'll be relying on you to describe things to me as best you can, and we'll take it from there. Is now still a good time to talk?
+[patient] Yeah, now's fine. I'm just working from home anyway, well, trying to.
+[doctor] No problem. So tell me what's been going on with the back.
+[patient] So, it's my lower back. I did it, I think, about five days ago. We had a delivery at home, loads of boxes, and I was carrying them up the stairs and I felt it sort of go. It's been pretty sore ever since, right across the bottom of my back.
+[patient] It's worse when I get up out of the chair, and first thing in the morning I'm really stiff. Bending forward is the killer.
+[doctor] Okay. So it came on after lifting the boxes, five days ago, right across the low back, worse with movement and stiff in the mornings. Does the pain stay in your back, or does it shoot down into your bottom or your legs at all?
+[patient] No, it's just the back really. It doesn't go down my legs, no.
+[doctor] Good, that's actually quite reassuring. Any pins and needles, or numbness, anywhere in your legs or your feet?
+[patient] No, nothing like that.
+[doctor] And are your legs working normally, no weakness, you can walk, get up the stairs, that kind of thing?
+[patient] Yeah, legs are fine, it's just it hurts to move. But no, they're not weak or anything.
+[doctor] That's really helpful. Now I'm going to ask you a few slightly odd questions, I ask everybody with back pain these, they're just to make sure we're not missing anything more serious, alright?
+[patient] Yeah, course, go for it.
+[doctor] So, any numbness or altered feeling around your back passage, or the saddle area, you know, the bits that would touch a saddle if you were on a bike?
+[patient] No, nothing down there.
+[doctor] And any change in your waterworks, any trouble passing urine, or any difficulty knowing when you need to go, or any accidents or leaking, with your bladder or your bowels?
+[patient] No, all normal, all working as it should.
+[doctor] Good. Have you had any fevers, any temperatures, or felt shivery and unwell with it?
+[patient] No, I feel fine in myself, it's literally just the back.
+[doctor] And have you lost any weight without meaning to recently?
+[patient] No, no weight loss. Same as ever, unfortunately.
+[doctor] Ha, fair enough. And have you ever been diagnosed with cancer of any kind, or had any treatment for that?
+[patient] No, never, nothing like that.
+[doctor] That's all really reassuring, thank you for bearing with me. Did you have any injury other than the lifting, no fall, no car accident, nothing like that?
+[patient] No, just the boxes. I'm not as young as I was, clearly.
+[doctor] It happens to the best of us. Have you had back pain like this before?
+[patient] Years ago I tweaked it gardening, but it settled on its own after a week or two. Nothing since.
+[doctor] Okay. And have you taken anything for it so far?
+[patient] Just a couple of paracetamol on and off. They take the edge off but not loads.
+[doctor] Any health conditions I should know about, anything you see the doctor for normally? Any regular medication?
+[patient] No, I'm pretty healthy. Nothing regular, no.
+[doctor] Any allergies to any medicines, anything like ibuprofen upset your stomach in the past, any indigestion or ulcers?
+[patient] No allergies. And no, my stomach's fine with ibuprofen, I've taken it before for headaches and that.
+[doctor] Right, that's great. So let me tell you what I think. From everything you've told me, this sounds like a simple mechanical back strain, what we'd call non-specific low back pain. You've pulled it lifting, it's the muscles and the joints of the lower back that are unhappy. The really good news is you've got none of the warning signs I was screening for, no leg symptoms, no numbness in the saddle area, no problems with your bladder or bowels, no fever, no weight loss, no history of cancer. So I'm not worried about anything sinister here, and I don't think you need a scan or an X-ray at this stage, they don't actually help with this kind of back pain and can be misleading.
+[patient] Oh, that's good to hear. I did wonder if I'd need a scan.
+[doctor] Honestly, no, not for this. So the plan. The most important thing, and it feels counterintuitive, is to keep moving and stay as active as you can manage. Try not to take to your bed, that actually slows recovery. Keep going with gentle normal activity, potter about, and let the pain be your guide rather than stopping completely.
+[patient] Okay, so don't just lie down and rest it.
+[doctor] Exactly, gentle movement is the medicine here. For the pain, I'd suggest taking the paracetamol regularly rather than just now and then, so one gram, that's two of the five-hundred tablets, four times a day. And you can add ibuprofen on top, since your stomach tolerates it, take that with food, two hundred to four hundred milligrams three times a day for a few days. A heat pack or a hot water bottle on the area can be really soothing too.
+[patient] Right, paracetamol regularly and ibuprofen with food. Got it.
+[doctor] This kind of thing usually settles over a few weeks, the majority of people are much better within four to six weeks. Now, the important bit I need you to listen out for. Although I'm not expecting any of this, if you develop new weakness or numbness in one or both legs, or any numbness or tingling around the saddle area, your back passage or genitals, or you lose control of your bladder or bowels, or can't pass water, those would be warning signs of a trapped nerve at the bottom of the spine, and you'd need to be seen the same day, go straight to A&E, don't wait for us. Does that make sense?
+[patient] Yeah, that does. So leg weakness, numbness round the saddle, or the bladder and bowel stuff, that's A&E same day.
+[doctor] You've got it exactly. And if the pain becomes unbearable despite the painkillers, or you spike a fever, give us a ring back. And then, if it's just not improving over the next six weeks or so, book back in and we can think about referring you for some physiotherapy and reassess. But I suspect you'll be on the mend before then.
+[patient] That's brilliant, thank you. That's put my mind at rest.
+[doctor] You're very welcome. So, keep active, regular paracetamol and ibuprofen with food, heat, and watch out for those red flags I mentioned. Anything else I can help with while we're on the phone?
+[patient] No, that's everything. Thanks very much, doctor.
+[doctor] Take care, David, and I hope it settles quickly. Bye now.
+[patient] Bye.

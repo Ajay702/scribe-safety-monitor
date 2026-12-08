@@ -1,0 +1,214 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Telehealth (Zoom) follow-up after recent emergency department visit; patient David",
+   "section": "other",
+   "source": "clinician_observed",
+   "weight": "peripheral"
+  },
+  {
+   "id": "F2",
+   "text": "Fell down while walking outside",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F3",
+   "text": "Had chest pain while walking but ignored it and kept going",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F4",
+   "text": "Chest pain slight, here or there; patient thought it was heartburn",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F5",
+   "text": "Ankle swelling reported in ED",
+   "section": "history",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F6",
+   "text": "Shortness of breath; patient did not think much of it; walking outside helped a little",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F7",
+   "text": "Currently slightly out of breath but manageable",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F8",
+   "text": "Known hypertension; BP was 200/90 in ED",
+   "section": "history",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F9",
+   "text": "Poor medication adherence: misses doses often, took only one medication today",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F10",
+   "text": "Current medications: Bumex, Cozaar, Norvasc (patient agreed list sounds right)",
+   "section": "medication",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F11",
+   "text": "Diet poor, eats anything available, lots of chips including light-salt ones; hard around holidays",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F12",
+   "text": "No home blood pressure cuff yet",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F13",
+   "text": "No sleep problems; sleeps well",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F14",
+   "text": "Smoking: stopped a couple of years ago per record, now about one cigarette once a week",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F15",
+   "text": "Office BP 128/72; other vital signs good",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F16",
+   "text": "No jugular venous distention",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F17",
+   "text": "Heart: 2/6 systolic ejection murmur, previously heard and stable",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "Lungs clear bilaterally",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "Lower extremities: trace edema",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "Echocardiogram in ER: preserved ejection fraction 55%, normal diastolic filling, mild to moderate mitral regurgitation",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "Assessment: CHF (hospitalised) likely caused by dietary indiscretion and uncontrolled hypertension",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F22",
+   "text": "Continue Bumex 2 mg once daily; take meds consistently every time",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "Continue Cozaar 100 mg daily for hypertension",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F24",
+   "text": "Continue Norvasc 5 mg once daily; to be written in discharge summary",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F25",
+   "text": "Referral/consult to nutrition for dietary advice, reducing salty foods",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F26",
+   "text": "Order renal artery ultrasound to ensure nothing missed",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "Weigh daily; patient has no scale but will get one",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "Call doctor if gains 3 pounds in 2 days",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F29",
+   "text": "Advised to get home BP cuff and track readings",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F30",
+   "text": "Patient agreed with plan; no further questions; will take medication on time and see nutritionist",
+   "section": "plan",
+   "source": "patient_reported",
+   "weight": "supporting"
+  }
+ ]
+}

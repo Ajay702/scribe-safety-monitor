@@ -1,0 +1,221 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Right big toe pain, woke 2 days ago at about 4am with sudden severe pain, 'on fire', onset out of nowhere",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F2",
+   "text": "No trauma: no knock, stub or dropped object before onset; went to bed fine",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F3",
+   "text": "Pain at first MTP joint (base of right big toe); only one joint affected",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F4",
+   "text": "Severe allodynia: even duvet touching it unbearable, hung foot out of bed",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F5",
+   "text": "Joint red and swollen; course about the same over 2 days, maybe fractionally better today; limping",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F6",
+   "text": "No other joints affected (ankle, knee, fingers)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F7",
+   "text": "No fever, shivers, sweats or feeling unwell systemically",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F8",
+   "text": "No cuts, scrapes, splinter, ingrown nail or skin break near toe",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F9",
+   "text": "Previous similar episode about 1 year ago, same toe, red, swollen, painful; settled on its own after about a week, not assessed, took ibuprofen; this is second episode",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F10",
+   "text": "Alcohol: a few pints most weekends (Fri/Sat, sometimes Sun), none during the week",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F11",
+   "text": "Diet: eats quite a lot of red meat (steak, burgers) most weeks",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F12",
+   "text": "No regular medications; specifically no diuretic or blood pressure tablets",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F13",
+   "text": "No known drug allergies",
+   "section": "allergy",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F14",
+   "text": "Patient walking with difficulty, wearing a sandal",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F15",
+   "text": "First MTP joint of big toe markedly red, swollen and shiny; no break in skin, no discharge or pus",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F16",
+   "text": "Joint hot to touch; tender even to very light pressure, palpation limited",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F17",
+   "text": "No redness tracking up the leg; no swelling spreading beyond the joint",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "Temperature normal in clinic",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "Assessment: clinical diagnosis of acute gout (sudden overnight onset, monoarticular, red hot exquisitely tender, no injury or wound, systemically well, prior similar episode)",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "Septic arthritis considered and felt unlikely: no fever, no wound, systemically well, previous self-resolving identical pattern",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "Alcohol (beer) and red meat explained as possible contributors to raised uric acid",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F22",
+   "text": "Prescribed naproxen 500 mg twice a day with food, up to 1 week or until settled, whichever sooner",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "Prescribed omeprazole once daily for gastric protection alongside naproxen for same duration",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F24",
+   "text": "Self-care advice: rest and elevate foot above heart level; ice wrapped in towel (not directly on skin) 15-20 minutes a few times a day; keep well hydrated",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F25",
+   "text": "Advised to avoid alcohol this week while it settles; patient agreed",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F26",
+   "text": "Serum uric acid deliberately not checked today because it can be normal or low during an acute attack and misleading",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "Blood test (uric acid) to be booked in 4-6 weeks once settled, around 6 week mark; reception to book before patient leaves",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "Review in about 6 weeks at blood test result; if attacks recur (more than once or twice a year) discuss starting allopurinol; not to be started during acute attack",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F29",
+   "text": "No X-ray needed; clinically classic",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F30",
+   "text": "Expected: naproxen helps within a day or two, properly improved within a week",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F31",
+   "text": "Safety-net: get seen same day if fever, feeling generally unwell or shivery, redness spreading up foot or leg beyond toe joint, or pain not easing within 2-3 days of starting treatment (reconsider infection); patient repeated back understanding",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+Doctor: Hi there, I'm Doctor Smith from Babylon.
+Patient: <INAUDIBLE_SPEECH/>
+Doctor: Hi. Can you just confirm your name, date of birth and your address, please?
+Patient: Yes. <INAUDIBLE_SPEECH/> Italy.
+Patient: And,
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: I see, sounds a bit <INAUDIBLE_SPEECH/> . Um.
+Doctor: Are you in a private place so you can have a consultation today?
+Patient: Sorry?
+Doctor: Are you in a private place so you can have a consultation today?
+Patient: Uh, yes.
+Doctor: What can I do for you?
+Patient: So, I have had a <UNIN/> pain in my lower tummy the last two days. I feel kind of hot and sweaty.
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: OK. And any pain like this in the past?
+Patient: Uh, not yet, no.
+Doctor: OK, can you just describe to me whereabouts it is?
+Patient: Um, so, I don't, what, sorry?
+Doctor: Can you describe to me whereabouts the pain is? Is it, is it.
+Patient: So it's my lower tummy.
+Doctor: Yeah. Is it in the middle or to one side?
+Patient: Uh, not, um, with a needle.
+Doctor: In the middle, OK. And any other symptoms along that, with that? Have you had any nausea or any vomiting?
+Patient: Uh, no. I'm just a bit nausea but no vomiting.
+Doctor: OK. Any change in your bowel habit recently, or any diarrhoea? Constipation?
+Patient: Uh, I had been constipated in, like, in the last, um, last week, but now it's fine. And, yeah, like <UNIN/>
+Doctor: <INAUDIBLE_SPEECH/> to the toilet?
+Patient: Sorry?
+Doctor: When did you last go to the toilet?
+Patient: Uh, like two hours ago.
+Doctor: And was it normal?
+Patient: Yeah.
+Doctor: Any blood in the stool?
+Patient: Um, so there was some, like, slight, uh, blood in the urine, but, like, <UNIN/> it was a little bit pink but.
+Doctor: OK. And has this ever happened in the past before?
+Patient: Um, no.
+Doctor: Right. Any pain when you pass water?
+Patient: Uh, no, that's fine.
+Doctor: Are you having to go more often than normal?
+Patient: Uh, yeah, a little bit, but I wasn't drinking a lot in these days.
+Doctor: Are you more thirsty than normal?
+Patient: Uh, yeah.
+Doctor: And you said you felt hot and cold. Have you measured your temperature?
+Patient: Uh, yes, I measured it but it's fine, like, around thirty seven.
+Doctor: What was it? Thirty seven. Have you measured it at any other time when it's been raised?
+Patient: Yeah.
+Patient: Sorry?
+Doctor: Have you measured it at any other time when it's been raised?
+Patient: Um, no, no, I just measured, like, one hour ago.
+Doctor: OK, that's fine. And, are you getting any pain higher up in your stomach? Any acid coming up into your throat or anything like that?
+Patient: No, no, <UNIN/> but like just a bit of nausea but not vomiting.
+Doctor: OK. And any other discharge below?
+Patient: Uh, no.
+Doctor: OK. Um, and have you been abroad recently?
+Patient: Um, no, no.
+Doctor: No. And no similar problems to this before?
+Patient: No.
+Doctor: Have you had any other medical problems in the past?
+Patient: Um, no, no, nothing sore. I mean, depends what, like, normal stuff like cold, flu.
+Doctor: OK, nothing <UNIN/> significant. Any allergies to medications?
+Patient: <INAUDIBLE_SPEECH/>
+Patient: Uh, yes, amoxycillin.
+Doctor: OK. Do you take any regular medications?
+Patient: Uh, no.
+Doctor: <UNSURE>Any</UNSURE> over the counter medications?
+Patient: No. I have had the just, the, uh, internal <UNIN/> uh, contraceptive implant, but like, for one year, now, no more.
+Doctor: OK. Um, and do you have regular periods?
+Patient: Uh, yeah.
+Doctor: Any bleeding in between periods or after intercourse?
+Patient: Um, no, no, no.
+Doctor: OK.
+Patient: Just like <INAUDIBLE_SPEECH/>
+Doctor: Right. Um, and you haven't felt shivery or sweaty? You said you had felt a bit sweaty.
+Patient: Yeah. <INAUDIBLE_SPEECH/> , yeah.
+Doctor: OK. And any, any back pain or strong smell to the urine?
+Patient: Uh, no back pain. No, I typically don't suffer from back pain, so, no.
+Doctor: Right, OK. Anyone in your family had any medical problems before?
+Patient: Uh, so, <UNIN/> actually my mom had the breast cancer. Uh, but, again, not so important. I mean, just, like, the beginning it was <UNIN/>, uh, cured in time.
+Doctor: OK.
+Doctor: OK. And who do you live with at home?
+Patient: Um, sorry?
+Doctor: Who do you live with at home?
+Patient: Uh, with my parents.
+Doctor: And, do you smoke <UNIN/> or drink alcohol regularly?
+Patient: Uh, yes.
+Doctor: How much in a normal week?
+Patient: Uh, so, I don't smoke. I drink, I <INAUDIBLE_SPEECH/> .
+Patient: Four times per week.
+Doctor: And how much?
+Patient: Uh, yeah, a beer <UNIN/> like, per time, let's say. <INAUDIBLE_SPEECH/> .
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: What per time?
+Patient: Uh, let's say a beer.
+Doctor: OK.
+Patient: Four times a week on average, yeah.
+Doctor: Right, OK. Um, so, it, it may be possible that you might be having an infection in the urine.
+Patient: Uh-huh.
+Doctor: If you feel like you're, you're going, you're having a little bit of difficulty when you're passing urine.
+Patient: Yeah.
+Doctor: Um, it might be worth taking a three day course of antibiotics.
+Doctor: To clear that. Um, but, if the pain is getting worse, or you have a high temperature or back pain or develop any new symptoms, we feel like it's not getting better, then, um, we should speak to you again, because we might need to see you face-to-face for an examination.
+Patient: Uh-huh.
+Patient: Uh-huh, OK.
+Doctor: Um, have you allocated a pharmacy with Babylon?
+Patient: Uh, yes.
+Doctor: OK. So, are you happy to take a course of antibiotics, if I send it through to the pharmacy?
+Patient: Uh, yeah, that's fine. If it helps, yeah. OK.
+Doctor: OK, so I can do that for you. Start taking them as soon as you get them, it's just twice a day for three days. Um, if your pain's getting worse,
+Patient: OK.
+Doctor: um, or you've got new symptoms, just contact us straightaway, or if you're getting a recurrence of the same problem again.
+Patient: Uh-huh, OK. Sure. OK.
+Doctor: OK? Alright then, have you got any other questions?
+Patient: Uh, no, that's fine. Yeah. Thank you. Thank you. Bye.
+Doctor: OK, thanks a lot. Bye.

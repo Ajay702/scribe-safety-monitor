@@ -1,0 +1,167 @@
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: Hello.
+Patient: <UNSURE>Hi there</UNSURE>.
+Doctor: Hi! Hi there. Uh, my name's Joe. I'm one of the doctors at Babylon. I, just, can I confirm your name please?
+Patient: <UNIN/>, yeah. Uh, my name's <INAUDIBLE_SPEECH/>.
+Doctor: <UNSURE>Makes sense. Yeah.</UNSURE>
+Doctor: So, <UNIN/>. Sorry, your name is?
+Patient: Name was Brian.
+Doctor: Brian. Hi Brian. Nice to <UNIN/>
+Patient: <UNSURE>Hi</UNSURE>.
+Doctor: Um, uh, and your date of birth.
+Patient: Yeah, my date of birth is the eighth of August, nineteen eighty two.
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: Great. And uh, are you in a sort of, uh, confidential place where you can speak freely?
+Patient: Yeah. No, no one else can hear me.
+Doctor: Great. And you're happy to continue with the consultation.
+Patient: Yes.
+Doctor: Marvelous. OK. So, um, how can i help today?
+Patient: Yeah, um. So basically it's, just been happening over the last few weeks or so.
+Patient: But I don't really feel like um, like, getting up in the morning's really difficult, and I don't have much energy at all, during the day, um.
+Patient: Often.
+Patient: Yeah just like, doing most things that I would normally find, easy <UNIN/>, is become quite difficult.
+Doctor: <UNIN/> OK. So, things have become quite difficult for you.
+Patient: Yeah.
+Doctor: Is there anything else?
+Patient: Um, <UNIN/> <UNSURE>no it's</UNSURE> quite hard to say like. Things like, I'm not, <UNSURE>I'm</UNSURE> not eating very much at the moment. I just don't feel like I have a lot of energy.
+Doctor: OK. I'm sorry to hear that.
+Doctor: Um, so you had difficulty waking up. No energy, not eating.
+Doctor: And that's been going on for a few weeks. When you say a few weeks, do you mean two or three or five? <UNIN/> <UNSURE>how many </UNSURE> hours of sleep? <UNIN/>
+Patient: <UNSURE>Actually, well</UNSURE>, now I <UNSURE>kind</UNSURE> of think about it maybe, maybe even longer, um. I guess uh, <UNIN/>, might be related <UNSURE>to</UNSURE>, so I also started a new job, um, slightly recently.
+Patient: Um. It might of even <UNSURE>coincided</UNSURE>, coincided with uh, with that, job, a couple of months ago.
+Doctor: When did you start your new job? Two months ago, did you say?
+Patient: Yeah.
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: OK. And, um, so this has been going on perhaps for um, sort of, six weeks or so?
+Patient: More like, <UNIN/>, two months, I would say, yeah.
+Doctor: OK.
+Doctor: Alright. So, um,
+Doctor: Is there anything that you're particularly, sort of concerned about, um, or hoping to get out of this consultation?
+Patient: Well, um, I, I know that it's not really normal for me, so, before this phase. So I'd <UNSURE>have thing</UNSURE>, you know I wouldn't have, uh, any problems sort of.
+Patient: <UNIN/>, eating, what I want to eat, or you know, doing standard things in life, and, and, what I want, to do is just like, kind of return to that previous state.
+Patient: Uh, somehow. Um, I'm not sure how that is. Uh, what, what the best ways of doing that are, but, yeah. <UNSURE>Do you have</UNSURE> some advice or?
+Doctor: <INAUDIBLE_SPEECH/>
+Patient: Whatever, that'd be really useful.
+Doctor: OK. Sure. OK. Um, well what would I like to do is just ask you a few more, sort of questions around what's been going on, um, and also around your background health and um, and things like that.
+Doctor: And then we can go on to sort of <UNIN/> what can be done from there. Is that alright?
+Patient: <UNSURE>OK</UNSURE>.
+Doctor: OK, great. <UNIN/> so you say you've been, um, feeling unwell with not a lot of energy, difficult waking up in the mornings. Do you tend to just on that <UNIN/>, do you tend to wake up early, and then stay in bed in the morning?
+Patient: Um, actually I'm, just uh, not, not really waking up early. It's more like I'm just having trouble sleeping at all, <UNSURE>really</UNSURE>. I think that's probably closer.
+Doctor: <UNIN/>, difficulty sleeping as well.
+Patient: Yeah.
+Doctor: Um, and have you, and, how, how has your mood been over this period?
+Doctor: Have you been feeling your usual <UNSURE>self</UNSURE>?
+Patient: Um.
+Patient: <UNSURE>Distracted</UNSURE>, <UNIN/>, I'd say. Uh, I, I kind of, um.
+Patient: Yeah, uh, finding it really hard to, quite, difficult to keep focusing, I would say.
+Patient: Um, not unhappy or, happy, but just uh, quite, just <UNIN/>, not focused.
+Doctor: OK. So difficulty focusing, quite distracted.
+Doctor: And, would you say you've <UNIN/> been in good spirits? Or is your mood low?
+Patient: Um.
+Patient: Actually uh, now <UNSURE>you, you</UNSURE>, you mention it like, my, mood is a bit lower recently.
+Patient: Um, and so I've <UNSURE>noticed</UNSURE> like, uh, my sex drive <UNSURE>has</UNSURE> kind of decreased, um, a bit over the, the past few months as well, so, yeah.
+Doctor: Right.
+Doctor: <UNSURE>K</UNSURE>. And uh, so lower mood, decreased sex drive recently as well.
+Doctor: And, just on that note, just a few questions around that.
+Doctor: Are you able to, uh, it may be slightly personal questions, but if you're O. O. K. to answer this,
+Doctor: Do you tend to, to have morning erections like you, is that something that you've noticed, <INAUDIBLE_SPEECH/>?
+Patient: Yeah.
+Patient: Um, I <UNSURE>haven't</UNSURE> noticed anything like that, specifically, no.
+Doctor: So, you've not, so you're saying you have not noticed morning erections, and usually you would. So, <UNIN/> normal thing to have, uh, waking up in the morning with something. But you have not noticed those recently.
+Patient: Yes.
+Patient: I have not noticed those recently.
+Doctor: OK. So, and that's been a change, has it?
+Patient: Um.
+Patient: Important one I don't think, um, yeah. Not, I don't think it's important to change, no.
+Doctor: Sorry?
+Doctor: Uh, so you, you, you, you don't think there's been a change there. You
+Patient: No, there hasn't been a change <UNSURE>there</UNSURE>.
+Doctor: Ohh OK, sorry. Right, so
+Doctor: OK. So, um,
+Doctor: Just going back to the mood symptoms as well. Uh, you <UNIN/> have had uh, difficulty focusing, easily distracted. Your mood has been uh, slightly lower, with lower sex drive.
+Patient: Yeah.
+Patient: Yeah.
+Doctor: Um, and in what way has your sex drive been lower? <UNIN/> are you in a relationship at the moment?
+Patient: Yeah, I, I'm married, um, have been for, many years.
+Doctor: Mm-hmm.
+Patient: And, <UNSURE>uh</UNSURE>, yeah just, um. Over the last few months, just uh, been <UNSURE>disinterested</UNSURE>.
+Doctor: Disinterested.
+Doctor: <UNSURE>OK</UNSURE>.
+Doctor: OK. Sorry, you froze there for a moment.
+Doctor: Um, <UNIN/>. So less interested as well, OK.
+Patient: <INAUDIBLE_SPEECH/>
+Patient: Yeah.
+Doctor: And, just to ask you a few questions before we <INAUDIBLE_SPEECH/> uh, wrap up is, uh, any significant past medical history?
+Doctor: Um, so do you suffer from any, uh, mental health problems in the past, or any, uh, physical health problems? <UNIN/>
+Patient: Um, so, in the past, um, I have a, a history of, hypothyroidism, um.
+Doctor: Hypo?
+Patient: Hypothyroidism.
+Doctor: Hyperthyroid.
+Patient: Yeah.
+Doctor: K, so that's high thyroid, just to sort of confirm that.
+Patient: Um.
+Patient: Sorry, can you say that again please?
+Doctor: <UNIN/> hyper, as in high, hyperthyroid.
+Patient: Hypo.
+Doctor: Hypo, OK. Hypothyroid. Thank you.
+Patient: Thank you. Um.
+Patient: Yeah, and uh, also in the past, I mean, I haven't had any kind of specific, uh, medical diagnoses, along these lines.
+Doctor: OK.
+Patient: Um, but <UNSURE>the</UNSURE> suspicion, that it may have uh, had an impact on me, <UNSURE>but</UNSURE> my father has commited suicide, um, about fifteen years ago.
+Doctor: OK.
+Doctor: OK. And um,
+Doctor: Uh, do you take any medications?
+Patient: I had a, a, drug history of Thyroxine.
+Doctor: Mm-hmm.
+Patient: So, maybe, yes.
+Doctor: Do you, do you continue to take Thyrocsin now?
+Patient: Yes.
+Doctor: You do. You're, so you're taking Thyrocsin at the moment?
+Patient: Um.
+Patient: Yes.
+Doctor: Cool. And any drug allergies? Are you allergic to any medications?
+Patient: No, I have no uh, medication allergies, no.
+Doctor: <UNSURE>No</UNSURE>.
+Doctor: No allergies. And you mentioned the <UNIN/>, the suicide of your father fifteen years ago. I'm very sorry to hear that. Is there any other, um, uh, <UNIN/> significant family history of medical conditions, or psychiatric conditions?
+Patient: No.
+Doctor: No depression or anything like that running in your family, or uh, <UNIN/>
+Patient: <UNSURE>Uh</UNSURE>, nothing, nothing, that sort.
+Doctor: OK. And your mother is, is well? Any brothers or sisters?
+Patient: Yeah she's fine, um, and no, I'm an only child. <UNSURE>Um</UNSURE>.
+Doctor: Um,
+Doctor: OK.
+Doctor: So, I just uh, uh, sorry it might seem like a slightly random question, but any uh, change in vision?
+Doctor: <UNSURE>No </UNSURE> <UNIN/>
+Patient: No, no, nothing like that.
+Doctor: <INAUDIBLE_SPEECH/>. OK. And, just to go back to your, you were saying you had low mood. Some people who <UNIN/>, who do have low mood, uh, and low sex drive can sometimes feel uh, suicidal as well. Have you had any thoughts of harming yourself or harming anyone else?
+Patient: No.
+Doctor: No.
+Patient: No, not <UNIN/>, not really, no.
+Doctor: <UNIN/> and are you able to get the usual enjoyment out of your daily activities, that you have done in the past?
+Patient: Sometimes, I mean, I guess, um, most of the activites, but, when I've been doing sports as well,  <INAUDIBLE_SPEECH/>, I find sometimes it's quite difficult to breathe, um.
+Patient: So, I have some kind of like, shortness of breath um, when doing, sports, compared to maybe a couple of months ago.
+Doctor: OK. So you, you've become more short of breath over the last few months.
+Patient: Yeah.
+Doctor: Um, and you've had a
+Doctor: OK. So uh, any other things around that? So, more fatigue, more shortness of breath, um, over the last few months?
+Patient: Mmm.
+Doctor: Um, with a <UNIN/> low, lower mood, decreased sex drive. Um, is there, just before we wrap up, is there anything else that you would like to talk about?
+Patient: Um, no, nothing specific, no.
+Doctor: So, um,
+Doctor: We're getting a little bit towards the end now, but I would quite like to make a bit more of a plan for you. Um,
+Doctor: I would like to, probably see you in person, and do an examination. And, and also, we would probably like to do some blood tests um, as well.
+Doctor: So, do you think it would be possible to see uh, to to book an appointment in the next few days uh, with your GP? Or, or um, that would be ideal, I think here.
+Doctor: Um, and then we can, we can probably do some more uh, we'll do an examination and uh, do some investigations really, to see what's going on here a little bit more.
+Patient: <UNIN/>, yes.
+Patient: That <UNSURE>makes</UNSURE> sense, yeah.
+Doctor: Is that alright?
+Patient: Yeah, that's very useful, thank you, um.
+Doctor: OK.
+Patient: Yeah, <UNSURE>it feels</UNSURE>, better to have some kind of plan, uh.
+Doctor: Yeah. Yeah, yeah. I think <UNIN/>, I definitely think we need a plan here. Um, it's been nice talking to you. I'm sorry, we've run out of time now.
+Doctor: Uh, but we've at least started the ball rolling with um, some further investigations and tests.
+Doctor: I'm glad you're, you know, you're, you're <UNIN/>, you're, although you have a low mood, um, you're, you're, um, you're not <UNIN/> feeling suicidal, just to confirm that.
+Patient: <UNSURE>Mm-hmm</UNSURE>, yes.
+Doctor: And, and you're, uh, and uh, we'll hopefully get to the bottom of some your tiredness, and your other symptoms, when we see you. OK?
+Patient: Thank you very much, for taking the time. Thank you.
+Doctor: OK. Thank you. Thanks.

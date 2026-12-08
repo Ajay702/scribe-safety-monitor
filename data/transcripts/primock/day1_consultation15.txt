@@ -1,0 +1,133 @@
+Doctor: Hello?
+Patient: Hello?
+Doctor: Hello. Can you hear me?
+Patient: Yes.
+Doctor: Great, excellent. Before I go any further, can I confirm you name and your, um, age please?
+Patient: Uh yes. Um Laura Parkinson. And uh I'm forty five.
+Doctor: Forty five. Alright Laura, well how can I help you this afternoon?
+Patient: Uh yeah. So I have uh soreness in my fingers, my finger, like, the skin on my hands is kind of cracked.
+Doctor: OK. When, when did this all start?
+Patient: Um, a couple of months ago. I got it three, four months ago.
+Doctor: <UNIN/> OK so it's been that long, has it? OK. And so you mentioned your <UNIN/>, is it the skin on your hand, mainly that's dry?
+Patient: Yeah.
+Patient: Yeah, I haven't noticed. I mean, I have dryness, like you know, in other parts, like my legs. But it's not, it's not very, it's not severe. It's just you know, I've always, you know, I don't hydrate very much. So
+Doctor: Right. OK.
+Patient: <INAUDIBLE_SPEECH/>
+Patient: Yeah. Like it's very, it's very bad in my hands.
+Doctor: OK. Can I ask why have you come to see me today? Uh is it because it's got worse recently, your symptoms?
+Patient: Yeah I mean, it's gotten to a point where, where it hurts a lot. And I can't really do my job. So, I thought I should probably get it checked out.
+Doctor: Yeah, that sounds like a very sensible plan. Um, which part of your hands are affected, mainly?
+Patient: Uh the palm. <UNSURE>I don't get</UNSURE>, yeah.
+Doctor: Um, OK alright. Um, have you <UNIN/> any itchiness in your palms?
+Patient: Yeah, it's itchy. Not all the time, but yeah, it does get itchy.
+Doctor: OK. Any bleeding at all?
+Patient: Um um I don't, I mean, no I don't think so.
+Doctor: <UNIN/> you scratch yourself, you scratching yourself often, and bleeding?
+Patient: Um, yeah I guess when I scratched it, yes it has bled sometimes but, yeah. Otherwise, it hasn't bled on its own.
+Doctor: OK. Um, fine. Uh
+Doctor: OK. Sorry, I'm <UNIN/> writing notes as we go along. Um, and you mentioned that skin is quite cracked as well. Is that right?
+Patient: Yes, that's right.
+Doctor: OK, alright. Um
+Doctor: <UNIN/>, I know it's a long time ago, but do you remember how it all started? <INAUDIBLE_SPEECH/> what were you doing at the time when it all started? Is it anything you may have done, to bring your symptoms on?
+Patient: Uh, I mean I am a, I do work as a housekeeper. Um
+Doctor: <INAUDIBLE_SPEECH/>
+Patient: And to be honest, I'm not always very good about wearing gloves. So that could be related. Um, I switched jobs, uh four months ago. Uh
+Doctor: <UNSURE>OK</UNSURE>. OK.
+Doctor: OK.
+Patient: I've been working for, as a housekeeper for, for a while now, but um, that's the only thing I can think of.
+Doctor: Yeah, I think that might be quite important actually. I think there's definitely, maybe a correlation between the two.
+Doctor: Um, fine. And so you mentioned something about having general dryness. Is that, you mentioned in your legs as well?
+Patient: Yeah. Yeah but isn't, sorry.
+Doctor: Is that, <UNIN/> is that something you've, you've had for a while now?
+Patient: Yeah. It's not really, it's not really major. Uh yeah it's just like literally grinding my legs.
+Doctor: <UNIN/> OK.
+Patient: <INAUDIBLE_SPEECH/>
+Doctor: Right, OK. <INAUDIBLE_SPEECH/>
+Patient: <INAUDIBLE_SPEECH/> <UNSURE>trouble</UNSURE>.
+Doctor: OK. I'm just going to ask you some very brief yes or no questions, if that's OK. With your symptoms, have you, have you had any other symptoms, such as fever, or temperatures?
+Patient: No.
+Doctor: Any nausea, or any vomiting?
+Patient: No.
+Doctor: Any problem with your bowels?
+Patient: No.
+Doctor: Any problem with your urine, or waterworks?
+Doctor: <INAUDIBLE_SPEECH/>
+Patient: No.
+Doctor: Otherwise you feel well, do you? And yourself, <UNIN/> your eating, drinking, your appetite is well-maintained?
+Patient: Yeah. <INAUDIBLE_SPEECH/>
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: OK, alright. Fine. Um, in terms of your past medical history, do you have any other conditions at all?
+Patient: I have diabetes.
+Doctor: Do you know if that's type one or type two?
+Patient: Type two.
+Doctor: Diabetes, OK. Anything else?
+Patient: Um no.
+Doctor: Any skin problems?
+Patient: No.
+Doctor: Eczema, dermatitis, for exmaple?
+Patient: Not that I know of. No, I haven't been diagnosed.
+Doctor: No, OK. Which medications do you take?
+Patient: <INAUDIBLE_SPEECH/>
+Doctor: Metformin, OK. Do you have any allergies, either to any medications or in general?
+Patient: No.
+Doctor: OK. Family history-wise, is there anything I should be aware of?
+Patient: Diabetes and <UNSURE>what</UNSURE>?
+Doctor: Diabetes as well. OK. Again, any skin problems?
+Patient: Yeah.
+Patient: Uh no, not that I know of.
+Doctor: Any history of asthma, or bowel problems?
+Patient: Uh, no.
+Doctor: No. OK, alright. Um
+Doctor: Fine. In terms of social history, you mentioned that you work as a housekeeper. Um are you, you're not always very good at wearing gloves.
+Patient: Yeah.
+Doctor: Um, you've recently changed jobs. Which <INAUDIBLE_SPEECH/> which kind of places do you work in? Is it mainly residential, or is it commercial?
+Patient: Yeah.
+Patient: At a hotel. I have to do the whole thing like bedrooms, bathrooms, <INAUDIBLE_SPEECH/>.
+Doctor: Hotel, OK.
+Doctor: <UNSURE>OK</UNSURE>. OK.
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: Do you think there might be a relationship between the two? Between the, kind of the products you're using, and your symptoms?
+Patient: Yeah, I usually use those for bathrooms. But, yeah bedrooms and corridors not always.
+Doctor: OK. Have your symptoms stopped you from doing any work? Have you had to take time off work recently?
+Patient: Uh, yeah like the past three days, I haven't been able to go to work.
+Doctor: OK. Can I ask a couple questions? Do you smoke at all?
+Patient: No.
+Doctor: Do you drink much in the way of alcohol?
+Patient: <UNIN/> pints a week.
+Doctor: Once a week?
+Patient: Uh, a couple of pints a week.
+Doctor: <INAUDIBLE_SPEECH/> a week. OK so, very minimal, alcohol there. Um
+Doctor: <UNIN/> have you tried anything for your symptoms? Have you tried anything over the counter? Any creams?
+Patient: Yeah. I tried uh E forty five.
+Doctor: Any luck with that?
+Doctor: <INAUDIBLE_SPEECH/>
+Patient: Yeah, no it didn't really do anything.
+Doctor: No, OK. Alright. Um <INAUDIBLE_SPEECH/>
+Patient: I also tried an <UNIN/> antihistamine, antihistamine. Uh but it didn't
+Doctor: <INAUDIBLE_SPEECH/>. OK, alright.
+Doctor: Um, Mrs. Parkinson, so I think um, based on your story, I <UNIN/> I think you might have something called dermatitis or contact dermatitis. Which is very common in, particularly people in your in your in your field, who are using cleaning products, not using gloves. And sometimes you get a bit of reaction between the chemicals and your skin.
+Doctor: Um, so moving forward there's a couple of options. So firstly,  what we try and do is, you know, avoid the triggers. In your case, I strongly recommend that you wear gloves when cleaning at all times.
+Patient: Yeah.
+Doctor: OK. And in terms of helping your dryness and the cracking of your skin, um we can try some steroid creams to help with the inflammation.
+Patient: Yeah.
+Doctor: <INAUDIBLE_SPEECH/>
+Patient: <INAUDIBLE_SPEECH/>
+Doctor: As well as some stronger emollients, um which you really need to kind of coat on, three four times a day, for the next couple of weeks, just to help with the moisturizing of your skin.
+Doctor: <INAUDIBLE_SPEECH/>
+Patient: <INAUDIBLE_SPEECH/>
+Doctor: Um if it still hasn't got better in about a week, two weeks time, I really need you to come back and see me again. And we can maybe think about other things we can give to you.
+Doctor: <INAUDIBLE_SPEECH/>
+Patient: OK.
+Doctor: Is that all clear?
+Patient: Uh yeah, that sounds good.
+Doctor: Great. Do you have any questions for me?
+Patient: Um, where do I get the medicine from?
+Doctor: <UNIN/> I'll I'll I'll do a <UNIN/> prescription for you now, and send it over to your pharmacy.
+Patient: OK great. Yeah, uh so you said a couple of weeks, it should get better, right?
+Doctor: OK.
+Doctor: I think <INAUDIBLE_SPEECH/> I think minimum couple of weeks. Uh ten days to fourteen days. Um and if it still hasn't got better, or indeed if it's getting worse, like if it's spreading, or dryness is getting worse, come back and see me sooner.
+Doctor: OK.
+Doctor: Great. Thank you Laura. Thank you.
+Patient: Alright. Thank you very much.
+Doctor: <INAUDIBLE_SPEECH/>. Bye bye now.
+Patient: Bye.

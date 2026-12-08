@@ -1,0 +1,120 @@
+Doctor: Hi there, it's Doctor Smith from Babylon.
+Patient: Hi.
+Doctor: Hi. Can you confirm you name, date of birth and your home address, please?
+Patient: Uh, Sandra Bullock, uh, twentieth of February, nineteen fifty eight.
+Doctor: Hello. <INAUDIBLE_SPEECH/>
+Doctor: And your home address?
+Patient: Uh, seven three four, <UNIN/> court in St. <UNIN/>.
+Doctor: OK, that's fine. Uh, are you in a private place that you can have a consultation at the moment?
+Patient: Yeah, yeah, I am.
+Doctor: OK, what can I do for you today?
+Patient: Um, well, like five days ago I started having problems like a cough, and my nose is just constantly streaming.
+Doctor: OK. And, and are you normally fit and well?
+Patient: Yeah, normally I'm diabetic, but other than that, like, generally pretty good.
+Doctor: Right, OK. So, just tell me about the last, did you say five days?
+Patient: Yeah, five days or so ago.
+Doctor: OK. How about your cough at the moment?
+Patient: Uh, it's quite bad. It's kind of quite dry, um.
+Patient: I'm coughing maybe every twenty, thirty minutes or so.
+Doctor: OK, you bringing up any phlegm at all?
+Patient: No.
+Doctor: No. Any chest pain?
+Patient: No.
+Patient: Chest what, sorry?
+Doctor: Any pain in your chest?
+Patient: Uh, no.
+Doctor: Any difficulty breathing, feeling short of breath or any pain when you take a deep breath?
+Patient: No, that's all fine.
+Doctor: Have you coughed up any blood or anything like that?
+Patient: Nope.
+Doctor: And what about your nose symptoms?
+Doctor: Are you <INAUDIBLE_SPEECH/> front of your sinuses or anything?
+Patient: Uh, just <UNIN/>.
+Patient: Uh, nothing up in here but just constant streaming, like, using a million tissues.
+Doctor: OK. And any blood coming from the nose?
+Patient: No, it's pretty green.
+Doctor: Right, OK. Any other symptoms, like sore ears? Sore throat?
+Patient: Uh, I <UNIN/> I've been feeling really hot, um, I don't know if it's fever as such, but, <UNIN/> like, to touch I'm quite hot but sometimes I'm feeling really chilly, needing to be under a blanket, that sort of thing.
+Doctor: Have you checked your temperature with a thermometer?
+Patient: Uhh, no, I haven't.
+Doctor: OK. Um, and are you eating and drinking normally?
+Patient: Uhh, yes. Um, kind of around when it started, I had some diarrhoea, but I don't know if that was associated. But since then it's all been pretty fine.
+Doctor: OK. So, you're drinking well, holding down fluids OK?
+Patient: Yeah.
+Doctor: And passing water OK?
+Patient: Yeah, that's fine.
+Doctor: No <UNSURE>vomiting</UNSURE>, diarrhoea now?
+Patient: No.
+Doctor: OK, that's fine. Um, any rashes that you've noticed?
+Patient: Rashes? Uhh, no, nothing like that.
+Doctor: Yeah.
+Doctor: Any headaches or change in your vision?
+Patient: No, um, I've had quite achy muscles, but that's pretty much it.
+Doctor: OK. And normally, do you have any chest problems?
+Patient: Uh, no.
+Doctor: Do you ever get wheezing, short of breath?
+Patient: Uh, I mean, like, if I do intense exercise, then yes. But not <UNIN/>.
+Doctor: <UNIN/>. And, do you regularly have any infections in your chest, or anything that needs treatment, normally?
+Patient: No, uh, I've got hypertension, um, so I'm on some drugs for that, um, but that's it, really.
+Doctor: OK. Um, any other medical problems?
+Patient: Uh, just the hypertension and the diabetes.
+Doctor: OK, and what type of drugs are you on?
+Patient: Uh, I think something called metformin, and lisinopril I think is the other one.
+Doctor: OK, and when did you last have your blood pressure checked?
+Patient: Uh, ooh, uh, <UNIN/> a while ago. Um, <INAUDIBLE_SPEECH/>.
+Doctor: <UNIN/> Do you know if it, do you know if it's been stable?
+Patient: Uh, I can't remember.
+Doctor: OK. And with your blood, with your diabetes, have you had a blood test recently?
+Patient: Um, yeah. Like.
+Patient: Yeah, it was normal. It was around three weeks ago.
+Doctor: OK, and do you know what dose of the lisinopril you're taking?
+Patient: Uh, two hundred.
+Doctor: OK. Have you been able to pass water normally? Any increase in <UNIN/> in frequency that you're passing water or any increased thirst?
+Patient: Uh, no, not particularly.
+Doctor: And has your weight been stable?
+Patient: Yeah.
+Doctor: What is your weight and height?
+Patient: Uh, my height is five foot five, and my weight is sixty five kilograms.
+Doctor: OK. And do you smoke at all?
+Patient: <INAUDIBLE_SPEECH/>
+Doctor: You drink any alcohol?
+Patient: Yes, the odd cherry.
+Doctor: OK.Um, who do you live with at home?
+Patient: Uh, my partner and my dog.
+Doctor: And do you work?
+Patient: Uh, yes. I'm an office manager.
+Doctor: OK.
+Doctor: And have you been doing anything yourself to help with the symptoms? Anything that you've bought in the chemist?
+Patient: Um, uh, a quite a few lemon sips. Um, they seems to be helping.
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: Do you, what, what do you mean by quite a few? How many in, in a day do you normally take?
+Patient: Uh, maybe two or three. Maybe, like, at the start of the day and at the end of the day.
+Doctor: OK. Have you noticed any improvement in that?
+Patient: Yeah. It tends to soothe my throat a bit for when I'm going to sleep.
+Doctor: OK. Um, do you have any allergies to anything?
+Patient: Uh, I sometimes suffer from some, like, hay fever. But, um, but it's not bad <INAUDIBLE_SPEECH/>
+Doctor: Any <INAUDIBLE_SPEECH/>. Any allergies to any medications at all?
+Patient: Not that I'm aware of, no.
+Doctor: OK. So, what you've described to me, it sounds like you, you probably have got an infection in the chest, um, because it's, it, you know, you're obviously getting symptoms of from your nose and your chest. Um, it sounds like you might have a high temperature, it's definitely worth getting a thermometer and checking your temperature.
+Patient: OK. I can just get one of those at a pharmacy or something?
+Doctor: Yeah, and most of the time, these infections are caused by viruses, so they do normally settle by themselves. But it can take, you know, a week or two, um, and you can <UNIN/> persistently have the cough ongoing longer than that.
+Doctor: Um, the important thing to do would be to take your temperature.
+Doctor: Um, and if you feel like, if the temperature's ongoing, above thirty seven point five, thirty eight, um, and you keep spiking temperatures and that's not settling down, or your cough's getting worse, you're coughing up lots of nasty phlegm or you cough up any blood or get blood coming out your nose,
+Doctor: um, or any shortness of breath, chest pain, then we certainly would need to speak to you again. With the diabetes you are a bit more likely to get a bacterial infection than if you didn't have the diabetes, so it's something we do need to be careful of.
+Patient: OK.
+Patient: OK. So, then we would at potentially antibiotics at that time, perhaps?
+Doctor: Yeah, potentially. If it is, if it's not settling or the temperature's ongoing, getting worse, then we definitely need to talk to you again.
+Patient: OK.
+Doctor: Um, have you got any other questions?
+Patient: Um, no, that's all fine.
+Doctor: It's fine to carry on what you're doing at the moment, with the lemsip. I wouldn't take, and that, that contains paracetamol so don't take any other paracetamol containing products, um, with that at the same time.
+Patient: Yeah.
+Doctor: Um, the cough syrup isn't advisable in the daytime because it's best for your body if you just keep coughing. But if you're kept up all night and you can't sleep at all, then it, it's OK to have a little bit of cough syrup, just to settle that down.
+Patient: OK. Cool.
+Doctor: OK? Do you have blood sugar checking equipment? Do you check? No, OK. Well, if you make sure that you have the regular diabetes and blood pressure checkups that your GP has asked you for?
+Patient: Yep.
+Patient: I'm not at home.
+Patient: Yeah.
+Doctor: OK, great. Alright then, take care. Bye.
+Patient: <INAUDIBLE_SPEECH/>
+Patient: Alright. Thanks so much. Bye.

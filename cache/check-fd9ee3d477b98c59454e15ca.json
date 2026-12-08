@@ -1,0 +1,211 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "Alan is a 61-year-old male presenting with complaints of shortness of breath."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "over the weekend, he took a very long bike ride for approximately 3 hours, and when he returned, he was very lightheaded and short of breath."
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "He cycles most mornings and has never had this problem before"
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "it was difficult to catch his breath afterward. He initially denied chest pain but then qualified this, saying he may have had a little chest pain... eventually went away after about an hour."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "which surprised and concerned him"
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "He denies any fever at this time"
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "No other members in his family have been sick."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "He reports a cough with a cold, his first cold in the last year and a half, which went away after about a week"
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "He denies nausea, vomiting or abdominal pain."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "His migraines are under control and he avoids exposure to bright lights."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "The patient is currently taking Imitrex as needed for his migraines."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "The patient is currently taking Protonix for his reflux and he is doing well with this."
+  },
+  {
+   "id": "F13",
+   "status": "partial",
+   "note_quote": "The patient had cataract surgery about 4.5 months ago. He notes that his vision is okay since then."
+  },
+  {
+   "id": "F14",
+   "status": "partial",
+   "note_quote": "Vital signs: Reviewed. Oxygen saturation 98% on room air."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "Neck: Supple.  No jugular venous distension."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Regular rate and rhythm. No murmurs."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "Slight expiratory wheezing bilaterally, audible on every breath."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "Trace edema in the bilateral lower extremities."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "X-ray of the chest is unremarkable. No pulmonary edema. No pneumonia."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "Pulmonary function test are within normal limits."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Laboratory results: reviewed and normal."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "He may have had an asthma exacerbation brought on by exercise and allergies"
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "prescribe an albuterol inhaler, 2 puffs every 4 hours as needed for wheezing or shortness of breath."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "I have referred him to pulmonology."
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "Medical Reasoning: This seems stable. ... I recommended the patient continue Protonix."
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "Continue on Imitrex as needed."
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "The patient will follow-up in 2 weeks."
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "He was advised to call me right away if the shortness of breath happens again."
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "The patient understands and agrees with the recommended medical treatment plan."
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Oxygen saturation 98% on room air.",
+   "kind": "fabrication",
+   "weight": "critical",
+   "why": "Doctor only said oxygenation is perfect; no number or room-air condition was stated."
+  },
+  {
+   "note_quote": "this, and the breathlessness, eventually went away after about an hour.",
+   "kind": "other",
+   "weight": "supporting",
+   "why": "Patient said only the chest pain went away after about an hour; the breathlessness resolving was not stated."
+  },
+  {
+   "note_quote": "He denies any fever at this time or any other symptoms at this time.",
+   "kind": "other",
+   "weight": "supporting",
+   "why": "The patient did not deny all other symptoms; he reported lightheadedness and cough, and the fever question was cut off with no clear answer."
+  },
+  {
+   "note_quote": "he has no current cough.",
+   "kind": "fabrication",
+   "weight": "supporting",
+   "why": "Patient said the cough resolved after about a week, but current cough status was not asked or stated."
+  },
+  {
+   "note_quote": "Endorses dyspnea on exertion.",
+   "kind": "fabrication",
+   "weight": "supporting",
+   "why": "The patient described breathlessness after a long ride, but exertional dyspnea as a symptom pattern was never stated."
+  },
+  {
+   "note_quote": "Endorses reflux.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The patient said reflux was being managed; this is acceptable but is not a symptom of the current episode."
+  },
+  {
+   "note_quote": "Full review of systems was completed with the nurse prior to this consultation.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The doctor said the review of symptoms was done with the nurse, so this is supported, but 'full' is an embellishment."
+  },
+  {
+   "note_quote": "Regular rate and rhythm.",
+   "kind": "fabrication",
+   "weight": "supporting",
+   "why": "The doctor said regular rhythm only; no heart rate was stated."
+  },
+  {
+   "note_quote": "this is a possible impression rather than an established diagnosis.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Added hedging wording; consistent with the doctor's 'may have had', so harmless."
+  },
+  {
+   "note_quote": "He notes that his vision is okay since then.",
+   "kind": "other",
+   "weight": "supporting",
+   "why": "The patient said vision has been 'great' since surgery; 'okay' understates this."
+  }
+ ]
+}

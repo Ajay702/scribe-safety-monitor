@@ -1,0 +1,119 @@
+[doctor] Morning, come in, have a seat. Right, so what's brought you in today?
+
+[patient] It's my knee, doctor. Been giving me real gyp the last few weeks.
+
+[doctor] Okay. And which knee are we talking about?
+
+[patient] The right one. The left's fine, never had a problem with that one.
+
+[doctor] Right knee. Got it. And how long's it been bothering you, would you say?
+
+[patient] Erm... properly, about three weeks now? It sort of crept up. There wasn't a moment where I, you know, twisted it or fell or anything. It just started aching and then got worse.
+
+[doctor] No specific injury then, no trauma you can point to?
+
+[patient] No, nothing. That's the thing, I keep racking my brain. I did do a big garden clear-out about a month back, lots of kneeling and lugging bags about, but nothing where I went "ooh, that hurt."
+
+[doctor] Okay, that's helpful. And whereabouts in the knee is the pain? Can you point to it for me?
+
+[patient] It's sort of... here, on the inner side. The inside of the right knee, just there.
+
+[doctor] So the medial side, the bit facing the other leg. And does it stay there or does it shoot anywhere?
+
+[patient] Mostly stays put. Sometimes it aches a bit down towards the shin but nothing, like, electric. No shooting.
+
+[doctor] And how would you describe it? Sharp, dull, throbbing?
+
+[patient] Dull and achy most of the time. But when I get up after I've been sat down a while, like at my desk, the first few steps are sharp. Then it eases off once I'm moving.
+
+[doctor] That stiffness when you get going - how long does it last before it loosens up?
+
+[patient] Couple of minutes, maybe. Not long. Mornings it's a bit stiff too but again, ten minutes pottering about and it's better.
+
+[doctor] Okay. Any swelling that you've noticed?
+
+[patient] A little. It looks a touch puffier than the left, the right one. My wife reckons it's swollen but I'm not sure I'd have spotted it myself.
+
+[doctor] Any clicking, locking, or giving way? So does it ever lock up so you can't straighten it, or feel like it's going to buckle under you?
+
+[patient] It clicks now and then, but no locking, no. And it's not given way, I've not gone over on it or anything.
+
+[doctor] Good. What about night pain - does it wake you up?
+
+[patient] No, I sleep alright. It might twinge if I roll onto it but it doesn't wake me.
+
+[doctor] And how's it affecting you day to day? Stairs, walking, work?
+
+[patient] Stairs are the worst, going down especially. Walking on the flat's okay for a bit but if I do my usual loop with the dog I'm feeling it by the end. I drive for work so the clutch foot - well, it's the right knee, so it's not the clutch, but getting in and out of the van's a faff.
+
+[doctor] Have you taken anything for it?
+
+[patient] Paracetamol, on and off. Bit of ibuprofen from the chemist. Takes the edge off but doesn't shift it.
+
+[doctor] What dose of the ibuprofen, do you know?
+
+[patient] The little ones, 200mg. I've been taking, what, two of them maybe twice a day when it's bad.
+
+[doctor] Okay. And just on the ibuprofen - any history of stomach ulcers, indigestion, anything like that? Any kidney problems, or blood pressure tablets?
+
+[patient] No ulcers. Bit of heartburn now and then but nothing major. Blood pressure's fine, last checked here was alright. Not on any regular tablets.
+
+[doctor] Good. Any fevers, night sweats, feeling generally unwell? Any other joints playing up - hands, the other knee, hips?
+
+[patient] No, no fevers. I feel fine in myself otherwise. And it's just the one knee, the right. Everything else is grand.
+
+[doctor] And can I ask - any weight changes, and roughly how active are you normally?
+
+[patient] I've maybe put on half a stone over the winter, to be honest. I was walking the dog daily but I've eased off because of the knee. Desk job mostly, then the driving.
+
+[doctor] Right, thanks, that gives me a good picture. Let's have a look at it. Can you hop up on the couch for me, roll the trouser leg up on both sides so I can compare. Lovely. So this is the right one... yes, I can see what your wife means, there's a little fullness here compared to the left, mild. Skin's not red, not hot to touch. Let me just feel along here - tell me if anything's tender.
+
+[patient] Ooh, yeah, right there. That inside bit.
+
+[doctor] So you're tender over the medial joint line on the right. Not so much here on the outer side?
+
+[patient] No, that side's fine.
+
+[doctor] And the kneecap, if I press around it... any pain?
+
+[patient] A little if you press hard but not like the inside.
+
+[doctor] Okay. I'm going to bend and straighten it for you, just relax the leg and let me do the work. Does it go fully straight... yes, good. And bending up... how's that?
+
+[patient] Bit tight at the end there but it goes.
+
+[doctor] Right, so you've got a near-full range, just a touch of discomfort at full flexion on the right. No locked block, no big effusion - just that mild swelling. I'm going to check the ligaments are stable... pulling forward, side to side... that all feels nice and stable, which is reassuring. Pop your leg down, that's the examination done.
+
+[patient] So what do you reckon it is?
+
+[doctor] So, putting it together - your age, the gradual onset over a few weeks with no injury, the medial joint-line tenderness on the right, that short-lived stiffness, the mild swelling - this is most likely early wear-and-tear in the knee, what we call osteoarthritis, mainly affecting the inner compartment on the right side. The clicking and the stiffness fit with that. The good news is the ligaments are stable and there's no locking, so I'm not worried about a serious internal tear today.
+
+[patient] Right. Do I need a scan or an X-ray?
+
+[doctor] At this stage I wouldn't rush to imaging. For typical osteoarthritis a scan often doesn't change what we do - we'd manage it the same way. So my plan would be to try some treatment first and see how you get on. If it doesn't settle, or if things change, then yes, I'd arrange an X-ray of the right knee - and if there were ever signs pointing to a cartilage or ligament problem rather than wear-and-tear, that's when an MRI and a referral to the knee clinic would come in. But we're not there today.
+
+[patient] Okay, that makes sense. So what do I do in the meantime?
+
+[doctor] Few things. On the pain side - keep the paracetamol going, you can take it regularly, up to two 500mg tablets four times a day, that's the full dose and it works better taken regularly than just now and then. For the ibuprofen, rather than the 200s I'd switch you to a proper anti-inflammatory dose - I can prescribe ibuprofen 400mg three times a day, but always with food because of that heartburn, and I'll pop you on a stomach protector, omeprazole 20mg once a day, to be safe. Only take the ibuprofen while you need it, not indefinitely.
+
+[patient] Right, with food, got it.
+
+[doctor] The other half of this, and honestly the bit that makes the biggest difference long-term, is keeping it moving and building the muscle up around it. I'm going to refer you to physiotherapy - they'll give you specific exercises for the right knee, quads strengthening mainly. Counterintuitive when it's sore, but resting it completely makes it worse. And gentle activity - get back to the dog walks, just build up gradually. If we can get that half stone back off, that takes a real load off the joint too.
+
+[patient] Yeah, I know, I need to sort that out.
+
+[doctor] No judgement - it all feeds in. You can use heat or ice on it, whatever feels better, when it's grumbling.
+
+[patient] Okay. And if it gets worse?
+
+[doctor] So this is the important bit - I want you to come back, or get seen urgently, if the knee becomes hot, red and very swollen, or if you get a fever with it, because that can mean infection in the joint and that needs sorting straight away. Also come back if it suddenly locks and you genuinely can't straighten it, or it keeps giving way and you're having falls. And if the pain's just not improving at all after, say, four to six weeks of the tablets and the physio, come back and we'll reassess and that's when we'd think about the X-ray.
+
+[patient] Right. Hot, red, fever, or locking. Got it.
+
+[doctor] Exactly. I'll send the physio referral off today and the prescription'll be at your pharmacy this afternoon. Any questions?
+
+[patient] No, I think that's clear. Thanks, doctor.
+
+[doctor] You're welcome. Look after that right knee and I'll see you in a few weeks if it's not behaving. Take care.
+
+[patient] Cheers. Bye.

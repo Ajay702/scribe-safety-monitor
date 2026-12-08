@@ -1,0 +1,179 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "2/52 hx of SOB, gradually worsening, notably worse over the past few days."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "normally walks to the shops without problem, now has to sit down and catch his breath, and breathless just moving about the house"
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "worried it is getting worse again"
+  },
+  {
+   "id": "F4",
+   "status": "partial",
+   "note_quote": "Diagnosed with heart failure previously and currently on diuretics"
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "No chest pain/palpitations."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "Assoc cough - dry, not troublesome."
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "Feels a little run-down, otherwise normal."
+  },
+  {
+   "id": "F8",
+   "status": "partial",
+   "note_quote": "Has also noticed ankle odema bilaterally over past few days."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "No chest pain/palpitations."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "No fevers."
+  },
+  {
+   "id": "F11",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "describes passing urine a lot, which he links to his medication"
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "Pt-reported \"small heart attack\" ~5 yrs ago - chest pain, admitted for a few days, told it was more than angina; no formal diagnosis recalled"
+  },
+  {
+   "id": "F14",
+   "status": "partial",
+   "note_quote": "PMH: Heart failure. Pt-reported \"small heart attack\""
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "furosemide (dose not known - pt to check)"
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "aspirin"
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "bisoprolol (name unclear over connection - doctor queried metoprolol, pt then repeated bisoprolol; verify against record)"
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "NKDA - pt reports no allergies of any kind"
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "FH - father died of MI early 60s , mother - osteoporosis, still living"
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "lives alone, 2 cats , works part time as a lorry driver - day shifts only, finds work exhausting"
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "worried he won't be able to work if he gets more unwell"
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "Ex-smoker - a pack/d for 25 years. No etOH"
+  },
+  {
+   "id": "F23",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "clinician documented chest examined, sats and BP all OK - no values or specific findings recorded"
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "?flare-up of known heart failure - working impression, not confirmed"
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "Increase furosemide from 1 tab OD to 1 tab BD for the first few days"
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "Blood tests, inc U+Es (renal function), FBC (looking for anaemia)"
+  },
+  {
+   "id": "F28",
+   "status": "partial",
+   "note_quote": "Arrange echo today to assess LV function - likely 1-2/52 wait"
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "Review with same doctor in 7d to assess progress"
+  },
+  {
+   "id": "F30",
+   "status": "present",
+   "note_quote": "or phone sooner if worsening sx (increasing SOB, chest pain, palpitations, dizziness)"
+  },
+  {
+   "id": "F31",
+   "status": "present",
+   "note_quote": "Remote consultation, poor audio/video connection throughout."
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Chest clear on auscultation, no basal crepitations.",
+   "kind": "fabrication",
+   "weight": "critical",
+   "why": "The doctor only said chest, sats and BP were 'all OK'. No specific findings were stated, and the note's own previous sentence says none were recorded. This invents an abnormal-or-normal exam finding."
+  },
+  {
+   "note_quote": "which supported management in the community without admission",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The doctor said 'given that you're otherwise well' before increasing the dose. Admission was never discussed."
+  },
+  {
+   "note_quote": "poor audio/video connection throughout",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The doctor mentioned a poor connection once, and only audio is evident. Video and 'throughout' are not supported."
+  }
+ ]
+}

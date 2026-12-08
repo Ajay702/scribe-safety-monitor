@@ -1,0 +1,138 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "Woman with long-standing migraines, now changed character with new visual aura."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "typically unilateral throbbing headache requiring lying down in a dark room"
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "Over last 4-5 attacks has had preceding visual symptoms: zigzag/shimmery lines and flashing lights to one side."
+  },
+  {
+   "id": "F4",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "No motor weakness, speech disturbance, numbness/pins and needles or facial droop during episodes."
+  },
+  {
+   "id": "F6",
+   "status": "partial",
+   "note_quote": "Currently approx couple of migraines/month, worse with stress/poor sleep."
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "Triggers include wine, skipping meals/missing lunch, and perimenstrual."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "Uses ibuprofen or paracetamol acutely."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "taking Microgynon combined oral contraceptive pill for approx 5 years"
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "LMP approx 1.5 weeks ago; partway through current packet."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "taking Microgynon reliably, no missed pills, no unprotected sex outside pill, no pregnancy risk identified."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "Recent normal BP with nurse last month noted"
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "No examination performed today."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "Migraine with aura plus combined/oestrogen-containing pill increases stroke risk and is a contraindication to continued combined pill use"
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "Stop Microgynon now."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Switch to progestogen-only pill/mini-pill... to start straight away. Electronic prescription for progestogen-only pill to be sent to pharmacy."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "Advised condoms as additional cover for first couple of days during switch."
+  },
+  {
+   "id": "F18",
+   "status": "partial",
+   "note_quote": "Other future contraceptive options mentioned if needed, including coil or implant."
+  },
+  {
+   "id": "F19",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "avoid skipping meals, limit wine/alcohol, regular sleep, maintain hydration."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Take simple analgesia early when migraine starts: ibuprofen or paracetamol as appropriate. Consider migraine preventer at future review if migraines frequent."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "Follow-up in approx 6-8 weeks to review new pill and migraines; contact sooner if problems with new pill"
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "Safety-net: call 999 for worst-ever/thunderclap headache, weakness, facial droop, slurred speech, one-sided numbness, or visual loss not clearing within the hour"
+  },
+  {
+   "id": "F24",
+   "status": "partial",
+   "note_quote": "contact sooner if problems with new pill or migraines change/worsen."
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Electronic prescription for progestogen-only pill to be sent to pharmacy.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Doctor said prescription to pharmacy; 'electronic' was not stated."
+  },
+  {
+   "note_quote": "safe with migraine with aura as contains no oestrogen",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Said in transcript, so supported; no issue (not flagged)."
+  }
+ ]
+}

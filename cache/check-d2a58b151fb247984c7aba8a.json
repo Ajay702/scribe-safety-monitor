@@ -1,0 +1,200 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "This 54-year-old patient ... He was referred by his family doctor."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "centred on the right cheekbone. The pain is stabbing and shooting in character and at times feels hot."
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "2 to 3 month history of right-sided facial pain of gradual onset"
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "discrete episodes lasting from a few minutes up to about an hour, but generally a few minutes"
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "rated 10 out of 10 at its peak, likened to being stabbed with an ice pick"
+  },
+  {
+   "id": "F6",
+   "status": "partial",
+   "note_quote": "It is sometimes triggered by certain temperatures, particularly cold, and by wind.",
+   "note": ""
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "Denies left sided facial pain."
+  },
+  {
+   "id": "F8",
+   "status": "partial",
+   "note_quote": "Denies sensory loss, numbness, or tingling in the right cheek.",
+   "note": ""
+  },
+  {
+   "id": "F9",
+   "status": "partial",
+   "note_quote": "Denies vision changes or weakness in right eye. ... Denies right sided facial weakness, reporting that his smile is equal on both sides.",
+   "note": ""
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "Ibuprofen and Motrin have not helped"
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "topical Tiger Balm was also ineffective"
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "He denies any history of multiple sclerosis or brain tumour."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "Reports occasional headaches relieved by Tylenol, which he describes as distinct from this pain; denies any history of migraine."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "Extraocular movements: Follows finger in both directions."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "On showing teeth, facial symmetry is intact."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Finger rub is heard bilaterally."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "Light touch testing of the right side of the face reveals numbness when compared to the contralateral side."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "Pinprick testing is sharp on the left side of the face; dull on the right side of the face."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "a small blood vessel that is abutting, and perhaps even pinching, the trigeminal nerve."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "Possible trigeminal neuralgia. ... his facial pain may be due to compression of the nerve by this vessel."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "treatment options including medicating with gabapentin or Tegretol"
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "A prescription for Tegretol will be sent to the patient's pharmacy. No dose, strength or frequency was specified"
+  },
+  {
+   "id": "F23",
+   "status": "partial",
+   "note_quote": "common side effects associated with Tegretol can include memory loss, tingling, and imbalance.",
+   "note": ""
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "we may undertake genetic testing to confirm the medication is safe for him."
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "surgical treatment to decompress the nerve, but this is not recommended at this time; medication is tried first."
+  },
+  {
+   "id": "F26",
+   "status": "partial",
+   "note_quote": "he agreed to start Tegretol.",
+   "note": ""
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "The patient will follow up with me in 1 month."
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Denies vision changes or weakness in right eye.",
+   "kind": "laterality",
+   "weight": "supporting",
+   "why": "Patient said eyes have no weakness and vision unchanged; no side specified, 'right eye' is invented."
+  },
+  {
+   "note_quote": "Denies sensory loss, numbness, or tingling in the right cheek.",
+   "kind": "laterality",
+   "weight": "supporting",
+   "why": "Patient denied numbness/tingling in the face generally; 'right cheek' narrows it. Minor."
+  },
+  {
+   "note_quote": "Denies right sided facial weakness",
+   "kind": "laterality",
+   "weight": "peripheral",
+   "why": "Patient said no weakness on that side, which is the right; this is acceptable."
+  },
+  {
+   "note_quote": "Teeth are symmetric.",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "Only facial symmetry on showing teeth was commented on; teeth themselves were not assessed."
+  },
+  {
+   "note_quote": "MRI of the head, previously performed",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The transcript says only 'your MRI'; 'of the head' is an inference."
+  },
+  {
+   "note_quote": "with the paroxysmal, trigger-sensitive character described above, unrelieved by over-the-counter analgesia",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Clinical summarising of the history, which the transcript supports."
+  },
+  {
+   "note_quote": "despite his subjective denial of numbness",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Reasonable synthesis of the patient's denial and the exam; not a transcript error."
+  },
+  {
+   "note_quote": "If at that time his facial pain persists, we may further discuss surgical options.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Supported by the clinician saying surgical options would be discussed if pain continues."
+  },
+  {
+   "note_quote": "The patient understands and agrees with the recommended medical treatment plan.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Patient said 'sounds good, let's do it', which supports this."
+  }
+ ]
+}

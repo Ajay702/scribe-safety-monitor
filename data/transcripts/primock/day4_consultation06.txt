@@ -1,0 +1,138 @@
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: Ah.
+Doctor: Hello.
+Patient: Hello.
+Doctor: Hi, uh, my name is Doctor Kumar. I'm one of the GPs here. Can I just get you to confirm your name and date of birth for me, please?
+Patient: Uh, yeah, I'm Maria.
+Doctor: <INAUDIBLE_SPEECH/>
+Patient: Yeah.
+Doctor: Date of birth?
+Patient: Sorry?
+Doctor: <UNIN/> And your date of birth?
+Patient: Um, twenty <UNSURE>second uh</UNSURE>,  of March, of um, ninety.
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: Again, how can I help today?
+Patient: Um, so, I'm having like a really, really strong headache. I don't know what is happening. I'm, quite concerned.
+Patient: So, it started in the morning. Um, I feel like um, uh, dizzy. Uh, my vision is a little bit <UNSURE>blurred</UNSURE>. Um, like, <UNIN/> it's, it's really painful, and I'm getting really concerned. Especially because I'm having like these, uh, changes in the vision.
+Doctor: OK. So, <UNIN/> it started this morning, was it a sudden onset headache, did it come on suddenly?
+Patient: Yeah, yeah, yeah.
+Doctor: OK. And did it come on really bad or did it start off, uh, <UNIN/> like a slight headache and build up to a, a severe headache?
+Patient: Uh, it came like, kind of suddenly.
+Doctor: And if <UNIN/>, if ten is the worst pain you've ever felt in your life, how bad would you say the pain was between one and ten?
+Patient: Well, I had <UNSURE>the</UNSURE> kidney stone, so let's say that that's ten. Um, I have now, <UNIN/>, maybe <UNSURE>five</UNSURE>, well, six, six probably.
+Doctor: It's not ten. Great!
+Patient: But, it's more about me being really concerned, because this is very weird.
+Doctor: OK. No, that's fine. Have you ever had a headache before?
+Patient: Sorry?
+Doctor: Have you ever had a headache like this in the past?
+Patient: Um, well not, really.
+Doctor: OK. So, it's a first <UNIN/>.
+Patient: Like <UNSURE>this, I, yeah</UNSURE>, like this, no, definitely. It's something new.
+Doctor: OK. OK. If you had to say where uh, uh,  across the head, uh, the headache is, is it across the front, around the back?
+Patient: It's in uh, one side, uh, the left side, only.
+Doctor: And tell me what visual problems are you getting?
+Patient: My vision is quite <UNSURE>blurred</UNSURE>. Um, it, it's, it's really weird, like some zigzag lines.
+Doctor: OK.
+Patient: Kind of. I don't know how to describe it properly.
+Doctor: OK. And, um, have you tried any painkillers for this already?
+Patient: Yeah, I tried Paracetemol, but uh, didn't work. To be honest, I feel exactly the same.
+Doctor: OK. Um, OK. Um, what time did you take the paracetamol? How long ago was it you'd taken it?
+Patient: Uh, well, uh, the <UNSURE></UNSURE> headache started like four <UNSURE>year</UNSURE>, four hours ago. So, I would say like, maybe three hours ago, because I couldn't stand it.
+Doctor: OK. Um, and your visual problem is still ongoing now?
+Patient: Yeah, yeah, yeah. I feel a little bit, a little bit <UNSURE>better</UNSURE>. <UNIN/>, I cannot stand screens.
+Patient: Um, but, yeah, definitely. And, when I move, like the thing is that if I, if I leave bed, I start to feel like, even worse if I move.
+Patient: So, I just want to have my <UNSURE>hay</UNSURE>, my head like really, uh, not moving.
+Doctor: OK. OK, Um, so, what about, <UNIN/>, have you felt sort of nauseous or like you want to vomit?
+Patient: Ohh yeah. Ohh, I forgot to mention, definitely, I vomit twice.
+Patient: Actually, as soon as the, the headache started, I also vomited. So, initially, I thought it was something that I ate, but then the headache started to be really bad, and I still feel nausea.
+Doctor: Still <UNSURE>feel</UNSURE>.
+Patient: To be <UNSURE>honest</UNSURE>, I'm about to vomit, very soon, I think.
+Doctor: All right. OK. You've mentioned, in the past, you've had kidney stones, any other medical problems?
+Patient: Sorry?
+Doctor: Uh, you've mentioned that in the past, you've had kidney stones. Have you had any other medical problems in the past?
+Patient: <UNSURE>Yes</UNSURE>.
+Patient: Uh, so, uh, uh, not actually. Uh, my mother has migraines. I'm not sure if that's relevant?
+Patient: And uh, also, I have hypothyroidism in the family.
+Patient: So, it might be. I don't know, uh, <UNSURE>I've</UNSURE>, I don't know.
+Doctor: <UNIN/>, what else do you have in the family?
+Patient: I think we are losing connection. Sorry, I, I think we lost connection.
+Doctor: Ohh, can you still hear me? <UNSURE>Ohh</UNSURE>, it's gone. You can hear me. Um, you said, you mentioned your mother has migraines. What else do you have in the family?
+Patient: Yeah. Yeah, yeah.
+Patient: <UNSURE>Hypothyroidism</UNSURE>.
+Doctor: <UNSURE>Hyperthyroid</UNSURE>
+Patient: <UNIN/>. She also has Hypothyroidism.
+Doctor: OK. Bye. OK. Um, and no other relevant family history?
+Patient: Uh, no, not that I'm aware.
+Doctor: And do you take any regular medications?
+Patient: Uh, no.
+Doctor: Are you allergic to any medications?
+Patient: Not that I'm aware, uh.
+Patient: Yeah, not that I'm aware.
+Doctor: OK. Is there any chance you could be pregnant?
+Patient: Uh, I really doubt it.
+Doctor: Fine. And so, you're not allergic to any medications. Fine <UNSURE>from</UNSURE>.
+Doctor: And what, what were you thinking might be going on? I know you seemed quite worried about it. Was there anything in particular you were worried about?
+Patient: Well, I'm a little bit hypochondriac. So, I feel that this can be some kind of brain <UNSURE>tumour</UNSURE>, tumour or something? Because, I'm like this is, <UNIN/>, really, the pain is so horrible that, or maybe a stroke. I don't know, it's, it's just like you know, you hear so many stories.
+Patient: That, you definitely start wonder, if i should go to A and E urgently, because <UNIN/>, I might really have something serious.
+Doctor: OK. OK, fine. Um, now just, uh, another, uh, question, have you noticed any weakness in your arms or legs, anything like that?
+Patient: No, <UNSURE>no</UNSURE> <UNIN/>, no, no.
+Doctor: Uh, and when you're walking, you're able to walk fine in a straight line or is your, your uh walk, are you walking a bit funny?
+Patient: Uh, not really.
+Doctor: OK.
+Patient: It's really about the head. That's why I find it very weird.
+Doctor: OK. So, just, just to clarify what, what you said <UNIN/>. This morning, uh, you woke up and then later on in the, in the morning, about four hours ago, you've developed a headache?
+Doctor: Um, <INAUDIBLE_SPEECH/> on the left side of the head?
+Patient: <UNSURE>Yep</UNSURE>.
+Patient: <UNSURE>Yeah</UNSURE>.
+Doctor: Left side of the head, is it <UNIN/> behind the eye?
+Patient: Exactly.
+Patient: Sorry?
+Doctor: Is it behind the eye? Is that where the pain is?
+Patient: Uh, no, no it's, ugh, I don't know how to describe it. But it's, just like, <INAUDIBLE_SPEECH/>, kind of.
+Doctor: Um, you've <INAUDIBLE_SPEECH/>.
+Doctor: OK. That's fine. You've noticed that your vision is blurry, there's funny lines, you feel a bit nauseous, you vomited twice.
+Doctor: Um, and, uh, you feeling dizzy as well, but your, you've got no neurological symptoms. You're walking fine.
+Patient: Yes.
+Doctor: Um, and, and you've taken paracetamol and it hasn't helped. Is that all? OK.
+Patient: No.
+Doctor: So, it sounds like what you're suffering from is what's known as a migraine. Is that something you've heard of before?
+Patient: Yeah.
+Patient: Uh. Uh, no, it's the first time.
+Doctor: OK.
+Patient: But, <UNSURE>to be honest</UNSURE>, I'm very familiar with the disease, because my mother has it, so.
+Patient: Uh, well, but I never had it, and I thought that the onset of migraine will be, you know, in much, uh, early ages. So, that's why I'm not sure, if migraine makes sense. <UNIN/>.
+Doctor: OK. So, um, usually with, with migraines they can present at different times in people's lives, so, sometimes they can present as a child, sometimes they can present when they're older.
+Doctor: Um, and sometimes they can present, you know, even postmenopausally.
+Doctor: So, there's different, there's different ways you can get migraines. Uh, and the reason why this sounds like migraines is because it's on one side of the head.
+Doctor: <UNIN/> typical of a migraine, you've got blurry vision, again which is very typical, with the nausea and vomiting, that's also typical of a migraine.
+Patient: Mm-hmm.
+Doctor: Now, um, uh, <UNIN/> obviously, if the <UNIN/> headache is really severe, and I'll suggest some medications you can try, if that doesn't work, we would want to see you, um, as soon as possible, to do like a full neurological exam as well.
+Doctor: <INAUDIBLE_SPEECH/> to make sure that, you know, there's, you know, when we do a more specific examination that, um, everything all seems fine.
+Patient: Ohh, that's great.
+Doctor: Um, I <UNIN/> I would recommend in the time between now and when we can see you, uh, if you take some medications, maybe something like ibuprofen?
+Patient: <INAUDIBLE_SPEECH/>
+Patient: Yeah.
+Patient: OK. So, and, uh, you're, you're saying that if this is a migraine, and if I try that medication. This should go away, kind of, today?
+Doctor: So, yes, a migraine, yeah, no, you know, even sooner than that, we can look at maybe half an hour to forty minutes, depending on what your response to it is, for some people,
+Doctor: Uh, whatever medications they take the migraine doesn't improve, um, and they can last from anywhere from four hours to seventy two hours, migraines can last. Um, but <UNIN/>.
+Patient: Ugh. OK. That doesn't sound <UNSURE>good</UNSURE>.
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: No. So, what, there's lots of medication treatments so, there's, it can be ibuprofen with an anti-sickness, um, so and <UNIN/>, which you can get from the pharmacy.
+Doctor: Um, and you also to drink, uh, sugary and carbonated drinks, something like Coke.
+Patient: OK.
+Doctor: For the three of them is, uh, is a good sort of cocktail to start them, then we can go up the treatment ladder, you can get specific migraine relief medication.
+Doctor: And that should be something to try between now and when we see you to do the, um, to do the assessment.
+Patient: <UNSURE>OK</UNSURE>.
+Patient: OK. Sounds.
+Doctor: <INAUDIBLE_SPEECH/> assessment to where we can see you today at some point.
+Patient: OK.
+Doctor: And, but however, if you do take these medications and, you know, by the time your appointment time comes in and you feel much better in yourself, you can cancel it, um, you can give us a call and cancel it.
+Patient: OK, sounds good, yeah. <UNSURE>Sounds</UNSURE>, sounds a good plan.
+Doctor: OK.
+Doctor: Uh, any, any questions for me?
+Patient: Uh, no, thank you very much. You were very helpful.
+Doctor: All right. OK. Um, any, any further problems between now and your appointment, please do let us know.
+Patient: OK, yeah. Thank you very much.
+Doctor: OK. Bye.
+Patient: <INAUDIBLE_SPEECH/>
+Patient: Should I disconnect?

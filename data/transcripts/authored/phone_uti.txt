@@ -1,0 +1,57 @@
+[doctor] Hello, is that Claire?
+[patient] Yeah, speaking.
+[doctor] Hi Claire, it's Dr Owens, one of the GPs, I'm calling you back about the appointment you booked this morning. Just so you know, this is being recorded as part of our normal notes. Can I just check I've got the right person, can you confirm your date of birth for me?
+[patient] Yeah, it's the fourteenth of the third, nineteen ninety-one.
+[doctor] Lovely, that matches what I've got. So this is a telephone appointment, I can't see you or examine you over the phone obviously, so I'll ask you a fair few questions to get the picture, and then we'll sort out a plan. Is now still a good time to talk?
+[patient] Yeah, now's fine, I'm at home.
+[doctor] Great. So tell me what's been going on.
+[patient] So, um, the last couple of days it's really sore when I wee. Like a burning, stinging kind of thing. And I keep needing to go, like every twenty minutes, and then hardly anything comes out.
+[doctor] Okay. So burning or stinging when you pass urine, and going really frequently but only small amounts. How long has that been now, you said a couple of days?
+[patient] Yeah, it started, I'd say Thursday night? So two days, basically.
+[doctor] Two days, okay. And that feeling of needing to rush to the loo, the urgency, is that there as well?
+[patient] Yeah, definitely. Sometimes I only just make it.
+[doctor] Alright. Have you noticed any blood in the urine at all, has it looked pink or red or darker than usual?
+[patient] No, I don't think so. Maybe a bit cloudy? But no blood that I've seen.
+[doctor] Okay, cloudy but no obvious blood. And does it smell stronger than normal, or you're not sure?
+[patient] Maybe a bit stronger, yeah. Hard to say really.
+[doctor] That's fine. Now the important ones, have you felt feverish or hot and shivery, had any shaking chills?
+[patient] No, no temperature. I actually feel alright in myself otherwise, it's just the weeing that's the problem.
+[doctor] Good, that's really useful. So no fever, no shivers. Have you had any pain in your back or your sides, sort of up here under your ribs, the loin area, kidney sort of region?
+[patient] No, nothing in my back. It's all just low down, like, you know, at the front.
+[doctor] So low down at the front, suprapubic sort of area, but nothing in the loins. And have you been sick at all, any nausea or vomiting?
+[patient] No, not at all. Eating fine.
+[doctor] Brilliant. Any pain low in the tummy or just that bladder discomfort?
+[patient] Just when I go really, a bit of an ache down there but nothing major.
+[doctor] Okay. Can I ask, is there any chance you could be pregnant?
+[patient] No. No chance, I'm on the coil, the hormonal one.
+[doctor] Okay, good, that's helpful to know. Any vaginal discharge or itch, anything that makes you think it might be more of a thrush or a different sort of thing?
+[patient] No, nothing like that. It's really just the burning when I wee.
+[doctor] Right. Have you had urine infections before?
+[patient] Yeah, a couple, maybe two or three over the years. The last one was, gosh, two years ago maybe? I had antibiotics and it cleared up.
+[doctor] Do you remember which antibiotic, or whether you reacted to it?
+[patient] No idea what it was called, sorry. But I was fine with it, no reaction.
+[doctor] No problem. And do you have any allergies to any medicines, penicillin or anything?
+[patient] No allergies, no.
+[doctor] And are you on any regular medication, anything other than the coil?
+[patient] No, nothing regular.
+[doctor] Lovely. And just so I'm not missing anything, your kidneys, as far as you know, are healthy, you've not been told you've got any kidney problems?
+[patient] No, nothing like that.
+[doctor] Okay Claire, so let me tell you where I've got to. Now, I can't examine your tummy and I can't dip your urine today because we're on the phone, so I'm going on what you've told me. And honestly, your story is a fairly classic one for a lower urinary tract infection, a bladder infection. You've got the burning, the frequency, the urgency, the urine's a bit cloudy, but crucially you've got none of the warning signs that the infection's gone higher up to the kidneys, no fever, no back or loin pain, you're not being sick, and you feel well in yourself otherwise. So this looks like a simple bladder infection.
+[patient] Yeah, that sounds about right. It's the same as before really.
+[doctor] So there are a couple of ways we can play this. Option one, because you're well and it's only been two days, some women find these settle by themselves with plenty of fluids and some painkillers over a few days. Option two, I can issue you a prescription for an antibiotic, but I'd suggest doing it as what we call a back-up or delayed prescription. That means I send it to the pharmacy, but you only start it if things aren't improving over the next couple of days, or if they get worse. That way you're not taking antibiotics you might not need, but you've got them there ready.
+[patient] I think I'd rather have something ready, to be honest, because I'm back at work Monday.
+[doctor] That's completely reasonable. The third option, if you'd prefer, is to pop in and we dip a urine sample to confirm before deciding, but given the typical story I don't think you strictly need to come in unless you'd like to. So shall we do the back-up prescription?
+[patient] Yeah, let's do that.
+[doctor] Okay. So the antibiotic I'd use is nitrofurantoin. The dose is 100 milligrams, the modified-release capsules, twice a day, for three days. Take it with food, that helps it sit better. And the key thing, this is a back-up, so you don't have to start it today. If by, say, tomorrow evening or the day after you're no better, or sooner if you're getting worse, that's when you begin it, and then finish the full three days even once you feel better.
+[patient] Okay, nitrofurantoin, twice a day, three days. Got it. Don't start unless it's not settling.
+[doctor] Exactly right. One heads-up, nitrofurantoin can turn your urine a darker, brownish colour, that's harmless, don't be alarmed by it. In the meantime, whether or not you start the antibiotic, drink plenty of water to keep flushing things through, and you can take paracetamol or ibuprofen for the discomfort as long as you normally tolerate those.
+[patient] Yeah, I'm fine with both of those.
+[doctor] Good. Now the bit I really want you to listen to, the safety-netting. You start the antibiotic, or even if you don't, I want you to call us back or seek help the same day if things change in certain ways. So: if you develop a temperature or you get shaking chills, those proper teeth-chattering shivers we call rigors, if you get pain in your back or your side, your loin, if you start being sick, or if you just feel generally really unwell, those can mean the infection's tracked up to your kidney, which needs to be seen and assessed promptly rather than left.
+[patient] Right, so fever, back pain, being sick, ring back.
+[doctor] Spot on. And if you ever saw lots of blood in the urine, or if you became confused or very drowsy, or it was out of hours and you felt that unwell, then it's 111 or A&E, but I'm not expecting that. The other thing, if you're not better at all after finishing the three-day course, or it keeps coming back, give us a ring because then we would want a urine sample sent off to the lab to check exactly which bug it is and what it's sensitive to.
+[patient] Okay, that makes sense.
+[doctor] So to summarise: this sounds like a straightforward bladder infection, I can't examine or dip you today as we're on the phone, I'm sending a back-up prescription for nitrofurantoin 100 milligrams twice a day for three days to your usual pharmacy, you start it only if you're not improving or getting worse, fluids and painkillers in the meantime, and you call us urgently for any fever, loin pain, vomiting or feeling really unwell. Does all that sound okay?
+[patient] Yeah, that's great, thank you.
+[doctor] You're very welcome. The prescription will be at the pharmacy in about an hour. Take care, Claire, and don't hesitate to ring back if you're worried.
+[patient] Will do. Thanks, bye.
+[doctor] Bye now.

@@ -1,0 +1,179 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "66-year-old female presenting for annual exam, last seen one year ago (telehealth contact in between)",
+   "section": "history",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F2",
+   "text": "Past medical history: depression and hypertension",
+   "section": "history",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F3",
+   "text": "Doing well overall; now vaccinated, able to see grandkids and attend birthday parties again",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  },
+  {
+   "id": "F4",
+   "text": "Depression: attending therapy once a week for the past year, mostly virtual, now starting in-person; finds in-person more helpful than virtual",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F5",
+   "text": "Not on medication for depression previously",
+   "section": "medication",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F6",
+   "text": "Good support system: husband at home, kids live down the street",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F7",
+   "text": "Hypertension: bought home BP cuff, uses it once a day, readings seem pretty normal",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F8",
+   "text": "Taking lisinopril as prescribed",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F9",
+   "text": "Nasal congestion reported on nurse review of systems sheet",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F10",
+   "text": "Denies chest pain, shortness of breath, abdominal pain, nausea and vomiting",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F11",
+   "text": "Office vital signs: blood pressure and heart rate look really good",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F12",
+   "text": "No carotid bruits in neck",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F13",
+   "text": "Heart: slight 2/6 systolic ejection murmur, heard in the past, considered stable",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F14",
+   "text": "Lungs clear",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F15",
+   "text": "Trace lower extremity edema bilaterally",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F16",
+   "text": "EKG done by nurses before visit looks perfectly fine",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F17",
+   "text": "Assessment: depression well managed with current strategies (therapy, support)",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "No antidepressant medication to be started at this time; patient agrees, feels good in that regard",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "Assessment: hypertension controlled, everything looks fine",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "Continue lisinopril 20 mg daily",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "Continue monitoring home blood pressures; contact the doctor if they start rising",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F22",
+   "text": "Due for mammogram; will schedule it",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "Advised to watch diet a bit better (re trace edema)",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F24",
+   "text": "Patient asked whether all medicines can be taken at the same time; doctor said yes, can take them together",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F25",
+   "text": "Advised setting an alarm as a reminder to take medication",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  }
+ ]
+}

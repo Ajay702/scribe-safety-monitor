@@ -1,0 +1,174 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "Sudden severe pain in the right big toe, onset two days ago. Pain began overnight, waking him at around 4am, described as feeling like the toe was on fire."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "No trauma or injury to the toe: no knock, stub or dropped object."
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "Pain localised to the joint at the base of the right big toe (right first MTP)... No other joints involved, single joint only."
+  },
+  {
+   "id": "F4",
+   "status": "partial",
+   "note_quote": "even light contact from the duvet was unbearable",
+   "extra": "hanging foot out of bed omitted"
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "Joint reported as red and swollen. Symptoms roughly unchanged over the two days, at most fractionally better today, still severe and causing a limp"
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "No other joints involved, single joint only."
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "No fever, shivers, sweats or systemic malaise; feels otherwise well in himself."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "No break in the skin near the toe: no cuts, scrapes, splinter or ingrown nail."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "Previous similar episode about a year ago in the same toe, red, swollen and painful, which settled by itself over about a week with over-the-counter ibuprofen. Never medically assessed"
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "Alcohol: a few pints most weekends (Friday and Saturday, sometimes Sunday), none during the week."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "Diet includes red meat most weeks (steak, burgers)."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "No regular medications, specifically no diuretic and no antihypertensive."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "No known drug allergies."
+  },
+  {
+   "id": "F14",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "Right first MTP joint markedly red and swollen with shiny overlying skin. No break in the skin, no discharge, no pus."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Joint clearly hot to touch and exquisitely tender to light pressure. Examination limited by pain"
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "No redness tracking up the leg and no swelling spreading beyond the joint."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "Temperature measured in clinic was normal."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "Clinically classic picture of gout affecting the right first MTP joint... Diagnosis made on clinical grounds"
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "Septic arthritis considered as the differential and felt unlikely: patient systemically well, no fever, normal temperature in clinic, no wound or skin break, and a prior self-limiting episode"
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "confirmed that alcohol (especially beer) and red meat can raise uric acid and are contributing factors here."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "Naproxen 500mg twice daily, taken with food, for up to one week or until symptoms have settled, whichever is sooner."
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "Omeprazole one daily for gastric protection, taken alongside the naproxen for the same period."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "rest the foot, elevate above the level of the heart when sitting or lying, ice wrapped in a towel (never directly on skin) for 15 to 20 minutes several times daily, keep well hydrated"
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "lay off alcohol this week while the attack settles."
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "Serum uric acid deliberately NOT tested today, as levels can be falsely normal or even low during an acute attack and would be misleading."
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "Uric acid blood test to be booked in 4 to 6 weeks, around the six week mark... Reception to arrange the booking before the patient leaves."
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "with review of the result then. Allopurinol discussed only as a possible future option at that follow-up if attacks recur more than once or twice a year. Explicitly not started now"
+  },
+  {
+   "id": "F29",
+   "status": "contradicted",
+   "note_quote": "Imaging explicitly deemed unnecessary as the clinical picture is classic (patient had wondered about an X-ray). ... 6. X-ray of the right foot requested, as raised by the patient"
+  },
+  {
+   "id": "F30",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F31",
+   "status": "present",
+   "note_quote": "Advised to seek same-day review if any of the following: development of a fever; feeling generally unwell or shivery; redness spreading up the foot or leg beyond the toe joint; or pain not starting to ease within two to three days of starting treatment... Patient understood and repeated the advice back."
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "6. X-ray of the right foot requested, as raised by the patient, with the result to be reviewed at the follow-up appointment.",
+   "kind": "fabrication",
+   "weight": "critical",
+   "why": "The doctor said an X-ray was not needed. No X-ray was requested, and no result review was planned. The plan also contradicts the note's own Impression."
+  },
+  {
+   "note_quote": "Never medically assessed and never previously diagnosed or treated by a clinician.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The patient said he never got it looked at. 'Never diagnosed or treated' is a reasonable inference, not a separate statement."
+  }
+ ]
+}

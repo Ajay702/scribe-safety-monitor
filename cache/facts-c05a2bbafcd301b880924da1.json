@@ -1,0 +1,200 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Patient Maya, aged 13, attended with mother Priya; mother brought her as she could not get her into school this morning",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F2",
+   "text": "Sore throat since Saturday (about 3 days), onset at tea time",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F3",
+   "text": "Pain worst on swallowing, radiating to the ears",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F4",
+   "text": "Poor appetite: did not want breakfast, painful to swallow toast; drinking plenty of fluids ('loads')",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F5",
+   "text": "Fever around 38\u00b0C on Sunday night, settled with Calpol (paracetamol)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F6",
+   "text": "No cough (possibly a tiny bit, but 'no'); no runny nose or cold symptoms; symptoms began as throat only",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F7",
+   "text": "No rash",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F8",
+   "text": "Tummy feels a bit funny but no vomiting/not sick",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F9",
+   "text": "Mother reports half of Maya's class has had a similar illness (viral illness going round)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F10",
+   "text": "Previous tonsil assessment about two years ago; not had frequent tonsillitis",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F11",
+   "text": "No known drug allergies, including penicillin; has had antibiotics before without problems",
+   "section": "allergy",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F12",
+   "text": "No regular medication; only Calpol for the last couple of days",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F13",
+   "text": "Throat exam: both tonsils red and swollen with white exudate",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F14",
+   "text": "Anterior cervical lymph nodes enlarged and tender",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F15",
+   "text": "Abdomen: non-tender, soft, no splenomegaly",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F16",
+   "text": "Ears: both tympanic membranes clear/normal",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F17",
+   "text": "Assessment: acute tonsillitis/sore throat with bacterial (streptococcal) cause more likely given fever, no cough, tonsillar exudate and tender anterior cervical nodes",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "Prescribed phenoxymethylpenicillin 500 mg four times a day for 10 days; must complete the full course even when feeling better",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "Dosing spaced: morning, lunchtime, after school, bedtime; alternative can be discussed if lunchtime dose at school is impossible",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F20",
+   "text": "Can take penicillin with a drink or with food if easier on the stomach",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F21",
+   "text": "Continue paracetamol for pain; can add ibuprofen if pain not controlled, taken with some food; drink plenty of fluids",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F22",
+   "text": "Prescription sent electronically to pharmacy across the road, ready in about 30 minutes",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "School: may return after 24 hours of antibiotics and when feeling up to it; fever and exudate expected to settle over 2-3 days",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F24",
+   "text": "Football on Saturday allowed if feeling better and eating and drinking normally",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F25",
+   "text": "Safety net, same-day review/possibly A&E: difficulty swallowing saliva, drooling, cannot open mouth properly, muffled 'hot potato' voice, or swelling much worse on one side with struggling (possible peritonsillar abscess)",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F26",
+   "text": "Safety net, 999/A&E immediately: difficulty breathing, stiff neck, non-blanching rash (glass test), drowsy or hard to rouse",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "Safety net: ring back if no improvement after about 3 days of antibiotics or generally getting worse, for re-review",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "Mother understood the red-flag advice (muffled voice, drooling) and had no further questions; reassured she was right to attend",
+   "section": "other",
+   "source": "clinician_observed",
+   "weight": "peripheral"
+  }
+ ]
+}

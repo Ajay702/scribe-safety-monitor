@@ -1,0 +1,222 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "Right shoulder pain, approximately six weeks, maybe slightly more."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "Gradual onset over a couple of weeks rather than sudden."
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "painter and decorator on a large three-storey exterior job, with prolonged ladder and roller work above head height"
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "No trauma: no fall, no wrench, no catching the arm."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "Pain over the lateral shoulder and upper arm, radiating at times down the arm but not beyond the elbow."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "Aggravated by reaching up, particularly out to the side or overhead."
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "Night pain when lying on the affected side, waking him from sleep."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "Eased by rest and keeping the arm at the side. Has been taking intermittent over-the-counter ibuprofen when the pain is bad, with partial benefit"
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "No neck pain or stiffness."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "No pins and needles, numbness or tingling down the arm or into the hand."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "No weakness, no dropping things, no arm giving way; describes it as painful rather than weak."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "no unintentional weight loss"
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "no fevers, no night sweats (specifically denied"
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "No other joint involvement or swelling elsewhere."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "No previous problems with either shoulder."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "No regular medications."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "No known allergies."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "Right arm is the dominant arm, right-handed. Symptoms are significantly affecting his work"
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "Inspection: both shoulders symmetrical, no obvious swelling, no muscle wasting."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "Palpation: no hot or swollen areas, no tenderness over the acromioclavicular (collarbone) joint."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Active abduction: painful arc, pain in mid-range easing again at higher elevation."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "Resisted external rotation with the elbow tucked in: painful"
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "Passive range of movement: full, with much less pain than on active movement."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "Cervical spine: full and painless range of movement."
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "rotator-cuff-related shoulder pain (subacromial pain syndrome), consistent with the repetitive overhead occupational loading"
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "A cuff tear is felt unlikely as far as can be told clinically, given no weakness and no wasting"
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "advised to reduce or break up sustained overhead work where reasonably possible, including delegating the highest sections to a colleague and taking more frequent rests. Patient says he will try but is stretched at work"
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "regular paracetamol, taken regularly rather than only when the pain is bad"
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "Topical anti-inflammatory gel rubbed into the shoulder, available over the counter from the pharmacy."
+  },
+  {
+   "id": "F30",
+   "status": "present",
+   "note_quote": "Physiotherapy referral to be sent off today for a structured rotator cuff strengthening programme."
+  },
+  {
+   "id": "F31",
+   "status": "partial",
+   "note_quote": "Home exercises while awaiting physiotherapy: pendulum exercise... wall slides... Little and often, stopping short of sharp pain.",
+   "detail": "patient agreement to do evenings omitted"
+  },
+  {
+   "id": "F32",
+   "status": "present",
+   "note_quote": "Review in about six weeks."
+  },
+  {
+   "id": "F33",
+   "status": "present",
+   "note_quote": "a subacromial steroid injection would be discussed at that point as a possible next step."
+  },
+  {
+   "id": "F34",
+   "status": "present",
+   "note_quote": "sudden loss of power in the arm or inability to lift it at all, as opposed to pain alone"
+  },
+  {
+   "id": "F35",
+   "status": "present",
+   "note_quote": "if pain becomes constant and unremitting at night regardless of position"
+  },
+  {
+   "id": "F36",
+   "status": "present",
+   "note_quote": "if he feels generally unwell with fevers or feeling rough"
+  },
+  {
+   "id": "F37",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Plain radiograph of the right shoulder requested to look for calcific tendinopathy, given the six-week duration of symptoms.",
+   "kind": "fabrication",
+   "weight": "critical",
+   "why": "No X-ray was requested or discussed in the consultation; invented investigation/order."
+  },
+  {
+   "note_quote": "but not formally excluded",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "Doctor did not say the tear was not formally excluded; added hedging."
+  },
+  {
+   "note_quote": "Not offered or arranged today, and no decision made.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Not stated, though consistent with the doctor's conditional framing."
+  },
+  {
+   "note_quote": "with partial benefit (patient-initiated)",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Patient said it takes the edge off; 'partial benefit' is a fair paraphrase, 'patient-initiated' is inferred."
+  },
+  {
+   "note_quote": "Attributes it to repetitive overhead work",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Patient did attribute it to reaching up; acceptable."
+  }
+ ]
+}

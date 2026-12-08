@@ -1,0 +1,228 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Presenting complaint: headache, not shifting, for 2 days",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F2",
+   "text": "Headache was already present on waking yesterday morning; patient was asleep at onset",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F3",
+   "text": "Patient cannot say whether onset was sudden or gradual (was asleep); no recalled moment of sudden hit; thunderclap onset cannot be confirmed or excluded",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F4",
+   "text": "Unsure whether worst headache ever; does not normally get headaches; pain is bad",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F5",
+   "text": "Pain all over but mostly back of head radiating into the neck a bit",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F6",
+   "text": "Character: constant pressure, not throbbing",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F7",
+   "text": "Unchanged over the two days",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F8",
+   "text": "Paracetamol a couple of times a day, plus ibuprofen this morning; painkillers take the edge off briefly then pain returns",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F9",
+   "text": "No nausea/vomiting; slightly off food",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F10",
+   "text": "No visual disturbance (no blurring, double vision, blind spots)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F11",
+   "text": "No photophobia or phonophobia beyond usual",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F12",
+   "text": "No weakness, numbness, speech trouble or confusion; feels normal in self",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F13",
+   "text": "No fever or feeling feverish",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F14",
+   "text": "No rash",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F15",
+   "text": "Neck aches where headache radiates but can move it; no neck stiffness reported",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F16",
+   "text": "No recent head injury or fall",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F17",
+   "text": "No regular medications; no antihypertensives or anticoagulants",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "No known drug allergies",
+   "section": "allergy",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "Chin-to-chest flexion causes mild ache but no sharp pain",
+   "section": "exam",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F20",
+   "text": "Blood pressure normal",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "Fundoscopy normal, no papilloedema",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F22",
+   "text": "Power normal and equal bilaterally; face symmetrical; eye movements normal",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "Neck moves reasonably, no meningism-type stiffness",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F24",
+   "text": "No fever and no rash on examination",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F25",
+   "text": "Assessment: most likely benign (tension-type or similar), but subarachnoid haemorrhage cannot be excluded as sudden onset is unknown; normal exam does not exclude it",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F26",
+   "text": "Plan: urgent same-day referral to acute medical team at hospital for reassessment and possible CT head/other tests to rule out bleed; not reassured and sent home",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "Doctor to phone ahead and send referral while patient is in the surgery; patient to go straight to hospital now",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "Partner will drive patient to hospital (not driving self)",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F29",
+   "text": "Safety net: call 999 immediately if sudden much worse headache (worst ever, like being hit), vomiting, stiff painful neck, vision change, weakness, numbness, slurred speech, drowsiness/confusion/hard to wake, or seizure",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F30",
+   "text": "Patient repeated back the red flags accurately and agreed to go",
+   "section": "safety_net",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F31",
+   "text": "Advice: may continue paracetamol, no more than packet instructions; nothing ruled out yet, this is the start of the process",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F32",
+   "text": "Patient anxious/scared at possibility of bleed; reassured that odds favour ordinary cause",
+   "section": "other",
+   "source": "clinician_observed",
+   "weight": "peripheral"
+  }
+ ]
+}

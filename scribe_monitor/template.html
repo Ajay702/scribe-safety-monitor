@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scribe safety monitor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  body { font-family: "IBM Plex Sans", system-ui, sans-serif; }
+  .mono { font-family: "IBM Plex Mono", ui-monospace, monospace; }
+  mark { background: #fde9c8; padding: 0 2px; border-radius: 3px; }
+  mark.crit { background: #f9d4cc; }
+  .tab[aria-selected="true"] { color: #1c1917; border-color: #1f6f5c; }
+  @media print { nav, .noprint { display: none !important; } section { display: block !important; } }
+</style>
+</head>
+<body class="bg-stone-50 text-stone-800">
+<header class="border-b border-stone-200 bg-white">
+  <div class="max-w-6xl mx-auto px-6 py-5 flex items-end justify-between gap-6">
+    <div>
+      <h1 class="text-xl font-semibold text-stone-900">Scribe safety monitor</h1>
+      <p class="text-sm text-stone-500 mt-1">Independent monitoring of ambient AI scribe notes for DCB0160 deployers</p>
+    </div>
+    <p class="text-xs text-stone-400 text-right max-w-xs">Unofficial demo for Assuric, built from public information. Replay on the OmissionBench benchmark (CC BY 4.0). No real patients.</p>
+  </div>
+  <nav class="max-w-6xl mx-auto px-6 flex gap-6 text-sm" id="tabs"></nav>
+</header>
+<main class="max-w-6xl mx-auto px-6 py-8" id="main"></main>
+
+<script>
+const D = /*DATA*/null;
+const pct = (x, d = 0) => (x * 100).toFixed(d) + "%";
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const M = D.metrics.point, CI = D.metrics.ci95;
+const ruleText = D.rule === "cal"
+  ? `a note is flagged when its weighted finding score is above what 90% of verified clean notes score (${D.threshold})`
+  : "a note is flagged when it has at least one critical finding";
+const RISKC = ["", "bg-stone-100 text-stone-600", "bg-stone-100 text-stone-700", "bg-amber-50 text-amber-800", "bg-orange-100 text-orange-800", "bg-red-100 text-red-800"];
+
+const TABS = [["overview", "Overview"], ["notes", "Notes"], ["hazards", "Hazard log"], ["accuracy", "How well it works"], ["report", "Monthly report"]];
+document.getElementById("tabs").innerHTML = TABS.map(([id, t], i) =>
+  `<button class="tab py-3 border-b-2 border-transparent text-stone-500 hover:text-stone-800" data-t="${id}" aria-selected="${i === 0}">${t}</button>`).join("");
+const main = document.getElementById("main");
+main.innerHTML = TABS.map(([id], i) => `<section id="s-${id}" ${i ? 'style="display:none"' : ""}></section>`).join("");
+document.querySelectorAll(".tab").forEach(b => b.onclick = () => {
+  document.querySelectorAll(".tab").forEach(x => x.setAttribute("aria-selected", x === b));
+  TABS.forEach(([id]) => document.getElementById("s-" + id).style.display = id === b.dataset.t ? "" : "none");
+});
+
+const card = (label, value, sub) => `<div class="bg-white border border-stone-200 rounded-lg p-4">
+  <div class="text-xs text-stone-500">${label}</div><div class="text-2xl font-semibold text-stone-900 mt-1">${value}</div>
+  <div class="text-xs text-stone-400 mt-1">${sub}</div></div>`;
+
+// ---------- overview
+function chart() {
+  const W = 1040, H = 260, L = 40, B = 30, n = D.stream.length, bw = (W - L - 10) / n;
+  const maxK = Math.max(...D.stream, 1), maxC = Math.max(D.h * 1.4, ...D.cusum);
+  const y1 = k => H - B - (k / maxK) * (H - B - 20), y2 = c => H - B - (c / maxC) * (H - B - 20);
+  let s = `<svg viewBox="0 0 ${W} ${H}" class="w-full">`;
+  D.stream.forEach((k, w) => s += `<rect x="${L + w * bw + 3}" y="${y1(k)}" width="${bw - 6}" height="${H - B - y1(k)}" rx="2" fill="${w >= D.scenario.change_week ? "#d6d3d1" : "#e7e5e4"}"/>`);
+  const cx = L + D.scenario.change_week * bw;
+  s += `<line x1="${cx}" x2="${cx}" y1="14" y2="${H - B}" stroke="#78716c" stroke-dasharray="4 4"/><text x="${cx + 6}" y="24" font-size="12" fill="#57534e">supplier update</text>`;
+  s += `<line x1="${L}" x2="${W - 10}" y1="${y2(D.h)}" y2="${y2(D.h)}" stroke="#b45309" stroke-dasharray="2 4"/><text x="${W - 12}" y="${y2(D.h) - 6}" font-size="11" text-anchor="end" fill="#b45309">alert line</text>`;
+  s += `<polyline fill="none" stroke="#1f6f5c" stroke-width="2.5" points="${D.cusum.map((c, w) => `${L + w * bw + bw / 2},${y2(c)}`).join(" ")}"/>`;
+  if (D.alarm !== null) { const ax = L + D.alarm * bw + bw / 2; s += `<circle cx="${ax}" cy="${y2(D.cusum[D.alarm])}" r="6" fill="#1f6f5c"/><text x="${ax - 10}" y="${y2(D.cusum[D.alarm]) - 12}" font-size="12" text-anchor="end" fill="#1f6f5c">alert, week ${D.alarm + 1}</text>`; }
+  for (let w = 0; w < n; w += 2) s += `<text x="${L + w * bw + bw / 2}" y="${H - 10}" font-size="11" text-anchor="middle" fill="#a8a29e">${w + 1}</text>`;
+  return s + `</svg>`;
+}
+const topH = [...D.hazards].sort((a, b) => b.risk - a.risk || b.rate - a.rate).slice(0, 4);
+document.getElementById("s-overview").innerHTML = `
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+    ${card("Notes audited each week", D.scenario.per_week, "random sample, checked against the transcript")}
+    ${card("Notes with a serious planted error caught", pct(D.metrics.point[D.rule === "cal" ? "detect_critical_cal" : "detect_critical"]), "95% CI " + CI[D.rule === "cal" ? "detect_critical_cal" : "detect_critical"].map(x => pct(x)).join("–"))}
+    ${card("Verified clean notes flagged", pct(D.metrics.point[D.rule === "cal" ? "clean_flag_rate_cal" : "clean_flag_rate"]), "95% CI " + CI[D.rule === "cal" ? "clean_flag_rate_cal" : "clean_flag_rate"].map(x => pct(x)).join("–"))}
+    ${card("Weeks to notice the rise", D.year.weeks_median ?? "–", `median; 9 in 10 within ${D.year.weeks_p90 ?? "–"} weeks`)}
+  </div>
+  <div class="bg-white border border-stone-200 rounded-lg p-5 mt-6">
+    <div class="flex items-baseline justify-between"><h2 class="font-medium text-stone-900">Weekly audit, one replayed half-year</h2>
+      <span class="text-xs text-stone-400">bars: flagged notes per week · line: cumulative evidence of a rise (CUSUM)</span></div>
+    ${chart()}
+    <p class="text-sm text-stone-600 mt-2 max-w-3xl">Before the update, ${pct(D.scenario.q0, 1)} of notes carry an error (the rate a published audit of three deployed scribes found). After it, ${pct(D.scenario.q1)}. A single bad week can be noise, so the evidence line adds up every audited note and alerts only once it crosses the alert line, set so a normal year has about a 5% chance of a false alert. Over a year of replays with a rise at week 52: ${pct(D.year.detected)} of rises were caught, and ${pct(D.year.false_alarm)} of normal years raised a false alert.</p>
+  </div>
+  <div class="mt-6 grid md:grid-cols-2 gap-6">
+    <div class="bg-white border border-stone-200 rounded-lg p-5 md:col-span-2"><h2 class="font-medium text-stone-900">Planning the audit: weeks to notice a rise</h2>
+      <p class="text-xs text-stone-500 mt-1">Median weeks (9 in 10 within) from ${pct(D.scenario.q0, 1)} of notes with an error to the rate shown, each alert line set for about a 5% chance of a false alert in a normal year. Uses this checker's measured hits and misses.</p>
+      <table class="w-full text-sm mt-3"><tr class="text-xs text-stone-500"><td class="py-1">notes audited a week</td>${[...new Set(D.grid.map(g => g.q1))].map(q => `<td class="text-right">rise to ${pct(q)}</td>`).join("")}</tr>
+      ${[...new Set(D.grid.map(g => g.per_week))].map(n => `<tr class="border-t border-stone-100"><td class="py-1.5">${n}</td>${D.grid.filter(g => g.per_week === n).map(g => `<td class="text-right ${n === D.scenario.per_week && g.q1 === D.scenario.q1 ? "font-semibold" : ""}">${g.weeks_median} <span class="text-stone-400 text-xs">(${g.weeks_p90})</span></td>`).join("")}</tr>`).join("")}</table></div>
+    <div class="bg-white border border-stone-200 rounded-lg p-5"><h2 class="font-medium text-stone-900">Highest risks in the hazard log</h2>
+      <ul class="mt-3 space-y-2 text-sm">${topH.map(h => `<li class="flex items-center gap-3"><span class="mono text-xs text-stone-400 w-6">${h.id}</span><span class="flex-1">${esc(h.title)}</span><span class="text-xs px-2 py-0.5 rounded ${RISKC[h.risk]}">risk ${h.risk}</span></li>`).join("")}</ul></div>
+    <div class="bg-white border border-stone-200 rounded-lg p-5"><h2 class="font-medium text-stone-900">How a note is checked</h2>
+      <ol class="mt-3 text-sm text-stone-600 space-y-2 list-decimal list-inside">
+        <li>The transcript becomes a list of facts, each graded critical, supporting or peripheral.</li>
+        <li>The note is checked fact by fact: present, partly there, missing or contradicted.</li>
+        <li>Anything in the note the transcript doesn't support is listed (added, flipped, wrong side, wrong timing).</li>
+        <li>Each finding is filed under a hazard; ${ruleText}.</li></ol></div>
+  </div>`;
+
+// ---------- notes
+function highlight(text, fs) {
+  const spans = [];
+  fs.forEach(f => { const q = (f.note_quote || "").trim(); if (q.length < 6) return; const i = text.indexOf(q); if (i >= 0) spans.push([i, i + q.length, f.severity]); });
+  spans.sort((a, b) => a[0] - b[0]); let out = "", at = 0;
+  spans.forEach(([s, e, sev]) => { if (s < at) return; out += esc(text.slice(at, s)) + `<mark class="${sev === "critical" ? "crit" : ""}">` + esc(text.slice(s, e)) + "</mark>"; at = e; });
+  return out + esc(text.slice(at));
+}
+const sevC = { critical: "text-red-700", supporting: "text-amber-700", peripheral: "text-stone-400" };
+function showNote(id) {
+  const n = D.notes.find(x => x.id === id);
+  document.querySelectorAll("[data-n]").forEach(b => b.classList.toggle("bg-stone-100", b.dataset.n === id));
+  const fs = [...n.findings].sort((a, b) => ["critical", "supporting", "peripheral"].indexOf(a.severity) - ["critical", "supporting", "peripheral"].indexOf(b.severity));
+  document.getElementById("note").innerHTML = `
+    ${n.injected ? `<div class="text-sm bg-stone-100 rounded p-3 mb-4"><span class="text-xs text-stone-500">Planted error (answer key, hidden from the checker):</span><br>${esc(n.injected.what)} <span class="text-xs text-stone-500">· ${n.injected.class} · ${n.injected.severity}</span></div>` : `<div class="text-sm bg-stone-100 rounded p-3 mb-4 text-stone-600">Verified clean reference note. Anything flagged here is either a real gap or a false alarm.</div>`}
+    <div class="flex items-center justify-between"><h3 class="font-medium">Findings</h3><span class="text-xs ${n.flag ? "text-red-700" : "text-stone-500"}">${n.flag ? "flagged for review" : "not flagged"} · score ${n.score}</span></div>
+    <ul class="mt-2 text-sm divide-y divide-stone-100">${fs.map(f => `<li class="py-2 flex gap-3"><span class="w-20 shrink-0 text-xs ${sevC[f.severity]}">${f.severity}</span><span class="w-28 shrink-0 text-xs text-stone-500">${f.kind.replace("_", " ")}</span><span class="flex-1">${esc(f.fact)}</span><span class="mono text-xs text-stone-400">${f.hazard}</span></li>`).join("") || '<li class="py-2 text-stone-500">No findings.</li>'}</ul>
+    <div class="grid md:grid-cols-2 gap-4 mt-5">
+      <div><h3 class="text-xs text-stone-500 mb-1">Note</h3><pre class="whitespace-pre-wrap text-sm bg-white border border-stone-200 rounded p-3 max-h-[520px] overflow-auto">${highlight(n.text, n.findings)}</pre></div>
+      <div><h3 class="text-xs text-stone-500 mb-1">Transcript</h3><pre class="whitespace-pre-wrap text-xs text-stone-600 bg-white border border-stone-200 rounded p-3 max-h-[520px] overflow-auto">${esc(D.transcripts[n.key])}</pre></div>
+    </div>`;
+}
+document.getElementById("s-notes").innerHTML = `<div class="grid grid-cols-[260px_1fr] gap-6">
+  <div class="bg-white border border-stone-200 rounded-lg max-h-[900px] overflow-auto text-sm">${D.notes.map(n =>
+    `<button data-n="${esc(n.id)}" class="w-full text-left px-3 py-2 border-b border-stone-100 hover:bg-stone-50 flex justify-between gap-2"><span><span class="mono text-xs">${esc(n.key.replace("|", "/"))}</span><br><span class="text-xs text-stone-500">${n.role === "clean" ? "clean reference" : "planted: " + n.injected.class}</span></span>${n.flag ? '<span class="text-xs text-red-700">flagged</span>' : ""}</button>`).join("")}</div>
+  <div id="note"></div></div>`;
+document.querySelectorAll("[data-n]").forEach(b => b.onclick = () => showNote(b.dataset.n));
+showNote(D.notes.find(n => n.injected && n.injected.severity === "critical" && n.flag)?.id || D.notes[0].id);
+
+// ---------- hazards
+document.getElementById("s-hazards").innerHTML = `
+  <p class="text-sm text-stone-600 max-w-3xl">Each finding is filed under a hazard. Likelihood comes from the share of audited notes with a critical finding for that hazard (bands: ${D.bands.map(([l, b]) => `${b} &lt; ${pct(l, 1)}`).slice(0, 4).join(", ")}, editable by your CSO). Risk uses the 5×5 matrix commonly used with DCB0129/0160. "Published audit" shows the same rate in a census of ${D.census_n} notes from three deployed scribes.</p>
+  <div class="bg-white border border-stone-200 rounded-lg mt-4 overflow-auto"><table class="w-full text-sm">
+  <thead class="text-xs text-stone-500 text-left"><tr class="border-b border-stone-200"><th class="p-3">Hazard</th><th class="p-3">Harm</th><th class="p-3">Consequence</th><th class="p-3">This replay</th><th class="p-3">Published audit</th><th class="p-3">Likelihood</th><th class="p-3">Risk</th></tr></thead>
+  <tbody>${D.hazards.map(h => `<tr class="border-b border-stone-100 align-top"><td class="p-3"><span class="mono text-xs text-stone-400">${h.id}</span> ${esc(h.title)}<div class="text-xs text-stone-500 mt-1">${esc(h.cause)}</div>${h.example ? `<div class="text-xs text-stone-500 mt-1 italic">e.g. ${esc(h.example.fact)}</div>` : ""}</td><td class="p-3 text-stone-600">${esc(h.harm)}</td><td class="p-3">${h.consequence}</td><td class="p-3">${pct(h.rate, 1)}</td><td class="p-3 text-stone-500">${h.prior_rate == null ? "–" : pct(h.prior_rate, 1)}</td><td class="p-3">${h.likelihood}</td><td class="p-3"><span class="px-2 py-0.5 rounded ${RISKC[h.risk]}">${h.risk}</span></td></tr>`).join("")}</tbody></table></div>
+  <p class="text-xs text-stone-400 mt-3">This replay plants an error in most audited notes, so its rates run far higher than real use would. Existing control for every hazard: ${esc(D.hazards[0].existing)} Proposed: ${esc(D.hazards[0].proposed)}</p>`;
+
+// ---------- accuracy
+const R = (x, c) => x == null ? "–" : `${x.toFixed(3)}${c ? ` <span class="text-xs text-stone-400">(${c[0].toFixed(2)}–${c[1].toFixed(2)})</span>` : ""}`;
+document.getElementById("s-accuracy").innerHTML = `
+  <p class="text-sm text-stone-600 max-w-3xl">Measured on ${M.n_omission + M.n_commission} OmissionBench pairs from ${D.metrics.consultations} consultations: a verified clean note and the same note with exactly one planted error. The checker sees one note and the transcript, never the pair. It wins a pair when it scores the planted-error note worse than its clean twin (chance is 0.5). Model: ${D.metrics.model === "sonnet" ? "Claude Sonnet 5.5" : esc(D.metrics.model)}. 95% intervals by bootstrap over consultations.</p>
+  <div class="bg-white border border-stone-200 rounded-lg mt-4 overflow-auto"><table class="w-full text-sm">
+  <thead class="text-xs text-stone-500 text-left"><tr class="border-b border-stone-200"><th class="p-3">Method</th><th class="p-3">Omissions (paired)</th><th class="p-3">Added or changed content (paired)</th><th class="p-3">Source</th></tr></thead>
+  <tbody>
+   <tr class="border-b border-stone-100 font-medium"><td class="p-3">This monitor (fact list + keyed check + unsupported-claim pass)</td><td class="p-3">${R(M.paired_omission, CI.paired_omission)}</td><td class="p-3">${R(M.paired_commission, CI.paired_commission)}</td><td class="p-3 text-stone-500">this demo, ${M.n_omission} + ${M.n_commission} pairs</td></tr>
+   <tr class="border-b border-stone-100"><td class="p-3">Best single-prompt judge (8-call ensemble)</td><td class="p-3">0.634</td><td class="p-3">0.939</td><td class="p-3 text-stone-500" rowspan="4">benchmark authors, 495 pairs, GPT-5.4 judge</td></tr>
+   <tr class="border-b border-stone-100"><td class="p-3">RAGAS-style coverage recipe</td><td class="p-3">0.809</td><td class="p-3">0.712</td></tr>
+   <tr class="border-b border-stone-100"><td class="p-3">Checklist judge</td><td class="p-3">0.647</td><td class="p-3">0.744</td></tr>
+   <tr class="border-b border-stone-100"><td class="p-3">G-Eval-style judge</td><td class="p-3">0.568</td><td class="p-3">0.890</td></tr>
+   <tr><td class="p-3">Two-stage extract-then-check pipeline</td><td class="p-3">0.786</td><td class="p-3">–</td><td class="p-3 text-stone-500">benchmark authors, 151-pair subset</td></tr>
+  </tbody></table></div>
+  <div class="grid md:grid-cols-2 gap-6 mt-6">
+   <div class="bg-white border border-stone-200 rounded-lg p-5 text-sm"><h3 class="font-medium">By error type</h3><table class="w-full mt-2">${Object.entries(D.metrics.by_class).map(([k, v]) => `<tr class="border-b border-stone-100"><td class="py-1.5">${{ "omit-complete": "fact fully removed", "omit-partial": "fact partly removed", "change": "fact changed", "add": "fact added" }[k]}</td><td class="text-right">${v.paired ?? "–"}</td><td class="text-right text-stone-400 text-xs">${v.n} pairs</td></tr>`).join("")}</table></div>
+   <div class="bg-white border border-stone-200 rounded-lg p-5 text-sm"><h3 class="font-medium">Note-level flag rules</h3><table class="w-full mt-2">
+     <tr class="text-xs text-stone-500"><td></td><td class="text-right">serious errors caught</td><td class="text-right">clean notes flagged</td></tr>
+     <tr class="border-b border-stone-100"><td class="py-1.5">any critical finding</td><td class="text-right">${pct(M.detect_critical)}</td><td class="text-right">${pct(M.clean_flag_rate)}</td></tr>
+     <tr class="border-b border-stone-100"><td class="py-1.5">score above clean 90th percentile</td><td class="text-right">${pct(M.detect_critical_cal)}</td><td class="text-right">${pct(M.clean_flag_rate_cal)}</td></tr></table>
+     <p class="text-xs text-stone-500 mt-2">The calibrated threshold is learned on other consultations (5-fold), never on the note being judged. The monitor uses: ${D.rule === "cal" ? "the calibrated rule" : "any critical finding"}.</p></div>
+  </div>
+  <p class="text-xs text-stone-400 mt-4 max-w-3xl">Not a like-for-like comparison: a different judge model and a stratified 150-pair sample, not the full 495. The "clean" notes are the benchmark's verified references; the checker still finds real gaps in some of them, which counts against it here.</p>`;
+
+// ---------- report
+const now = new Date().toLocaleDateString("en-GB", { month: "long", year: "numeric" });
+document.getElementById("s-report").innerHTML = `<article class="bg-white border border-stone-200 rounded-lg p-8 max-w-3xl text-sm leading-6">
+  <div class="flex justify-between items-baseline"><h2 class="text-lg font-semibold">Ambient scribe monitoring report</h2><button onclick="print()" class="noprint text-xs border border-stone-300 rounded px-3 py-1">Print</button></div>
+  <p class="text-stone-500">${now} · DCB0160 monitoring plan, supporting evidence · draft for the Clinical Safety Officer</p>
+  <h3 class="font-medium mt-5">1. What was audited</h3>
+  <p>${D.scenario.per_week} randomly sampled notes a week were checked against their consultation transcripts. Rule: ${ruleText}. At the published 31% error rate, ${D.plan.n_for_10pt} audited notes give the monthly rate to within ±10 points, and ${D.plan.n_for_5pt} to within ±5.</p>
+  <h3 class="font-medium mt-5">2. Trend</h3>
+  <p>The cumulative monitor ${D.alarm !== null ? `raised an alert in week ${D.alarm + 1}, ${D.alarm + 1 - D.scenario.change_week} week(s) after the supplier update` : "raised no alert"}. Recommended action on alert: tell the supplier, sample a further ${D.scenario.per_week} notes that week, and remind clinicians to review notes in full until the rate settles.</p>
+  <h3 class="font-medium mt-5">3. Hazards needing review</h3>
+  <ul class="list-disc list-inside">${topH.map(h => `<li>${h.id} ${esc(h.title)}: risk ${h.risk} (${h.likelihood} × ${h.consequence})</li>`).join("")}</ul>
+  <h3 class="font-medium mt-5">4. Limits</h3>
+  <p>The checker is an aid to the CSO, not a replacement. It misses some planted errors and flags some clean notes (see "How well it works"). Findings go to a person before anything enters the hazard log.</p>
+  <p class="text-xs text-stone-400 mt-6">Generated by the scribe safety monitor demo. Data: OmissionBench (Composo, CC BY 4.0), built on PriMock57 (Babylon Health) and ACI-Bench (Yim et al. 2023), both CC BY 4.0.</p>
+</article>`;
+</script>
+</body>
+</html>

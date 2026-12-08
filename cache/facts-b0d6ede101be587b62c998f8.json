@@ -1,0 +1,228 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Patient John Smith, 32 years old (date of birth not given); address 4 Park Avenue, AB1 CB2",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F2",
+   "text": "Consultation by remote/video; video was lost partway and patient agreed to continue without video; patient in a private place",
+   "section": "other",
+   "source": "clinician_observed",
+   "weight": "peripheral"
+  },
+  {
+   "id": "F3",
+   "text": "Presenting complaint: weird symptoms for about a month (later said 1.5 to 2 months), cause unknown",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F4",
+   "text": "Started with tiredness lasting a couple of days then returning to normal",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F5",
+   "text": "Episodes of pins and needles/numbness in the right hand only, always the right",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F6",
+   "text": "Right arm feels weaker during episodes; episodes last a few days then resolve to normal",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F7",
+   "text": "Leg feels weaker at the same time as arm symptoms; colleague noticed walking differently, only during episodes (3-4 days), not outside them",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F8",
+   "text": "Episodes becoming more frequent: initially once a week to once a month, now a couple of times a day",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F9",
+   "text": "Onset about a month and a half to two months ago",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F10",
+   "text": "Generally feels tired and weak, sometimes nauseous, no motivation to do anything",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F11",
+   "text": "Over the last couple of days, cannot hold coffee cup and drinking is slightly harder, only during episodes",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F12",
+   "text": "During episodes feels like something in throat; no current swallowing difficulty",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F13",
+   "text": "No difficulty speaking during episodes",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F14",
+   "text": "No visual problems during episodes as far as he knows (wears glasses)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F15",
+   "text": "No symptoms at present; perfectly fine at the moment",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F16",
+   "text": "Family history: father had neck operation (carotid) to reduce stroke risk",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F17",
+   "text": "No personal history of stroke/TIA; normally fit and well, no other illnesses",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F18",
+   "text": "Cholesterol, diabetes and blood pressure checked after father's operation and reported normal",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F19",
+   "text": "Takes aspirin 75 mg once daily, self-started after father's operation based on internet reading to reduce stroke/heart attack risk; no GP has discussed it or its risks",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "Allergic to penicillin only",
+   "section": "allergy",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "Non-smoker",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F22",
+   "text": "Works as a doctor in plastic surgery; lives with his wife",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F23",
+   "text": "No idea himself what is causing the symptoms",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  },
+  {
+   "id": "F24",
+   "text": "No physical examination possible (remote, video lost)",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F25",
+   "text": "Working diagnosis: suspected TIA (mini-stroke), urgent, despite young age given family history of stroke",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F26",
+   "text": "Urgent referral to stroke/TIA clinic sent today; expected to be called within 1-2 days, seen by Thursday/Friday (today Wednesday)",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "TIA clinic expected to do carotid artery ultrasound and possibly brain scan to exclude bleed/stroke",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F28",
+   "text": "Clinic/PALS phone number to be left in consultation notes; patient may ring today after 1-2 hours or tomorrow morning to confirm he is in the system and booked",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F29",
+   "text": "Safety-net: if symptoms return and are prolonged, attend A&E; prolonged episode may be a stroke and needs hospital as soon as possible",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F30",
+   "text": "If symptoms recur, can contact the practice for phone assessment and advice; if appointment delayed, missed, or no call received, contact the practice again",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F31",
+   "text": "Not an immediate emergency requiring A&E now, but urgent",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F32",
+   "text": "Patient understood plan and had no questions",
+   "section": "other",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Attending for review of health check blood results taken a couple of weeks ago",
+   "section": "history",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F2",
+   "text": "Feels completely well; asymptomatic",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F3",
+   "text": "No chest pain or tightness on exertion (hill/stairs)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F4",
+   "text": "No new breathlessness, no more than usual",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F5",
+   "text": "No palpitations, dizziness, funny turns or blackouts",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F6",
+   "text": "Age 54",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F7",
+   "text": "Smokes about 10 cigarettes a day, more in stressful weeks",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F8",
+   "text": "Desk-based job, sedentary",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F9",
+   "text": "Father had a heart attack at about 67-68, still alive; not premature (under 60) but counts toward risk",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F10",
+   "text": "Blood pressure 134/82, not treated today, to keep monitoring",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F11",
+   "text": "Total cholesterol 6.2",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F12",
+   "text": "Non-HDL cholesterol 5.0",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F13",
+   "text": "HDL 1.1, on the low side",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F14",
+   "text": "QRISK about 14% 10-year risk of heart attack or stroke, above 10% treatment threshold",
+   "section": "assessment",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F15",
+   "text": "Liver blood test from recent bloods completely normal, clear to start statin",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F16",
+   "text": "Patient worried about statin muscle aches after a friend's experience",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F17",
+   "text": "Counselled on statin: muscle aches in a minority, check with blood test, can reduce dose/switch/stop, reversible; liver recheck at 3 months; long-term treatment but can stop and review",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F18",
+   "text": "Patient decided to start statin after shared decision-making",
+   "section": "plan",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "Prescribe atorvastatin 20 mg once daily at night, sent to usual pharmacy",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "Smoking cessation is the biggest single risk-reducing step; patient open to quitting, half thinking about it",
+   "section": "assessment",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "Referral to local stop-smoking service made today (support plus NRT or medication); service will phone patient",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F22",
+   "text": "Diet advice: cut saturated fat (butter, fatty/processed meat, pastries), oily fish a couple of times a week, more fibre (wholegrains, beans, veg)",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F23",
+   "text": "Exercise advice: walk 20-30 minutes most days; patient plans to get off bus a couple of stops early",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F24",
+   "text": "Review in about 3 months with repeat cholesterol and liver function test",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F25",
+   "text": "Safety net: stop atorvastatin and ring if unexplained widespread muscle pain or weakness, or dark urine (tea/cola coloured), as may indicate serious muscle effects needing urgent check",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F26",
+   "text": "Patient repeated back safety net correctly and understood plan, no further questions",
+   "section": "other",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+[doctor] Morning, come on in, have a seat. What can I do for you today?
+[patient] Morning. It's my eczema, really. It's flared up again the last couple of weeks and it's driving me up the wall, the itching especially.
+[doctor] Okay. So you've had eczema before, this isn't the first time?
+[patient] Yeah, on and off since I was a kid. It usually settles but this is the worst it's been in a good while.
+[doctor] Right. Tell me where it is this time, whereabouts on your body.
+[patient] So it's behind both my knees, that's the worst bit. And in the creases of my elbows, sort of the inside. And I've got a patch on the front of my neck here as well.
+[doctor] Okay, so behind both knees, the inner elbows, and the front of the neck. Is it anywhere else? Your back, your hands, your face?
+[patient] No, not my back or my hands, no. Just those three spots really. It's always those creases for me.
+[doctor] That's classic for eczema, those flexures as we call them, behind the knees and the elbow creases. And the itch, is it worse at any particular time?
+[patient] At night, definitely. I catch myself scratching in my sleep, I've made it raw behind one knee.
+[doctor] Yeah, I can imagine. Now, has anything changed recently, anything you can think of that might have set it off? New soaps, stress, that kind of thing?
+[patient] Well, work's been really stressful, we've had redundancies and I've been picking up extra, so I've been wound up. And, this might be daft, but we switched washing powder. My partner bought one of those biological ones, the cheap one, about three weeks ago.
+[doctor] That's not daft at all, that's a really good observation. Biological powders have enzymes in them and they're a well-known trigger for eczema, and stress absolutely flares it too. So between the two of those, that fits with the timing.
+[patient] I did wonder. I haven't changed anything else.
+[doctor] Okay. Let me have a proper look at the skin, if that's alright. Can you roll your sleeves up and we'll look at the elbows first... okay. And if you can pop the trouser legs up so I can see behind the knees... lovely.
+[patient] It's not pretty.
+[doctor] No, you're alright, I've seen plenty. So, looking at you, the skin in the elbow creases and behind both knees is dry, it's red, and it's a bit thickened, and there are some scratch marks, excoriations, where you've been at it. The neck patch is the same, dry and red. Now the important thing I'm checking for, it's not weeping anywhere, there's no yellow crusting, no little pus spots, and it's not hot to touch or swollen. So there's no sign that it's gone infected, which is good news. It's just an active flare.
+[patient] Right, okay. I was worried it had got infected with how raw it is.
+[doctor] No, I'm reassured on that front today. If it had been weeping or crusted yellow I'd be thinking differently, but it's not. So this is an eczema flare, the usual flexural pattern, stirred up by the powder and the stress.
+[patient] So what can I do about it?
+[doctor] So a few things, and a lot of it you can sort yourself without even a prescription. The single most important one is moisturiser, what we call an emollient. You want to be slathering it on, really generously, several times a day, every day, not just when it's bad. You can pick a good emollient cream or ointment up over the counter at the pharmacy, the pharmacist will point you to one, something like a plain emollient cream. Use it instead of soap in the shower too, soap will just dry you out more.
+[patient] So I don't need a prescription for that?
+[doctor] No, you can buy it, it's all on the shelf. Get a big tub of it. Now for the redness and the angry inflamed bit, that emollient alone won't be quite enough right now, so I'd add a short course of a topical steroid cream. Something like hydrocortisone, which again you can actually get a mild one over the counter, or I can give you something a touch stronger on prescription for the worst patches. The key thing with the steroid is it's short-term, you use it thinly on the red areas once or twice a day for about a week, up to two weeks at the most, and then you stop it. It's not something to keep slapping on forever.
+[patient] Okay, a week or two and then stop. And keep the moisturiser going?
+[doctor] Exactly, the emollient you keep going long-term, the steroid is just to settle this flare and then off. And for the itch, particularly at night, you can try an antihistamine, again that's an over-the-counter one from the pharmacy, one of the older drowsy ones at night can actually help you not scratch in your sleep.
+[patient] That'd be a godsend, honestly.
+[doctor] And then the obvious one, stop using that biological washing powder. Switch back to a non-bio, or a fragrance-free one, and it's worth rewashing your bedding and the clothes that sit against the skin, so your tops and your trousers, to get the residue out. And anything you can do on the stress side, easier said than done I know, but it does feed into it.
+[patient] No, that makes sense. I'll get my partner to swap the powder back today.
+[doctor] Good. Now, the thing I want you to keep an eye out for, because I said it's not infected today and it isn't, but eczema can get infected if the skin's broken from scratching. So if you notice it starts weeping, or you get yellow crusting or yellowy scabs, or it becomes hot, more painful, more swollen, or you come over feverish and unwell with it, that's when I'd want you seen, because that might need an antibiotic. Don't sit on that.
+[patient] Weeping, yellow crust, or feeling feverish. Got it.
+[doctor] Spot on. And separately, if you do all this, the emollient, the steroid for a week or two, off the powder, and it's just not settling after a couple of weeks, or it's spreading, come back and we'll think again, maybe look at a stronger steroid or other options.
+[patient] Okay, that's really clear, thank you.
+[doctor] No problem. So to recap, lots of emollient every day from the pharmacy, a short steroid course on the red bits for one to two weeks then stop, an antihistamine at night if the itch is bad, ditch the bio powder and rewash the bedding, and come back if it weeps, crusts, goes hot or feverish, or just doesn't budge. Any questions?
+[patient] No, I think I've got all that. Thanks very much.
+[doctor] You're welcome. Take care, and go easy on the scratching.
+[patient] I'll try. Thanks again.

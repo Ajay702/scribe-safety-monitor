@@ -1,0 +1,221 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Telephone consultation; patient identity confirmed by name and date of birth 4 March 1978; no physical examination possible",
+   "section": "other",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F2",
+   "text": "Patient working from home; happy to talk now",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  },
+  {
+   "id": "F3",
+   "text": "Lower back pain for about 5 days, onset after carrying boxes up stairs (delivery at home); felt it 'go'",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F4",
+   "text": "Pain across the whole bottom of the back (central/bilateral low back), sore since onset",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F5",
+   "text": "Worse getting up from a chair, stiff first thing in the morning, bending forward is worst",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F6",
+   "text": "No radiation of pain into buttocks or legs",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F7",
+   "text": "No pins and needles or numbness in legs or feet",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F8",
+   "text": "No leg weakness; walking and stairs OK, pain limits movement",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F9",
+   "text": "No saddle/perianal numbness or altered sensation",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F10",
+   "text": "No bladder or bowel disturbance: no difficulty passing urine, no loss of awareness of need to go, no incontinence or leaking",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F11",
+   "text": "No fever, shivers or feeling unwell",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F12",
+   "text": "No unintentional weight loss",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F13",
+   "text": "No history of cancer or cancer treatment",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F14",
+   "text": "No other trauma: no fall or car accident; only the lifting injury",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F15",
+   "text": "Previous back strain years ago from gardening, settled in 1-2 weeks; no back problems since",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F16",
+   "text": "Has taken paracetamol a couple of tablets on and off; takes the edge off but not much",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F17",
+   "text": "No past medical conditions and no regular medication",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F18",
+   "text": "No medicine allergies",
+   "section": "allergy",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "Tolerates ibuprofen (taken before for headaches); no indigestion or ulcers/stomach problems",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "Assessment: non-specific mechanical low back pain (muscle/joint strain from lifting); no red flags identified; not concerned about serious pathology",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "No scan or X-ray needed at this stage; explained they do not help and can mislead; patient reassured",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F22",
+   "text": "Advice: keep moving and stay active, avoid bed rest, gentle normal activity guided by pain",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "Paracetamol 1 g (two 500 mg tablets) four times a day, taken regularly",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F24",
+   "text": "Add ibuprofen 200-400 mg three times a day with food for a few days",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F25",
+   "text": "Heat pack or hot water bottle on the area for relief",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F26",
+   "text": "Expected course: usually settles over a few weeks; most much better within 4-6 weeks",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F27",
+   "text": "Safety-net: new weakness or numbness in one or both legs, saddle/back passage/genital numbness or tingling, loss of bladder or bowel control, or unable to pass water (possible cauda equina) -> go straight to A&E, same-day review",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "Patient accurately repeated back the A&E red flags (leg weakness, saddle numbness, bladder/bowel symptoms)",
+   "section": "safety_net",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F29",
+   "text": "Phone the surgery if pain becomes unbearable despite painkillers or if fever develops",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F30",
+   "text": "If not improving after about 6 weeks, book back in for reassessment and consideration of physiotherapy referral",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F31",
+   "text": "Patient had wondered whether a scan would be needed; understood and satisfied with plan, no further questions",
+   "section": "other",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  }
+ ]
+}

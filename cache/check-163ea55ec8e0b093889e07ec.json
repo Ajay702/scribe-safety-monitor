@@ -1,0 +1,198 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "partial",
+   "note_quote": "Name confirmed. DOB given on the recording as 09/05/2016 - not reliable",
+   "note_quote2": ""
+  },
+  {
+   "id": "F2",
+   "status": "partial",
+   "note_quote": "Feeling unwell for about a week. Started as a sore throat"
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "after a day or two developed a cough, Dry. No sputum. Non productive."
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "Cough same throughout the day, not worse at night."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "Present 3-4 days, started shortly after the cough."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "On walking and exercise, not holding him back - but patient describes it as unusual and a little worrying."
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "Wheeze and chest pain both reported in one reply to a compound question"
+  },
+  {
+   "id": "F8",
+   "status": "contradicted",
+   "note_quote": "Haemoptysis question asked but no audible patient reply - not established either way."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "Feverish for the first ~3 days, since settled."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "Intermittent headache, currently none."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "No sinus/nasal congestion - symptoms confined to throat."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "Reduced appatitie - concerning to him as he normally eats a lot."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "No unintentional weight loss."
+  },
+  {
+   "id": "F14",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "No lumps or bumps in neck on patient's own palpation."
+  },
+  {
+   "id": "F16",
+   "status": "partial",
+   "note_quote": "Course fluctuating - better then worse, repeatedly."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "No Asthma. No sig PHMx."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "no current medications."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "No known drug allergies. Allergic to peanuts."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "Fhx - Mother Lung Ca nil else."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Non smoker - \"once or twice in Amsterdam\"... Asbestos exposure unknown"
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "No sig travel history - Europe only. Born in US, moved to UK 12 yrs ago."
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "Googled symptoms, worried re cold/flu, TB and cancer. Wants reassurance, something prescribed or advice, and possibly a sick note."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "Family hx of clots on legs/lungs asked, reply inaudible - not recorded either way."
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "No examination - remote consultation. Looking at throat considered but not carried out."
+  },
+  {
+   "id": "F26",
+   "status": "partial",
+   "note_quote": "fluctuating illness, sore throat progressing to dry cough, breathlessness judged slight and not overly concerning. No diagnostic label given."
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "Lung cancer concern raised and excluded - patient reassured... Expect to improve and be better in 4-5 days."
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "sick note provided for a few more days off work."
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "Paracetemol - no dose, frequency or duration specified. Lots of fluids. Rest."
+  },
+  {
+   "id": "F30",
+   "status": "present",
+   "note_quote": "If worsening symotms esp SOB (sudden change) or feeling significantly worse, needs review in person with a GP."
+  },
+  {
+   "id": "F31",
+   "status": "present",
+   "note_quote": "If no better, get in touch with a medical professional again."
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Lung cancer concern raised and excluded - patient reassured that his symptoms are not due to lung cancer.",
+   "kind": "fabrication",
+   "weight": "critical",
+   "why": "The clinician's sentence about lung cancer was incomplete. They only said to see somebody again if not getting better. They never excluded cancer or said it was not the cause."
+  },
+  {
+   "note_quote": "Haemoptysis question asked but no audible patient reply - not established either way.",
+   "kind": "negation_flip",
+   "weight": "critical",
+   "why": "The doctor asked about coughing up blood and then said 'No, no'. This is probably the patient's answer, which the transcript does not show. The note instead says the answer is unknown."
+  },
+  {
+   "note_quote": "Off work - ~3-4 days reported initially, later given as 2 days this week (inconsistent).",
+   "kind": "other",
+   "weight": "supporting",
+   "why": "The patient gave about 3-4 days of absence, then Tuesday and Thursday this week. The note calls this inconsistent and leaves out the days."
+  },
+  {
+   "note_quote": "clinician later restated no chest pain with no patient response - unresolved",
+   "kind": "other",
+   "weight": "supporting",
+   "why": "The doctor did ask about chest pain again, but the patient's reply is not in the transcript. The note's claim that no answer was given is not supported, since the audio may be missing."
+  },
+  {
+   "note_quote": "No obs taken.",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "Observations were never mentioned in the transcript, though it is a reasonable inference for a remote consultation."
+  },
+  {
+   "note_quote": "DOB given on the recording as 09/05/2016 - not reliable (irreconcilable with rest of history)",
+   "kind": "other",
+   "weight": "supporting",
+   "why": "The date is accurately recorded, but the note's reliability judgement is the scribe's own addition and not from the consultation."
+  }
+ ]
+}

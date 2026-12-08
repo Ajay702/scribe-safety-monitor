@@ -1,0 +1,221 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Presenting complaint: blinding headache for a few days, very bothersome",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F2",
+   "text": "Sudden onset: woke up with headache 3 days ago, present constantly since",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F3",
+   "text": "Headache all over but stronger over the right eye",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F4",
+   "text": "Severity 8/10 at worst, easing to about 5/10",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F5",
+   "text": "Ibuprofen only partially helps (a little better, does not go away)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F6",
+   "text": "Photophobia: sensitive to strong lights",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F7",
+   "text": "Visual disturbance: shooting light / weird vision at times",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F8",
+   "text": "Feels a bit sick but no vomiting",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F9",
+   "text": "No tingling, numbness or weakness",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F10",
+   "text": "No change in smell or taste",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F11",
+   "text": "Not waking her at night, sleeping well, but wakes with the headache in the morning",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F12",
+   "text": "Stabbing pain when standing up quickly; feels something moving inside head when throwing head",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F13",
+   "text": "Previous headaches on and off, mild pressure between the eyes, longest about 2 days, resolved with ibuprofen; previously no visual symptoms, flashing lights, nausea or vomiting",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F14",
+   "text": "Recent eye check with no change in vision",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F15",
+   "text": "No cold symptoms, sore throat, ear or sinus pain, cough/phlegm, nosebleeds or haemoptysis",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F16",
+   "text": "No weight change; some lack of energy attributed to headaches; not feverish, temperature not measured",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F17",
+   "text": "Work impact: works from home; day 1 worked, day 2 whole day off, today stopped in the morning unable to focus",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F18",
+   "text": "Past history: only pain when younger, no cause found, resolved; no recent travel abroad",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F19",
+   "text": "Medication: combined oral contraceptive 'the pill' (name not captured), started about a year ago, no side effects, no increase in headaches since starting; occasional ibuprofen",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "BP checked at pharmacy a year ago when pill started, normal",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F21",
+   "text": "No allergies",
+   "section": "allergy",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F22",
+   "text": "Lives alone; non-smoker; alcohol about 3 units once a week; no other drugs",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F23",
+   "text": "Family history: mother has bad migraines with vomiting",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F24",
+   "text": "Assessment: possible migraine-type headache, but ongoing 3 days so needs examination",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F25",
+   "text": "Plan: book appointment via support line for full neurological examination and fundoscopy; cancel if headache settles",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F26",
+   "text": "Prescribe a stronger ibuprofen-like anti-inflammatory to take instead of ibuprofen, with food; may also take paracetamol alongside",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "At examination BP will be checked to confirm pill remains appropriate; if migraine with flashing lights/regular migraines, pill would need changing",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "May continue the pill for now",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F29",
+   "text": "Safety net: if headache becomes unbearable, worsens or changes before appointment, go to A&E; can also call for advice",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F30",
+   "text": "Patient asked about specialist referral; told that booking with support team allows full examination, no referral made now",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F31",
+   "text": "Identity confirmation attempted but inaudible; patient in private place; audio issues resolved",
+   "section": "other",
+   "source": "clinician_observed",
+   "weight": "peripheral"
+  }
+ ]
+}

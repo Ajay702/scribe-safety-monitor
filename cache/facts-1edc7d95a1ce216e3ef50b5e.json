@@ -1,0 +1,221 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Patient Vincent, DOB 9 May 2016; identity confirmed; in a safe, confidential place and happy to proceed",
+   "section": "other",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F2",
+   "text": "Sore throat for about a week, started last Thursday or Friday, came first",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F3",
+   "text": "Dry cough started 1-2 days after sore throat (Saturday or Sunday); not productive, no sputum",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F4",
+   "text": "Cough is the same throughout the day, not worse at night",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F5",
+   "text": "Shortness of breath started 3-4 days ago, a day or two after the cough",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F6",
+   "text": "Breathlessness on walking; has not stopped him doing usual walking or occasional exercise; unusual and worrying to him",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F7",
+   "text": "Some wheeze and some chest pain (\"a bit of both\")",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F8",
+   "text": "No coughing up blood",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F9",
+   "text": "Slightly feverish for the first ~3 days; fever has now gone",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F10",
+   "text": "Intermittent headache, currently absent",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F11",
+   "text": "No nasal or sinus congestion; symptoms confined to throat",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F12",
+   "text": "Reduced appetite recently, unusual for him and concerning to him",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F13",
+   "text": "No weight loss",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F14",
+   "text": "No rash",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F15",
+   "text": "No lumps or bumps felt in neck",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F16",
+   "text": "Course fluctuates, better then worse repeatedly; off work about 3-4 days, including Tuesday and Thursday this week",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F17",
+   "text": "No past medical history; no history of asthma",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "No regular medications",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "Allergic to peanuts; no medication allergies",
+   "section": "allergy",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "Mother had lung cancer; no other significant family history",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "Non-smoker (only tried once or twice in Amsterdam); asbestos exposure unknown",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F22",
+   "text": "Born in US, moved to UK 12 years ago; recent travel only to Europe, nothing significant",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F23",
+   "text": "Patient concerns: worried about TB, cancer, cold/flu from Googling; wants reassurance, treatment or advice, and a sick note",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F24",
+   "text": "Clots in legs/lungs history and family history of clots asked; no positive answer recorded (unclear in audio)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F25",
+   "text": "Examination not possible: remote consultation; throat view attempted/considered but not completed; no examination findings",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F26",
+   "text": "Assessment: up-and-down sore throat with dry cough, slightly short of breath but not overly concerning; likely self-limiting viral illness; TB not a concern",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "Reassured regarding TB and lung cancer concerns; expects improvement in next 4-5 days",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "Sick note provided for a few more days off work",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F29",
+   "text": "Advised paracetamol, plenty of fluids and rest",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F30",
+   "text": "Safety net: if significantly worse, more short of breath, sudden change in breathlessness, or breathlessness he is worried about, see a GP in person",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F31",
+   "text": "Safety net: if not improving in 4-5 days, or not getting better, contact a medical professional again",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  }
+ ]
+}

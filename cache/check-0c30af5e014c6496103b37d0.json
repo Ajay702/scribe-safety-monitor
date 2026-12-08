@@ -1,0 +1,190 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "34-year-old patient with palpitations on and off for ~3 weeks."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "sudden onset racing heart with flip-flop/skipped or extra beat sensation"
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "sudden onset racing heart... Mostly daytime/at desk"
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "Usually lasts a couple of minutes; occasionally felt like 5-10 minutes though not timed."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "No chest pain during episodes."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "Mild dizziness on one occasion only; no syncope/blackout."
+  },
+  {
+   "id": "F7",
+   "status": "partial",
+   "note_quote": "Mostly daytime/at desk, possibly after coffee.",
+   "note": "night waking not explicitly stated"
+  },
+  {
+   "id": "F8",
+   "status": "partial",
+   "note_quote": "currently 5-6 coffees/day, occasional energy drinks",
+   "note": "work stress as context not stated"
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "Alcohol: a few pints Fri/Sat."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "using a pre-workout powder started ~1 month ago"
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "Medications: occasional paracetamol; pre-workout supplement."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "no weight loss, heat intolerance, tremor or bowel change."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "Poor sleep but attributes to stress."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "No personal cardiac history."
+  },
+  {
+   "id": "F15",
+   "status": "partial",
+   "note_quote": "father had atrial fibrillation and was on warfarin, and had a coronary stent in late 50s/early 60s.",
+   "note": "stent late 50s and AF early 60s merged; timing of AF lost/blurred"
+  },
+  {
+   "id": "F16",
+   "status": "partial",
+   "note_quote": "No other relevant family history; no known sudden young death.",
+   "note": "pacemaker and mother's side long-lived not stated"
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "34-year-old patient"
+  },
+  {
+   "id": "F18",
+   "status": "partial",
+   "note_quote": "Ex-smoker, quit 2 years ago; occasional vaping.",
+   "note": "trying to stop vaping omitted"
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "Patient concerned re this, but confirms this is father's history only."
+  },
+  {
+   "id": "F20",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "BP 128/78."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "Pulse 72, regular at time of examination."
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "Heart sounds normal, no murmurs. Chest clear."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "No ankle oedema. Thyroid normal on palpation."
+  },
+  {
+   "id": "F25",
+   "status": "absent",
+   "note_quote": "",
+   "note": "no assessment section; benign/stimulant impression and arrhythmia not excluded missing"
+  },
+  {
+   "id": "F26",
+   "status": "partial",
+   "note_quote": "ECG today for baseline.",
+   "note": "reception arranging slot / patient waiting not stated"
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "Refer for ambulatory/longer-term heart rhythm monitoring."
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "Bloods: FBC incl check for anaemia, thyroid function, U&E/kidney function and salts."
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "Advise cut down caffeine substantially; stop pre-workout powder and energy drinks completely for a couple of weeks."
+  },
+  {
+   "id": "F30",
+   "status": "present",
+   "note_quote": "Keep symptom diary: timing, duration, possible triggers/intake."
+  },
+  {
+   "id": "F31",
+   "status": "present",
+   "note_quote": "Safety-net: seek urgent help/return/A&E if chest pain, syncope or near-syncope, severe breathlessness, or palpitations that do not stop/are relentless >30 minutes."
+  },
+  {
+   "id": "F32",
+   "status": "present",
+   "note_quote": "Review in ~2-3 weeks once bloods and monitor results available, sooner if worsening or red flags."
+  },
+  {
+   "id": "F33",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "No significant breathlessness reported.",
+   "kind": "fabrication",
+   "weight": "supporting",
+   "why": "Doctor asked about breathlessness/lightheadedness together; patient only mentioned being a bit dizzy once and did not explicitly deny breathlessness."
+  },
+  {
+   "note_quote": "had a coronary stent in late 50s/early 60s",
+   "kind": "wrong_value",
+   "weight": "supporting",
+   "why": "Stent was in late fifties; early sixties was the AF onset."
+  }
+ ]
+}

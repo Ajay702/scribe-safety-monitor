@@ -1,0 +1,57 @@
+[doctor] Morning, come in, have a seat. So I've got you down for palpitations - is that right?
+[patient] Yeah, that's it. It's been happening on and off for, I dunno, maybe three weeks now? And it's starting to do my head in a bit, to be honest.
+[doctor] Okay. Let's get into it. When you say palpitations, tell me what you actually feel - everyone means something slightly different.
+[patient] It's like my heart sort of... races. And then there's this flip-floppy thing, like it skips, or does an extra one. Hard to describe.
+[doctor] No, that's a good description. And does it come on suddenly, like a switch flipping, or does it sort of build up?
+[patient] Suddenly, mostly. I'll just be sat there and bang, off it goes.
+[doctor] And how long does it last when it happens?
+[patient] Couple of minutes? Sometimes less. Once or twice it felt like maybe five, ten minutes but I wasn't really timing it.
+[doctor] Right. And during these episodes - any chest pain, any tightness?
+[patient] No, no pain. Just the racing.
+[doctor] Any breathlessness? Feeling like you might pass out, lightheaded, anything like that?
+[patient] A bit dizzy maybe, the once. Never actually fainted or anything though. Never gone, you know, properly.
+[doctor] Okay, that's reassuring. Have you noticed anything that sets it off - exercise, caffeine, alcohol, stress?
+[patient] Funny you say caffeine. I've been on the coffees a lot lately, work's been mental. I'd say easily five, six cups a day at the minute. And the energy drinks, the odd one.
+[doctor] That's quite a lot. And alcohol?
+[patient] Weekends mainly. Few pints Friday, Saturday. Nothing mad.
+[doctor] And how about at night - does it ever wake you up? Or is it more in the daytime?
+[patient] Daytime really. When I'm at the desk usually, or after a coffee now I think about it.
+[doctor] Any weight loss, feeling hot when others aren't, tremor in your hands, changes in your bowels?
+[patient] No... no, none of that. I've actually been sleeping rubbish but I put that down to the stress.
+[doctor] Fair enough. Now, any history of heart problems yourself - anything you've been told before?
+[patient] Me, no. I've always been fit, well, fairly. I do worry about it though, because of my dad.
+[doctor] Tell me about your dad.
+[patient] He had - I think it was an irregular heartbeat? Atrial something. Atrial fibrillation, that's it. He was on warfarin for years for it. And he had a stent put in, must've been in his late fifties. So when my heart started doing this, my head went straight to, oh god, here we go.
+[doctor] I understand, that's a very natural worry. So just to be clear - the AF and the stent, that's your father's history, not anything you've had yourself?
+[patient] Yeah, that's all him. I've never had any of that. Touch wood.
+[doctor] Good, that's important for me to get right. How old was he when all that started?
+[patient] The stent was late fifties like I said. The AF I think a bit after, early sixties maybe.
+[doctor] Okay. And how old are you now?
+[patient] Thirty-four.
+[doctor] Right. Any other family history - anyone die suddenly young, anyone with a pacemaker, that sort of thing?
+[patient] Not that I know of. Mum's side are all fine, long-lived lot.
+[doctor] Are you on any medications yourself? Anything from the pharmacy, supplements, pre-workout, anything like that?
+[patient] Just the odd paracetamol. Oh - I have been taking a pre-workout powder before the gym. Got it about a month ago.
+[doctor] That's worth flagging, a lot of those are loaded with caffeine and stimulants. Do you smoke?
+[patient] Gave up two years ago. Vape now and then but trying to knock that on the head too.
+[doctor] Okay. Let me have a listen and a feel, if that's alright. Pop your arm out for me first, I'll do your blood pressure and pulse.
+[patient] Course.
+[doctor] Right... blood pressure's 128 over 78, that's fine. Pulse is 72 and it's regular while I'm feeling it now - nice and steady, no obvious skipped beats at the moment. Let me listen to your heart. Big breath in and out... and again. Lovely. Heart sounds are normal, no murmurs. Chest is clear. No swelling in your ankles. Thyroid feels normal when I have a feel of your neck. All good.
+[patient] So it's nothing then?
+[doctor] So - while I've examined you, everything's normal, which is genuinely reassuring. But palpitations are one of those things where the most useful thing is to catch what's happening during an episode, and I can't do that if your heart's behaving itself in the room. So here's what I'd suggest. First, I want to get an ECG done - a tracing of your heart's rhythm. We can do that here today if there's a slot, it takes five minutes.
+[patient] Yeah, I can wait for that.
+[doctor] Good. The ECG today gives us a baseline. Now, even if that's normal - and it may well be - it only shows us the rhythm in that moment. Given it comes and goes, I'd also like to arrange a longer recording, something you wear that captures your heart over a few days, so if you get an episode we actually see it. I'll refer for that.
+[patient] Like a 24-hour thing?
+[doctor] That sort of thing, yes - could be 24 hours, could be a few days depending on what they fit you with. I'll also send off some bloods - a full blood count, your thyroid function because an overactive thyroid can cause exactly this, your kidneys and salts, and we'll check you're not anaemic. The thyroid one's worth doing even though your neck feels normal.
+[patient] Makes sense.
+[doctor] And honestly, the biggest lever here might be the caffeine. Five or six coffees plus energy drinks plus a pre-workout - that's a lot of stimulant, and that alone can absolutely give you a racing heart and those extra beats. I'd really like you to cut right down, ideally park the pre-workout and the energy drinks completely for a couple of weeks, and see if it settles.
+[patient] I can do that. Be a nightmare with work but I'll manage.
+[doctor] I know. But it's the cheapest experiment we've got. Now - safety-netting, this bit's important. Most palpitations in someone your age with a normal exam are benign, often exactly the stimulant picture. But I want you to come straight back, or go to A&E if it's severe, if you get any chest pain with the palpitations, if you actually black out or feel like you're going to, if you're really short of breath, or if the racing goes on and doesn't stop - say more than half an hour, or it's relentless. Any of those, don't sit on it.
+[patient] Okay. Chest pain, fainting, can't breathe, won't stop. Got it.
+[doctor] Perfect. And keep a little diary on your phone if you can - jot down when it happens, how long, what you'd had to eat or drink before. That's genuinely useful when we look at the monitor results together.
+[patient] Will do.
+[doctor] So to recap - ECG today, I'll arrange the longer monitor, bloods on your way out, slash the caffeine and stop the pre-workout, diary the episodes, and we'll review once the monitor and bloods are back, probably two, three weeks. And the AF and stent worry - that's your dad's story, and at thirty-four with a normal heart exam you're in a very different place. We'll do this properly to be sure, but try not to lose sleep over it.
+[patient] That does actually make me feel a lot better. Thanks.
+[doctor] No problem at all. I'll print the blood form now. Reception will sort the ECG slot. Any questions before you go?
+[patient] No, I think that's everything.
+[doctor] Great. Take care, and come back sooner if anything changes.

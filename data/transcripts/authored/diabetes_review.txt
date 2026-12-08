@@ -1,0 +1,43 @@
+[doctor] Morning, come on in, have a seat. So this is your diabetes annual review today, that's the main thing on my list. How have you been generally?
+[patient] Yeah, not too bad, thanks. Busy. Work's been mad, if I'm honest, so I've maybe not been quite as good as I should be.
+[doctor] Okay, we'll come to that. Let me just get the lie of the land first. You're on the metformin, the one gram twice a day, morning and evening, is that right?
+[patient] Yeah, one gram twice a day. I take it with breakfast and my dinner.
+[doctor] And are you managing to take it pretty reliably, or do you miss the odd one?
+[patient] No, I'm pretty good with it actually. I might forget one now and again if I'm out, but honestly that's rare. I'd say I take it nearly every day, both doses.
+[doctor] That's good, that's better than a lot of people. Any tummy upset with it, the loose stools or anything it can sometimes cause?
+[patient] No, that settled ages ago. I'm fine with it now.
+[doctor] Lovely. So the reason I wanted to chat properly today, your blood test, the HbA1c, that's the one that gives us the three-month average of your sugars. Last year it was fifty-eight. The one we did a couple of weeks ago has come back at sixty-four.
+[patient] Is that worse?
+[doctor] It's gone the wrong way a bit, yeah. Higher number means the average sugar's been running higher. It's not dramatically high, but it's crept up from fifty-eight to sixty-four, and ideally we'd want it back down, somewhere around the high forties to mid fifties for someone like you.
+[patient] Right. I did wonder. I've put a bit of weight on, I'll be honest, and the eating's been all over the place.
+[doctor] That's helpful to know, and it fits. Can I ask, any of the symptoms of the sugar running high? Are you more thirsty than usual, going to the loo to pass water more, especially at night?
+[patient] No, not really. I don't think so.
+[doctor] No blurring of the vision, eyes going funny?
+[patient] No, nothing like that. My eyes are fine.
+[doctor] Good. And you had your retinal screening, the eye photos, those are up to date?
+[patient] Yeah, I went for those, the camera thing, that was a few months back. They said it was fine.
+[doctor] Perfect, that's one less thing. Any numbness or tingling in the feet, any sores or anything you've noticed on them?
+[patient] No, my feet are alright as far as I know.
+[doctor] Let's have a proper look at them, that's part of the review. Pop your shoes and socks off for me whenever you're ready... lovely. Okay, so the skin looks healthy, no breaks, no ulcers, no rubbing on the toes. No real deformity, the shape's good. Let me just feel the pulses... I can feel the pulse on the top of both feet, nice and strong, and behind the ankle too. Now I'm going to use this little fibre, the monofilament, I'll touch a few spots and you tell me when you feel it, eyes shut for me... there?
+[patient] Yep.
+[doctor] And there... there... and there?
+[patient] Yeah, feel all of those.
+[doctor] That's exactly what I want. So your sensation's intact, both feet, pulses are present, no ulcers, no problems, that's a normal foot check. You can pop your socks back on. Let me just do your blood pressure while we're here... that's a hundred and twenty-eight over seventy-eight. That's fine, no concerns there at all.
+[patient] Oh good. So it's just the sugar number then.
+[doctor] It's mainly the sugar number, yeah. So let's talk about what to do about it, because there are really two halves to this. The first half is the lifestyle side, and I don't want to lecture you, but it genuinely makes a difference. The biggest lever is the refined carbs, the white bread, the sugary stuff, the fizzy drinks if you have them, cutting those down. And if we can get some of that weight back off, even a few kilos, that alone can pull the number down.
+[patient] Yeah, no, I know. The activity's dropped off as well, I've not been to the gym in months.
+[doctor] Even just building in a regular walk, getting the activity back up, that helps the body use the insulin better. So that's the first half, and it matters whatever else we do. But, and this is the honest bit, because you've been pretty good with the metformin and the number's still drifted up, I don't think lifestyle on its own is going to be enough this time. I think we should add a second tablet alongside the metformin.
+[patient] Okay. As well as the metformin, not instead of?
+[doctor] As well as. You keep the metformin exactly as you are, one gram twice a day, no change to that. We add a second one on top. The group I'd suggest is called an SGLT2 inhibitor, the specific one would be empagliflozin. It works in a completely different way, it makes you pass a bit of the excess sugar out in your urine, and they're good tablets, they also have some benefit for the heart and kidneys, which is a bonus.
+[patient] Right. Is that something I have to start straight away, or...
+[doctor] It's your call, this is a shared decision, but my recommendation would be yes, start it. How do you feel about adding it?
+[patient] No, I'm happy to give it a go if you think it'll help.
+[doctor] I do. So I'll start you on the empagliflozin, you take it once a day. There are a couple of things I need you to know about it. One, it can make you a bit more prone to thrush or urine infections because of the sugar in the water, so keep an eye out for that. Two, and this is the important one, the sick-day rules. If you become unwell, particularly if you can't eat or drink properly, vomiting, diarrhoea, a nasty bug, I want you to stop the empagliflozin until you're back to eating and drinking normally. Don't keep taking it through a vomiting illness.
+[patient] Stop it if I'm really poorly and not eating. Got it.
+[doctor] Exactly. And very rarely these can cause a serious problem where the body's acids build up, so if you ever felt really unwell, breathing fast, tummy pain, very drowsy, that's a get-seen-urgently situation, but that's rare. I'll print the information leaflet for you.
+[patient] Okay, that's clear.
+[doctor] So to pull it all together. We're saying your control's slipped a bit, sixty-four from fifty-eight, you're doing well on the metformin so we keep that the same, we add empagliflozin once daily, you work on the carbs and the activity and the weight, and the sick-day rules for the new tablet. Then I want to recheck the HbA1c and your kidney function bloods in three months to see if it's done the job. Does that sound alright?
+[patient] Yeah, that sounds good. Three months for the next blood test.
+[doctor] I'll send the prescription to your pharmacy electronically, and the receptionist can book your bloods for around three months' time. If anything crops up before then, or you get those urine symptoms, just give us a ring.
+[patient] Will do. Thanks very much.
+[doctor] No problem at all. Take care.

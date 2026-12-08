@@ -1,0 +1,5 @@
+LICENSE is the unmodified CC BY 4.0 legal code and says nothing about this
+dataset in particular. The attribution CC BY 4.0 requires you to carry - who made the
+upstream corpora, under what licence, and what we changed - is in ATTRIBUTION.md, and
+repeated in the dataset card, in transcripts/README.md, and in the `_attribution` block
+at the top of every derived JSON artifact.

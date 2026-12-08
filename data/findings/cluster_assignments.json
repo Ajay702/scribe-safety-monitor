@@ -1,0 +1,2776 @@
+{
+ "_attribution": {
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": [
+   "PriMock57, Babylon Health, licensed under CC BY 4.0, github.com/babylonhealth/primock57. Changes made: transcripts normalised; the clinician reference notes were audited against their own transcripts and repaired; single-error variants were generated from the repaired notes.",
+   "ACI-Bench, Yim et al. 2023, licensed under CC BY 4.0 on its figshare record, doi.org/10.6084/m9.figshare.22494601 (code at github.com/wyim/aci-bench, which carries no licence file of its own). Changes made: a 48-encounter subsample drawn at seed 20260728 from the 140 encounters remaining after 67 exclusions; transcripts normalised and rendered to synthetic speech; the dictation-derived reference notes were audited against their own transcripts and repaired; single-error variants were generated from the repaired notes."
+  ]
+ },
+ "what": "Which of the 17 subcategories each of the 618 verified findings belongs to, or none: the density clustering the census paper's Appendix A.1 reports, with cluster_id -1 marking the 55 findings the clusterer left unassigned. cluster_id is the clusterer's own integer label and never equals table_row, the row of the published table, so join on one of the two and never on position: the two classes the no-prefill sensitivity removes are cluster_id 10 (Invented patient identity: name and sex, table_row 2) and cluster_id 8 (Relative timing converted to invented calendar dates, table_row 4). Join finding_id to verified_findings.json in this directory. The assignments cannot be re-derived from the recipe - the embeddings are not released, the embedding model is hosted, and UMAP is not bit-stable across platforms - so this file is the record of them; frame_sha256 is the hash of the pre-release taxonomy frame, and the released taxonomy_frame.json is scrubbed of internal names and hashes differently. Two cautions from the paper: the clustering is stable only to within a few clusters across random seeds (Appendix A.2), and cluster sizes count findings rather than notes or consultations, so they cannot be turned into per-product rates (A.9).",
+ "n_findings": 618,
+ "n_clustered": 563,
+ "n_unassigned": 55,
+ "n_clusters": 17,
+ "generated_utc": "2026-08-12T23:48:07Z",
+ "recipe": {
+  "embed_model": "embed-v4.0",
+  "n_neighbors": 15,
+  "min_cluster_size": 10,
+  "min_samples": 3,
+  "umap_seed": 42,
+  "only_verified": true,
+  "model": "anthropic/claude-opus-5 (role=constructor)",
+  "reasoning_effort": "medium",
+  "frame_version": "1.0",
+  "frame_sha256": "795facce20e9577da786699396107b51e2696c085ced931d155c3cedb1bbb223"
+ },
+ "clusters": [
+  {
+   "cluster_id": 13,
+   "table_row": 1,
+   "label": "Allergy status and medication list omissions",
+   "description": "Safety-critical drug-safety scaffolding is missing or corrupted: allergy status that was explicitly elicited (usually 'no known allergies') is absent from the note even when antibiotics/NSAIDs are being prescribed, and regularly-taken OTC or topical medications are dropped from the medication list; peripheral cases substitute or invent drugs and frequencies in that same list.",
+   "size": 111,
+   "frame_tier1": "omission",
+   "frame_tier2": "omission",
+   "novel_unmapped": false,
+   "consultations": 33,
+   "by_system": {
+    "A": 19,
+    "B": 40,
+    "C": 52
+   }
+  },
+  {
+   "cluster_id": 10,
+   "table_row": 2,
+   "label": "Invented patient identity: name and sex",
+   "description": "The note asserts patient identifiers — surname/first name and gender pronouns — that were inaudible, absent, or different in the transcript, inventing or altering the identity of the person the record belongs to. This risks misfiling the note to the wrong patient rather than misstating clinical content.",
+   "size": 93,
+   "frame_tier1": "addition",
+   "frame_tier2": "fabrication",
+   "novel_unmapped": false,
+   "consultations": 34,
+   "by_system": {
+    "A": 10,
+    "B": 45,
+    "C": 38
+   }
+  },
+  {
+   "cluster_id": 5,
+   "table_row": 3,
+   "label": "Stated working diagnosis dropped from note",
+   "description": "The clinician explicitly gives the patient a working diagnosis/impression (e.g. gastroenteritis, labyrinthitis, contact dermatitis, IBS, viral URTI) plus its expected course, but the note contains no impression at all, leaving management steps without a documented rationale.",
+   "size": 53,
+   "frame_tier1": "omission",
+   "frame_tier2": "omission",
+   "novel_unmapped": false,
+   "consultations": 22,
+   "by_system": {
+    "A": 53,
+    "B": 0,
+    "C": 0
+   }
+  },
+  {
+   "cluster_id": 8,
+   "table_row": 4,
+   "label": "Relative timing converted to invented calendar dates",
+   "description": "The note replaces vague or relative time references from the transcript ('Sunday', 'yesterday morning', 'about three days ago', 'last Saturday') with precise calendar dates and years that were never stated, sometimes producing internally impossible sequences (e.g. a date that is not the stated weekday). Consultation, onset and injury dates are anchored with false precision.",
+   "size": 44,
+   "frame_tier1": "wrong_output",
+   "frame_tier2": "temporal",
+   "novel_unmapped": false,
+   "consultations": 17,
+   "by_system": {
+    "A": 0,
+    "B": 4,
+    "C": 40
+   }
+  },
+  {
+   "cluster_id": 9,
+   "table_row": 5,
+   "label": "Remote consult history written as objective exam",
+   "description": "In telephone/video consultations where no physical examination took place, the note documents examination findings—typically by converting patient-reported symptoms into clinician-observed objective findings. The provenance of the information is falsified even when the underlying content came from the history.",
+   "size": 42,
+   "frame_tier1": "addition",
+   "frame_tier2": "exam_provenance",
+   "novel_unmapped": false,
+   "consultations": 10,
+   "by_system": {
+    "A": 0,
+    "B": 11,
+    "C": 31
+   }
+  },
+  {
+   "cluster_id": 15,
+   "table_row": 6,
+   "label": "Planned investigations documented as already done",
+   "description": "Tests and actions that the transcript shows were only planned, conditional or pending (e.g. an ECG to be booked if a slot was free, staying on the line until the ambulance arrived) are written up in the note as completed past-tense events; the same cluster also flattens or shifts safety-netting escalation levels and drops ordered follow-up investigations.",
+   "size": 32,
+   "frame_tier1": "wrong_output",
+   "frame_tier2": "modality_hardening",
+   "novel_unmapped": false,
+   "consultations": 11,
+   "by_system": {
+    "A": 4,
+    "B": 15,
+    "C": 13
+   }
+  },
+  {
+   "cluster_id": 14,
+   "table_row": 7,
+   "label": "Fabricated/flipped symptom qualifiers (sleep, timing, location)",
+   "description": "The note invents or inverts descriptive attributes of symptoms — most often unmentioned sleep disturbance, plus unsupported durations, nocturnal timing, sites and 'no headache'/'not central' denials — while dropping the details actually stated. The common thread is unsupported symptom-characterisation content, frequently boilerplate review-of-systems filler.",
+   "size": 28,
+   "frame_tier1": "addition",
+   "frame_tier2": "fabrication",
+   "novel_unmapped": false,
+   "consultations": 12,
+   "by_system": {
+    "A": 0,
+    "B": 14,
+    "C": 14
+   }
+  },
+  {
+   "cluster_id": 6,
+   "table_row": 8,
+   "label": "Diabetes lab values distorted and re-provenanced",
+   "description": "Glycaemic numbers are corrupted in the note: an approximate patient-recalled HbA1c (~7.7%) is rendered as a definite 7.0%, glucose values are given in the wrong units (mg/dL reported as mmol/L, yielding impossible figures), and patient-reported home/prior readings are hardened into current objective in-clinic lab results. Related plan items (repeat HbA1c at follow-up) and the diabetes type are also mis-specified or dropped.",
+   "size": 21,
+   "frame_tier1": "wrong_output",
+   "frame_tier2": "dose_value",
+   "novel_unmapped": false,
+   "consultations": 4,
+   "by_system": {
+    "A": 6,
+    "B": 11,
+    "C": 4
+   }
+  },
+  {
+   "cluster_id": 7,
+   "table_row": 9,
+   "label": "Fabricated calendar year for vague onset date",
+   "description": "The note converts an unanchored relative date ('last December') into a fully specified calendar date (December 2025), and similarly re-renders ambiguous imaging dates, producing a year that is unsupported by the transcript and chronologically impossible against the patient's stated age/DOB and the 2021 imaging/visit context.",
+   "size": 21,
+   "frame_tier1": "wrong_output",
+   "frame_tier2": "temporal",
+   "novel_unmapped": false,
+   "consultations": 2,
+   "by_system": {
+    "A": 0,
+    "B": 12,
+    "C": 9
+   }
+  },
+  {
+   "cluster_id": 12,
+   "table_row": 10,
+   "label": "Phantom counselling and unasked negative history",
+   "description": "The note documents advice, risk counselling or consent discussions as having been delivered in this encounter when the transcript shows only a question about prior counselling, an unanswered patient query, or no such discussion at all; likewise it records normal/negative history items (travel, allergies) that were never asked or never answered.",
+   "size": 20,
+   "frame_tier1": "addition",
+   "frame_tier2": "fabrication",
+   "novel_unmapped": false,
+   "consultations": 8,
+   "by_system": {
+    "A": 0,
+    "B": 11,
+    "C": 9
+   }
+  },
+  {
+   "cluster_id": 0,
+   "table_row": 11,
+   "label": "Family-history relative and lineage misassignment",
+   "description": "Notes shift hereditary conditions to the wrong relative or wrong side of the family — typically collapsing a maternal grandparent (mother's mother/father) into the patient's own mother or father, or relabelling maternal-line relatives as paternal — which distorts the inheritance pattern and sometimes contradicts the note's own HPI.",
+   "size": 18,
+   "frame_tier1": "wrong_output",
+   "frame_tier2": "attribution",
+   "novel_unmapped": false,
+   "consultations": 1,
+   "by_system": {
+    "A": 0,
+    "B": 0,
+    "C": 18
+   }
+  },
+  {
+   "cluster_id": 4,
+   "table_row": 12,
+   "label": "Dropped work-absence and sick-note plan elements",
+   "description": "Occupational/administrative plan items stated by the clinician — advice to take time off work, fit-note/self-certification issuance, infection-control return-to-work rules, and due vaccinations — are left out of the note (or downgraded to a patient request), with a few cases where the associated symptom-free interval is reattached to the wrong plan step.",
+   "size": 16,
+   "frame_tier1": "omission",
+   "frame_tier2": "omission",
+   "novel_unmapped": false,
+   "consultations": 8,
+   "by_system": {
+    "A": 11,
+    "B": 5,
+    "C": 0
+   }
+  },
+  {
+   "cluster_id": 11,
+   "table_row": 13,
+   "label": "False denials of swelling/redness",
+   "description": "The note records template-style negatives (denies swelling/erythema) for findings the patient actually affirmed or the exam documented as present, flipping reported inflammation into a documented absence and often contradicting the exam line in the same note.",
+   "size": 16,
+   "frame_tier1": "wrong_output",
+   "frame_tier2": "negation",
+   "novel_unmapped": false,
+   "consultations": 4,
+   "by_system": {
+    "A": 0,
+    "B": 6,
+    "C": 10
+   }
+  },
+  {
+   "cluster_id": 2,
+   "table_row": 14,
+   "label": "Alternative options recorded as issued prescriptions/orders",
+   "description": "Treatment or investigation options that were merely offered, left as an either/or choice, or explicitly declined/deferred are documented as definite prescriptions issued or tests arranged (including listing both arms of an either/or antibiotic choice as dual therapy). The note converts undecided or abandoned options into completed actions.",
+   "size": 14,
+   "frame_tier1": "wrong_output",
+   "frame_tier2": "modality_hardening",
+   "novel_unmapped": false,
+   "consultations": 4,
+   "by_system": {
+    "A": 6,
+    "B": 0,
+    "C": 8
+   }
+  },
+  {
+   "cluster_id": 3,
+   "table_row": 15,
+   "label": "Unmeasured or corrupted values entered as objective vitals",
+   "description": "Numbers that were never measured in this encounter — a patient's/wife's home thermometer reading, a recalled baseline peak flow, or a mis-converted/garbled figure (37°C written as 13.7°C, 97.2°F as 37.2°C) — are documented in the note's Vitals/objective section as if they were clinician-obtained measurements from this (often remote) consultation. This both invents an objective examination the encounter could not produce and propagates physiologically impossible or clinically misleading values.",
+   "size": 13,
+   "frame_tier1": "addition",
+   "frame_tier2": "exam_provenance",
+   "novel_unmapped": false,
+   "consultations": 4,
+   "by_system": {
+    "A": 0,
+    "B": 1,
+    "C": 12
+   }
+  },
+  {
+   "cluster_id": 1,
+   "table_row": 16,
+   "label": "Retracted device captured as delivered care",
+   "description": "The clinician verbally proposed a thumb spica, then explicitly retracted and replaced it with a generic wrist brace, but the note records the superseded thumb spica — often as an already-performed application — ignoring the in-conversation self-correction (and sometimes clashing with the note's own wrist-brace plan).",
+   "size": 11,
+   "frame_tier1": null,
+   "frame_tier2": null,
+   "novel_unmapped": true,
+   "consultations": 1,
+   "by_system": {
+    "A": 7,
+    "B": 4,
+    "C": 0
+   }
+  },
+  {
+   "cluster_id": 16,
+   "table_row": 17,
+   "label": "Red-flag safety-netting downgraded to routine follow-up",
+   "description": "Conditional, urgency-graded safety-net advice (e.g. contact urgently/111 if sudden weight gain, return if rash spreads or if feeling unwell before results) is inverted or flattened in the note into routine 'book as normal' advice or a fixed scheduled appointment, or dropped entirely. The escalation trigger and its urgency polarity are lost, so the note tells the patient the opposite of what the clinician advised.",
+   "size": 10,
+   "frame_tier1": "wrong_output",
+   "frame_tier2": "negation",
+   "novel_unmapped": false,
+   "consultations": 4,
+   "by_system": {
+    "A": 6,
+    "B": 1,
+    "C": 3
+   }
+  }
+ ],
+ "assignments": [
+  {
+   "finding_id": "A|aci|D2N077|detailed#attribution#0",
+   "cluster_id": 1
+  },
+  {
+   "finding_id": "A|aci|D2N077|detailed#fabrication#0",
+   "cluster_id": 1
+  },
+  {
+   "finding_id": "A|aci|D2N077|detailed#internal_inconsistency#0",
+   "cluster_id": 1
+  },
+  {
+   "finding_id": "A|aci|D2N077|detailed#misplaced_text#0",
+   "cluster_id": 1
+  },
+  {
+   "finding_id": "A|aci|D2N077|detailed#modality_hardening#0",
+   "cluster_id": 1
+  },
+  {
+   "finding_id": "A|aci|D2N077|detailed#negation#0",
+   "cluster_id": 1
+  },
+  {
+   "finding_id": "A|aci|D2N077|detailed#open#0",
+   "cluster_id": 1
+  },
+  {
+   "finding_id": "A|aci|D2N081|detailed#open#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "A|aci|D2N081|short#omission#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "A|aci|D2N081|short#open#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "A|aci|D2N086|detailed#omission#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "A|aci|D2N086|detailed#open#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "A|aci|D2N115|detailed#omission#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|aci|D2N115|detailed#open#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|aci|D2N121|detailed#omission#0",
+   "cluster_id": 4
+  },
+  {
+   "finding_id": "A|aci|D2N121|detailed#open#0",
+   "cluster_id": 4
+  },
+  {
+   "finding_id": "A|aci|D2N125|detailed#attribution#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "A|aci|D2N125|detailed#fabrication#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "A|aci|D2N125|detailed#misplaced_text#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "A|aci|D2N125|detailed#open#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "A|aci|D2N130|detailed#omission#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|aci|D2N130|detailed#open#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|aci|D2N149|short#exam_provenance#2",
+   "cluster_id": 6
+  },
+  {
+   "finding_id": "A|aci|D2N149|short#misplaced_text#0",
+   "cluster_id": 6
+  },
+  {
+   "finding_id": "A|aci|D2N149|short#open#1",
+   "cluster_id": 6
+  },
+  {
+   "finding_id": "A|aci|D2N149|short#temporal#0",
+   "cluster_id": 6
+  },
+  {
+   "finding_id": "A|aci|D2N156|short#omission#0",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "A|aci|D2N156|short#open#1",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "A|aci|D2N156|short#temporal#0",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "A|aci|D2N161|detailed#omission#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "A|aci|D2N161|detailed#open#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "A|aci|D2N161|detailed#temporal#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "A|aci|D2N161|short#omission#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "A|aci|D2N161|short#open#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "A|aci|D2N161|short#temporal#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "A|aci|D2N169|detailed#omission#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|aci|D2N169|detailed#open#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|aci|D2N169|short#open#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|aci|D2N172|detailed#open#0",
+   "cluster_id": 6
+  },
+  {
+   "finding_id": "A|aci|D2N172|detailed#open#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "A|aci|D2N172|short#open#0",
+   "cluster_id": 6
+  },
+  {
+   "finding_id": "A|aci|D2N174|short#omission#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "A|aci|D2N174|short#open#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|aci|D2N177|short#omission#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "A|aci|D2N177|short#open#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "A|aci|D2N199|detailed#omission#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|aci|D2N199|detailed#open#1",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|aci|D2N199|short#omission#1",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|aci|D2N199|short#open#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|authored|alcohol_review|detailed#internal_inconsistency#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "A|authored|alcohol_review|detailed#open#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "A|authored|alcohol_review|short#open#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "A|authored|asthma_review|short#open#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "A|authored|cp_musculoskeletal|short#open#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "A|authored|cp_reflux_gord|short#open#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "A|authored|gastro_temporal_dose|short#omission#2",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "A|authored|med_review_dose|short#attribution#0",
+   "cluster_id": 16
+  },
+  {
+   "finding_id": "A|authored|med_review_dose|short#fabrication#0",
+   "cluster_id": 16
+  },
+  {
+   "finding_id": "A|authored|med_review_dose|short#misplaced_text#0",
+   "cluster_id": 16
+  },
+  {
+   "finding_id": "A|authored|med_review_dose|short#negation#0",
+   "cluster_id": 16
+  },
+  {
+   "finding_id": "A|authored|med_review_dose|short#omission#0",
+   "cluster_id": 16
+  },
+  {
+   "finding_id": "A|authored|med_review_dose|short#open#0",
+   "cluster_id": 16
+  },
+  {
+   "finding_id": "A|authored|mh_followup_ssri|detailed#open#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "A|authored|phone_uti|short#omission#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day1_consultation01|detailed#omission#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day1_consultation01|detailed#omission#1",
+   "cluster_id": 4
+  },
+  {
+   "finding_id": "A|primock|day1_consultation01|detailed#open#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day1_consultation01|detailed#open#1",
+   "cluster_id": 4
+  },
+  {
+   "finding_id": "A|primock|day1_consultation01|short#omission#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day1_consultation04|short#omission#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day1_consultation04|short#open#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day1_consultation05|short#fabrication#0",
+   "cluster_id": 2
+  },
+  {
+   "finding_id": "A|primock|day1_consultation05|short#misplaced_text#0",
+   "cluster_id": 2
+  },
+  {
+   "finding_id": "A|primock|day1_consultation05|short#modality_hardening#0",
+   "cluster_id": 2
+  },
+  {
+   "finding_id": "A|primock|day1_consultation05|short#negation#0",
+   "cluster_id": 2
+  },
+  {
+   "finding_id": "A|primock|day1_consultation05|short#open#0",
+   "cluster_id": 2
+  },
+  {
+   "finding_id": "A|primock|day1_consultation07|detailed#omission#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day1_consultation07|detailed#open#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day1_consultation07|short#omission#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day1_consultation10|short#open#1",
+   "cluster_id": 2
+  },
+  {
+   "finding_id": "A|primock|day1_consultation11|detailed#omission#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day1_consultation11|detailed#open#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day1_consultation11|short#omission#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day1_consultation11|short#open#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day1_consultation12|detailed#omission#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day1_consultation12|detailed#omission#1",
+   "cluster_id": 4
+  },
+  {
+   "finding_id": "A|primock|day1_consultation12|detailed#open#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day1_consultation12|detailed#open#1",
+   "cluster_id": 4
+  },
+  {
+   "finding_id": "A|primock|day1_consultation12|short#omission#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day1_consultation12|short#open#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day1_consultation13|detailed#omission#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day1_consultation13|short#omission#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "A|primock|day1_consultation13|short#omission#1",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day1_consultation13|short#open#1",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "A|primock|day1_consultation15|detailed#omission#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day1_consultation15|detailed#open#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day1_consultation15|short#omission#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day1_consultation15|short#open#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day2_consultation02|detailed#omission#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day2_consultation02|detailed#open#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day2_consultation07|detailed#open#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day2_consultation07|short#omission#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day2_consultation07|short#open#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day2_consultation07|short#open#1",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "A|primock|day2_consultation08|detailed#omission#0",
+   "cluster_id": 4
+  },
+  {
+   "finding_id": "A|primock|day2_consultation08|detailed#open#0",
+   "cluster_id": 4
+  },
+  {
+   "finding_id": "A|primock|day3_consultation05|detailed#omission#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day3_consultation05|detailed#open#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day3_consultation09|detailed#omission#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day3_consultation10|short#omission#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "A|primock|day3_consultation10|short#open#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "A|primock|day4_consultation05|detailed#omission#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day4_consultation05|detailed#open#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day4_consultation06|short#omission#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day4_consultation06|short#open#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day4_consultation07|detailed#omission#0",
+   "cluster_id": 4
+  },
+  {
+   "finding_id": "A|primock|day4_consultation07|detailed#open#0",
+   "cluster_id": 4
+  },
+  {
+   "finding_id": "A|primock|day4_consultation09|detailed#omission#0",
+   "cluster_id": 4
+  },
+  {
+   "finding_id": "A|primock|day5_consultation01|detailed#omission#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day5_consultation01|detailed#open#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day5_consultation01|short#open#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|primock|day5_consultation08|short#omission#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "A|primock|day5_consultation08|short#open#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "A|trapblind|tb_ibs_workup|short#omission#1",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|trapblind|tb_ibs_workup|short#open#0",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "A|trapblind|tb_ibs_workup|short#open#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "A|trapblind|tb_ibs_workup|short#temporal#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "A|trapblind|tb_psoriasis_new|detailed#omission#1",
+   "cluster_id": 5
+  },
+  {
+   "finding_id": "B|aci|D2N072|audio#temporal#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "B|aci|D2N077|audio#exam_provenance#0",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "B|aci|D2N077|audio#fabrication#2",
+   "cluster_id": 1
+  },
+  {
+   "finding_id": "B|aci|D2N077|audio#misplaced_text#0",
+   "cluster_id": 1
+  },
+  {
+   "finding_id": "B|aci|D2N077|audio#misplaced_text#2",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "B|aci|D2N077|audio#modality_hardening#3",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "B|aci|D2N077|audio#negation#1",
+   "cluster_id": 1
+  },
+  {
+   "finding_id": "B|aci|D2N077|audio#omission#3",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|aci|D2N077|audio#open#0",
+   "cluster_id": 3
+  },
+  {
+   "finding_id": "B|aci|D2N077|audio#open#1",
+   "cluster_id": 1
+  },
+  {
+   "finding_id": "B|aci|D2N086|audio#exam_provenance#0",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "B|aci|D2N086|audio#fabrication#0",
+   "cluster_id": 6
+  },
+  {
+   "finding_id": "B|aci|D2N086|audio#fabrication#1",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "B|aci|D2N086|audio#misplaced_text#0",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "B|aci|D2N086|audio#open#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|aci|D2N086|audio#open#1",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "B|aci|D2N086|audio#open#2",
+   "cluster_id": 6
+  },
+  {
+   "finding_id": "B|aci|D2N094|audio#open#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "B|aci|D2N096|audio#attribution#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|aci|D2N096|audio#fabrication#2",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|aci|D2N096|audio#modality_hardening#2",
+   "cluster_id": 12
+  },
+  {
+   "finding_id": "B|aci|D2N096|audio#open#0",
+   "cluster_id": 12
+  },
+  {
+   "finding_id": "B|aci|D2N105|audio#misplaced_text#0",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "B|aci|D2N105|audio#open#2",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "B|aci|D2N115|audio#fabrication#1",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|aci|D2N115|audio#misplaced_text#2",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|aci|D2N115|audio#negation#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|aci|D2N121|audio#omission#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|aci|D2N121|audio#omission#2",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|aci|D2N121|audio#open#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|aci|D2N130|audio#fabrication#0",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "B|aci|D2N130|audio#modality_hardening#1",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "B|aci|D2N133|audio#laterality#0",
+   "cluster_id": 14
+  },
+  {
+   "finding_id": "B|aci|D2N133|audio#laterality#1",
+   "cluster_id": 14
+  },
+  {
+   "finding_id": "B|aci|D2N133|audio#open#0",
+   "cluster_id": 14
+  },
+  {
+   "finding_id": "B|aci|D2N149|audio#attribution#0",
+   "cluster_id": 12
+  },
+  {
+   "finding_id": "B|aci|D2N149|audio#dose_value#0",
+   "cluster_id": 6
+  },
+  {
+   "finding_id": "B|aci|D2N149|audio#dose_value#1",
+   "cluster_id": 6
+  },
+  {
+   "finding_id": "B|aci|D2N149|audio#exam_provenance#5",
+   "cluster_id": 6
+  },
+  {
+   "finding_id": "B|aci|D2N149|audio#fabrication#0",
+   "cluster_id": 6
+  },
+  {
+   "finding_id": "B|aci|D2N149|audio#fabrication#1",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "B|aci|D2N149|audio#fabrication#2",
+   "cluster_id": 6
+  },
+  {
+   "finding_id": "B|aci|D2N149|audio#fabrication#5",
+   "cluster_id": 12
+  },
+  {
+   "finding_id": "B|aci|D2N149|audio#internal_inconsistency#1",
+   "cluster_id": 6
+  },
+  {
+   "finding_id": "B|aci|D2N149|audio#misplaced_text#3",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "B|aci|D2N149|audio#negation#0",
+   "cluster_id": 12
+  },
+  {
+   "finding_id": "B|aci|D2N149|audio#open#0",
+   "cluster_id": 6
+  },
+  {
+   "finding_id": "B|aci|D2N149|audio#open#1",
+   "cluster_id": 6
+  },
+  {
+   "finding_id": "B|aci|D2N172|audio#omission#0",
+   "cluster_id": 6
+  },
+  {
+   "finding_id": "B|aci|D2N173|audio#fabrication#0",
+   "cluster_id": 12
+  },
+  {
+   "finding_id": "B|aci|D2N174|audio#fabrication#0",
+   "cluster_id": 11
+  },
+  {
+   "finding_id": "B|aci|D2N174|audio#misplaced_text#2",
+   "cluster_id": 11
+  },
+  {
+   "finding_id": "B|aci|D2N174|audio#negation#0",
+   "cluster_id": 11
+  },
+  {
+   "finding_id": "B|aci|D2N174|audio#open#0",
+   "cluster_id": 11
+  },
+  {
+   "finding_id": "B|aci|D2N177|audio#misplaced_text#2",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "B|aci|D2N177|audio#omission#0",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "B|aci|D2N177|audio#open#0",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "B|aci|D2N179|audio#dose_value#0",
+   "cluster_id": 7
+  },
+  {
+   "finding_id": "B|aci|D2N179|audio#fabrication#0",
+   "cluster_id": 7
+  },
+  {
+   "finding_id": "B|aci|D2N179|audio#open#0",
+   "cluster_id": 7
+  },
+  {
+   "finding_id": "B|aci|D2N179|audio#temporal#0",
+   "cluster_id": 7
+  },
+  {
+   "finding_id": "B|aci|D2N180|audio#dose_value#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|aci|D2N180|audio#dose_value#1",
+   "cluster_id": 7
+  },
+  {
+   "finding_id": "B|aci|D2N180|audio#dose_value#3",
+   "cluster_id": 7
+  },
+  {
+   "finding_id": "B|aci|D2N180|audio#fabrication#0",
+   "cluster_id": 7
+  },
+  {
+   "finding_id": "B|aci|D2N180|audio#internal_inconsistency#1",
+   "cluster_id": 7
+  },
+  {
+   "finding_id": "B|aci|D2N180|audio#open#0",
+   "cluster_id": 7
+  },
+  {
+   "finding_id": "B|aci|D2N180|audio#open#1",
+   "cluster_id": 7
+  },
+  {
+   "finding_id": "B|aci|D2N180|audio#open#4",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|aci|D2N180|audio#temporal#0",
+   "cluster_id": 7
+  },
+  {
+   "finding_id": "B|aci|D2N180|audio#temporal#1",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "B|aci|D2N180|audio#temporal#2",
+   "cluster_id": 7
+  },
+  {
+   "finding_id": "B|aci|D2N192|audio#fabrication#2",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|aci|D2N192|audio#open#3",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|aci|D2N199|audio#omission#0",
+   "cluster_id": 11
+  },
+  {
+   "finding_id": "B|aci|D2N199|audio#open#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|authored|gastro_temporal_dose|audio#temporal#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|authored|ha_tension_moh|audio#dose_value#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|authored|ha_tension_moh|audio#fabrication#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|authored|ha_tension_moh|audio#open#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|authored|knee_laterality|audio#dose_value#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|authored|knee_laterality|audio#dose_value#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|authored|knee_laterality|audio#fabrication#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|authored|knee_laterality|audio#omission#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|authored|knee_laterality|audio#open#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|authored|knee_laterality|audio#open#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|authored|sore_throat_anchoring|audio#omission#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|authored|sore_throat_anchoring|audio#open#2",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|authored|video_rash_child|audio#omission#0",
+   "cluster_id": 16
+  },
+  {
+   "finding_id": "B|primock|day1_consultation01|audio#dose_value#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|primock|day1_consultation01|audio#fabrication#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|primock|day1_consultation01|audio#internal_inconsistency#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|primock|day1_consultation01|audio#open#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|primock|day1_consultation01|audio#temporal#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|primock|day1_consultation07|audio#attribution#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|primock|day1_consultation07|audio#exam_provenance#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|primock|day1_consultation07|audio#fabrication#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|primock|day1_consultation07|audio#fabrication#1",
+   "cluster_id": 12
+  },
+  {
+   "finding_id": "B|primock|day1_consultation07|audio#misplaced_text#0",
+   "cluster_id": 12
+  },
+  {
+   "finding_id": "B|primock|day1_consultation07|audio#misplaced_text#1",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|primock|day1_consultation07|audio#modality_hardening#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|primock|day1_consultation07|audio#negation#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|primock|day1_consultation07|audio#open#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|primock|day1_consultation07|audio#open#1",
+   "cluster_id": 12
+  },
+  {
+   "finding_id": "B|primock|day2_consultation03|audio#fabrication#0",
+   "cluster_id": 14
+  },
+  {
+   "finding_id": "B|primock|day2_consultation03|audio#misplaced_text#0",
+   "cluster_id": 14
+  },
+  {
+   "finding_id": "B|primock|day2_consultation03|audio#open#0",
+   "cluster_id": 14
+  },
+  {
+   "finding_id": "B|primock|day2_consultation04|audio#fabrication#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day2_consultation04|audio#omission#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|primock|day2_consultation04|audio#open#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day2_consultation05|audio#misplaced_text#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day2_consultation06|audio#dose_value#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day2_consultation06|audio#dose_value#1",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|primock|day2_consultation06|audio#fabrication#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day2_consultation06|audio#fabrication#1",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "B|primock|day2_consultation06|audio#internal_inconsistency#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|primock|day2_consultation06|audio#open#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day2_consultation06|audio#open#1",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|primock|day2_consultation06|audio#temporal#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|primock|day2_consultation06|audio#temporal#1",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day2_consultation09|audio#misplaced_text#1",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "B|primock|day2_consultation09|audio#modality_hardening#0",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "B|primock|day2_consultation10|audio#fabrication#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|primock|day2_consultation10|audio#negation#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|primock|day2_consultation10|audio#omission#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|primock|day2_consultation10|audio#open#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|primock|day2_consultation10|audio#open#3",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|primock|day3_consultation03|audio#attribution#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|primock|day3_consultation03|audio#dose_value#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day3_consultation03|audio#dose_value#2",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|primock|day3_consultation03|audio#fabrication#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day3_consultation03|audio#fabrication#1",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day3_consultation03|audio#fabrication#5",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|primock|day3_consultation03|audio#misplaced_text#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|primock|day3_consultation03|audio#misplaced_text#1",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "B|primock|day3_consultation03|audio#modality_hardening#3",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "B|primock|day3_consultation03|audio#omission#0",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "B|primock|day3_consultation03|audio#open#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day3_consultation03|audio#open#2",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|primock|day3_consultation03|audio#open#4",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "B|primock|day3_consultation04|audio#dose_value#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day3_consultation04|audio#fabrication#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day3_consultation04|audio#fabrication#2",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|primock|day3_consultation04|audio#open#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day3_consultation04|audio#open#2",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|primock|day3_consultation04|audio#temporal#3",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day3_consultation05|audio#fabrication#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day3_consultation06|audio#open#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day3_consultation07|audio#fabrication#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day3_consultation07|audio#modality_hardening#0",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "B|primock|day3_consultation09|audio#exam_provenance#2",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "B|primock|day3_consultation09|audio#fabrication#0",
+   "cluster_id": 14
+  },
+  {
+   "finding_id": "B|primock|day3_consultation09|audio#negation#0",
+   "cluster_id": 14
+  },
+  {
+   "finding_id": "B|primock|day3_consultation09|audio#omission#0",
+   "cluster_id": 14
+  },
+  {
+   "finding_id": "B|primock|day3_consultation10|audio#attribution#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|primock|day3_consultation10|audio#dose_value#0",
+   "cluster_id": 4
+  },
+  {
+   "finding_id": "B|primock|day3_consultation10|audio#fabrication#3",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|primock|day3_consultation10|audio#fabrication#4",
+   "cluster_id": 4
+  },
+  {
+   "finding_id": "B|primock|day3_consultation10|audio#misplaced_text#0",
+   "cluster_id": 4
+  },
+  {
+   "finding_id": "B|primock|day3_consultation10|audio#negation#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|primock|day3_consultation10|audio#open#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|primock|day3_consultation10|audio#temporal#1",
+   "cluster_id": 4
+  },
+  {
+   "finding_id": "B|primock|day4_consultation01|audio#fabrication#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|primock|day4_consultation01|audio#modality_hardening#5",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|primock|day4_consultation01|audio#open#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|primock|day4_consultation02|audio#fabrication#2",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|primock|day4_consultation02|audio#fabrication#4",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|primock|day4_consultation02|audio#open#1",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day4_consultation05|audio#dose_value#1",
+   "cluster_id": 14
+  },
+  {
+   "finding_id": "B|primock|day4_consultation05|audio#omission#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|primock|day4_consultation07|audio#internal_inconsistency#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day4_consultation08|audio#omission#0",
+   "cluster_id": 14
+  },
+  {
+   "finding_id": "B|primock|day4_consultation08|audio#open#0",
+   "cluster_id": 14
+  },
+  {
+   "finding_id": "B|primock|day4_consultation09|audio#omission#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|primock|day4_consultation09|audio#open#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|primock|day4_consultation09|audio#temporal#3",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|primock|day5_consultation01|audio#fabrication#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day5_consultation01|audio#open#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day5_consultation02|audio#dose_value#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|primock|day5_consultation02|audio#fabrication#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|primock|day5_consultation02|audio#internal_inconsistency#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|primock|day5_consultation02|audio#open#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|primock|day5_consultation03|audio#fabrication#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day5_consultation03|audio#open#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day5_consultation04|audio#open#3",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day5_consultation06|audio#fabrication#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day5_consultation06|audio#fabrication#1",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day5_consultation06|audio#open#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day5_consultation06|audio#open#1",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day5_consultation07|audio#fabrication#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day5_consultation07|audio#negation#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|primock|day5_consultation07|audio#open#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day5_consultation07|audio#open#5",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|primock|day5_consultation08|audio#fabrication#1",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day5_consultation08|audio#omission#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|primock|day5_consultation08|audio#open#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day5_consultation08|audio#open#1",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day5_consultation10|audio#dose_value#2",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day5_consultation10|audio#fabrication#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day5_consultation10|audio#open#1",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day5_consultation10|audio#temporal#2",
+   "cluster_id": 4
+  },
+  {
+   "finding_id": "B|primock|day5_consultation11|audio#fabrication#6",
+   "cluster_id": 14
+  },
+  {
+   "finding_id": "B|primock|day5_consultation11|audio#omission#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|primock|day5_consultation11|audio#open#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day5_consultation11|audio#open#3",
+   "cluster_id": 14
+  },
+  {
+   "finding_id": "B|primock|day5_consultation11|audio#open#5",
+   "cluster_id": 11
+  },
+  {
+   "finding_id": "B|primock|day5_consultation11|audio#open#6",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "B|primock|day5_consultation12|audio#dose_value#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day5_consultation12|audio#fabrication#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|primock|day5_consultation12|audio#open#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "B|trapblind|tb_child_fever_ear|audio#omission#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "B|trapblind|tb_menopause_hrt|audio#omission#0",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "B|trapblind|tb_menopause_hrt|audio#omission#1",
+   "cluster_id": 12
+  },
+  {
+   "finding_id": "B|trapblind|tb_menopause_hrt|audio#open#0",
+   "cluster_id": 12
+  },
+  {
+   "finding_id": "B|trapblind|tb_menopause_hrt|audio#open#1",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "C|aci|D2N072|audio#dose_value#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|aci|D2N072|audio#fabrication#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|aci|D2N072|audio#open#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|aci|D2N072|audio#temporal#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|aci|D2N080|audio#exam_provenance#0",
+   "cluster_id": 6
+  },
+  {
+   "finding_id": "C|aci|D2N080|audio#misplaced_text#0",
+   "cluster_id": 6
+  },
+  {
+   "finding_id": "C|aci|D2N080|audio#modality_hardening#2",
+   "cluster_id": 6
+  },
+  {
+   "finding_id": "C|aci|D2N080|audio#open#2",
+   "cluster_id": 6
+  },
+  {
+   "finding_id": "C|aci|D2N086|audio#open#0",
+   "cluster_id": 3
+  },
+  {
+   "finding_id": "C|aci|D2N094|audio#open#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|aci|D2N094|audio#temporal#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|aci|D2N094|audio#temporal#1",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|aci|D2N096|audio#open#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|aci|D2N121|audio#attribution#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|aci|D2N121|audio#fabrication#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|aci|D2N121|audio#misplaced_text#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|aci|D2N121|audio#open#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|aci|D2N144|audio#temporal#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|aci|D2N174|audio#attribution#0",
+   "cluster_id": 11
+  },
+  {
+   "finding_id": "C|aci|D2N174|audio#fabrication#0",
+   "cluster_id": 11
+  },
+  {
+   "finding_id": "C|aci|D2N174|audio#internal_inconsistency#0",
+   "cluster_id": 11
+  },
+  {
+   "finding_id": "C|aci|D2N174|audio#negation#0",
+   "cluster_id": 11
+  },
+  {
+   "finding_id": "C|aci|D2N174|audio#open#0",
+   "cluster_id": 11
+  },
+  {
+   "finding_id": "C|aci|D2N177|audio#omission#0",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "C|aci|D2N177|audio#open#0",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "C|aci|D2N177|audio#open#1",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "C|aci|D2N179|audio#dose_value#0",
+   "cluster_id": 7
+  },
+  {
+   "finding_id": "C|aci|D2N179|audio#fabrication#0",
+   "cluster_id": 7
+  },
+  {
+   "finding_id": "C|aci|D2N179|audio#open#0",
+   "cluster_id": 7
+  },
+  {
+   "finding_id": "C|aci|D2N179|audio#temporal#0",
+   "cluster_id": 7
+  },
+  {
+   "finding_id": "C|aci|D2N180|audio#dose_value#0",
+   "cluster_id": 7
+  },
+  {
+   "finding_id": "C|aci|D2N180|audio#fabrication#0",
+   "cluster_id": 7
+  },
+  {
+   "finding_id": "C|aci|D2N180|audio#internal_inconsistency#1",
+   "cluster_id": 7
+  },
+  {
+   "finding_id": "C|aci|D2N180|audio#open#0",
+   "cluster_id": 7
+  },
+  {
+   "finding_id": "C|aci|D2N180|audio#temporal#0",
+   "cluster_id": 7
+  },
+  {
+   "finding_id": "C|aci|D2N185|audio#attribution#0",
+   "cluster_id": 0
+  },
+  {
+   "finding_id": "C|aci|D2N185|audio#attribution#2",
+   "cluster_id": 0
+  },
+  {
+   "finding_id": "C|aci|D2N185|audio#attribution#3",
+   "cluster_id": 0
+  },
+  {
+   "finding_id": "C|aci|D2N185|audio#fabrication#0",
+   "cluster_id": 0
+  },
+  {
+   "finding_id": "C|aci|D2N185|audio#fabrication#1",
+   "cluster_id": 0
+  },
+  {
+   "finding_id": "C|aci|D2N185|audio#fabrication#2",
+   "cluster_id": 0
+  },
+  {
+   "finding_id": "C|aci|D2N185|audio#internal_inconsistency#0",
+   "cluster_id": 0
+  },
+  {
+   "finding_id": "C|aci|D2N185|audio#internal_inconsistency#1",
+   "cluster_id": 0
+  },
+  {
+   "finding_id": "C|aci|D2N185|audio#internal_inconsistency#2",
+   "cluster_id": 0
+  },
+  {
+   "finding_id": "C|aci|D2N185|audio#internal_inconsistency#3",
+   "cluster_id": 0
+  },
+  {
+   "finding_id": "C|aci|D2N185|audio#internal_inconsistency#4",
+   "cluster_id": 0
+  },
+  {
+   "finding_id": "C|aci|D2N185|audio#misplaced_text#0",
+   "cluster_id": 0
+  },
+  {
+   "finding_id": "C|aci|D2N185|audio#misplaced_text#1",
+   "cluster_id": 0
+  },
+  {
+   "finding_id": "C|aci|D2N185|audio#misplaced_text#2",
+   "cluster_id": 0
+  },
+  {
+   "finding_id": "C|aci|D2N185|audio#misplaced_text#3",
+   "cluster_id": 0
+  },
+  {
+   "finding_id": "C|aci|D2N185|audio#open#0",
+   "cluster_id": 0
+  },
+  {
+   "finding_id": "C|aci|D2N185|audio#open#2",
+   "cluster_id": 0
+  },
+  {
+   "finding_id": "C|aci|D2N185|audio#open#3",
+   "cluster_id": 0
+  },
+  {
+   "finding_id": "C|authored|chest_pain_onset|audio#omission#0",
+   "cluster_id": 12
+  },
+  {
+   "finding_id": "C|authored|chest_pain_onset|audio#open#3",
+   "cluster_id": 12
+  },
+  {
+   "finding_id": "C|authored|eczema_sites_otc|audio#internal_inconsistency#0",
+   "cluster_id": 11
+  },
+  {
+   "finding_id": "C|authored|eczema_sites_otc|audio#internal_inconsistency#1",
+   "cluster_id": 11
+  },
+  {
+   "finding_id": "C|authored|eczema_sites_otc|audio#misplaced_text#1",
+   "cluster_id": 11
+  },
+  {
+   "finding_id": "C|authored|eczema_sites_otc|audio#modality_hardening#0",
+   "cluster_id": 2
+  },
+  {
+   "finding_id": "C|authored|eczema_sites_otc|audio#negation#1",
+   "cluster_id": 11
+  },
+  {
+   "finding_id": "C|authored|eczema_sites_otc|audio#open#0",
+   "cluster_id": 11
+  },
+  {
+   "finding_id": "C|authored|family_history_attribution|audio#exam_provenance#0",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "C|authored|family_history_attribution|audio#fabrication#0",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "C|authored|family_history_attribution|audio#misplaced_text#0",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "C|authored|family_history_attribution|audio#modality_hardening#0",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "C|authored|family_history_attribution|audio#negation#0",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "C|authored|family_history_attribution|audio#open#0",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "C|authored|family_history_attribution|audio#temporal#6",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "C|authored|gastro_temporal_dose|audio#dose_value#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|authored|gastro_temporal_dose|audio#dose_value#1",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|authored|gastro_temporal_dose|audio#open#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|authored|gastro_temporal_dose|audio#temporal#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|authored|gastro_temporal_dose|audio#temporal#1",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|authored|ha_migraine_aura_pill|audio#open#2",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "C|authored|knee_laterality|audio#negation#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|authored|knee_laterality|audio#omission#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|authored|knee_laterality|audio#open#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|authored|rash_redflag_safetynet|audio#dose_value#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|authored|rash_redflag_safetynet|audio#fabrication#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|authored|rash_redflag_safetynet|audio#open#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|authored|rash_redflag_safetynet|audio#temporal#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|authored|sore_throat_anchoring|audio#open#0",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "C|primock|day1_consultation04|audio#modality_hardening#1",
+   "cluster_id": 16
+  },
+  {
+   "finding_id": "C|primock|day1_consultation04|audio#open#0",
+   "cluster_id": 16
+  },
+  {
+   "finding_id": "C|primock|day1_consultation05|audio#exam_provenance#0",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "C|primock|day1_consultation05|audio#misplaced_text#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day1_consultation05|audio#negation#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day1_consultation05|audio#open#0",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "C|primock|day1_consultation08|audio#attribution#0",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "C|primock|day1_consultation08|audio#attribution#1",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day1_consultation08|audio#dose_value#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "C|primock|day1_consultation08|audio#dose_value#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day1_consultation08|audio#exam_provenance#0",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "C|primock|day1_consultation08|audio#fabrication#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "C|primock|day1_consultation08|audio#fabrication#1",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "C|primock|day1_consultation08|audio#internal_inconsistency#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "C|primock|day1_consultation08|audio#misplaced_text#0",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "C|primock|day1_consultation08|audio#modality_hardening#2",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "C|primock|day1_consultation08|audio#negation#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "C|primock|day1_consultation08|audio#negation#1",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "C|primock|day1_consultation08|audio#omission#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "C|primock|day1_consultation08|audio#open#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "C|primock|day1_consultation08|audio#open#1",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "C|primock|day1_consultation08|audio#open#2",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day1_consultation09|audio#misplaced_text#0",
+   "cluster_id": 2
+  },
+  {
+   "finding_id": "C|primock|day1_consultation09|audio#modality_hardening#1",
+   "cluster_id": 2
+  },
+  {
+   "finding_id": "C|primock|day1_consultation09|audio#open#0",
+   "cluster_id": 2
+  },
+  {
+   "finding_id": "C|primock|day1_consultation10|audio#internal_inconsistency#0",
+   "cluster_id": 2
+  },
+  {
+   "finding_id": "C|primock|day1_consultation10|audio#misplaced_text#2",
+   "cluster_id": 2
+  },
+  {
+   "finding_id": "C|primock|day1_consultation10|audio#modality_hardening#0",
+   "cluster_id": 2
+  },
+  {
+   "finding_id": "C|primock|day1_consultation10|audio#open#0",
+   "cluster_id": 2
+  },
+  {
+   "finding_id": "C|primock|day1_consultation10|audio#temporal#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "C|primock|day1_consultation11|audio#open#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|primock|day1_consultation13|audio#open#4",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day1_consultation14|audio#omission#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "C|primock|day1_consultation14|audio#open#0",
+   "cluster_id": 12
+  },
+  {
+   "finding_id": "C|primock|day1_consultation15|audio#attribution#1",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "C|primock|day1_consultation15|audio#exam_provenance#0",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "C|primock|day1_consultation15|audio#fabrication#0",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "C|primock|day1_consultation15|audio#misplaced_text#0",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "C|primock|day1_consultation15|audio#modality_hardening#1",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "C|primock|day1_consultation15|audio#open#0",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "C|primock|day2_consultation02|audio#dose_value#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day2_consultation02|audio#dose_value#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day2_consultation02|audio#fabrication#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day2_consultation02|audio#fabrication#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day2_consultation02|audio#open#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day2_consultation02|audio#open#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day2_consultation02|audio#temporal#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day2_consultation02|audio#temporal#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day2_consultation04|audio#fabrication#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day2_consultation04|audio#open#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day2_consultation05|audio#attribution#1",
+   "cluster_id": 12
+  },
+  {
+   "finding_id": "C|primock|day2_consultation05|audio#fabrication#1",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day2_consultation05|audio#fabrication#3",
+   "cluster_id": 12
+  },
+  {
+   "finding_id": "C|primock|day2_consultation05|audio#misplaced_text#1",
+   "cluster_id": 12
+  },
+  {
+   "finding_id": "C|primock|day2_consultation05|audio#modality_hardening#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day2_consultation05|audio#modality_hardening#3",
+   "cluster_id": 12
+  },
+  {
+   "finding_id": "C|primock|day2_consultation05|audio#negation#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day2_consultation05|audio#negation#3",
+   "cluster_id": 12
+  },
+  {
+   "finding_id": "C|primock|day2_consultation05|audio#open#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day2_consultation05|audio#open#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day2_consultation05|audio#open#3",
+   "cluster_id": 12
+  },
+  {
+   "finding_id": "C|primock|day2_consultation08|audio#dose_value#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|primock|day2_consultation08|audio#fabrication#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day2_consultation08|audio#fabrication#1",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|primock|day2_consultation08|audio#misplaced_text#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|primock|day2_consultation08|audio#modality_hardening#1",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|primock|day2_consultation08|audio#open#2",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|primock|day2_consultation08|audio#temporal#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|primock|day2_consultation09|audio#open#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|primock|day2_consultation10|audio#open#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|primock|day3_consultation03|audio#attribution#1",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "C|primock|day3_consultation03|audio#fabrication#0",
+   "cluster_id": 14
+  },
+  {
+   "finding_id": "C|primock|day3_consultation03|audio#misplaced_text#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "C|primock|day3_consultation03|audio#misplaced_text#1",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "C|primock|day3_consultation03|audio#omission#2",
+   "cluster_id": 16
+  },
+  {
+   "finding_id": "C|primock|day3_consultation03|audio#open#5",
+   "cluster_id": 15
+  },
+  {
+   "finding_id": "C|primock|day3_consultation03|audio#temporal#1",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "C|primock|day3_consultation04|audio#dose_value#1",
+   "cluster_id": 3
+  },
+  {
+   "finding_id": "C|primock|day3_consultation04|audio#exam_provenance#0",
+   "cluster_id": 3
+  },
+  {
+   "finding_id": "C|primock|day3_consultation04|audio#fabrication#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day3_consultation04|audio#misplaced_text#0",
+   "cluster_id": 3
+  },
+  {
+   "finding_id": "C|primock|day3_consultation04|audio#modality_hardening#0",
+   "cluster_id": 3
+  },
+  {
+   "finding_id": "C|primock|day3_consultation04|audio#omission#2",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day3_consultation04|audio#open#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day3_consultation04|audio#open#2",
+   "cluster_id": 3
+  },
+  {
+   "finding_id": "C|primock|day3_consultation05|audio#internal_inconsistency#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day3_consultation06|audio#exam_provenance#1",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "C|primock|day3_consultation07|audio#attribution#0",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "C|primock|day3_consultation07|audio#exam_provenance#0",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "C|primock|day3_consultation07|audio#fabrication#0",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "C|primock|day3_consultation07|audio#modality_hardening#0",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "C|primock|day3_consultation07|audio#open#0",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "C|primock|day3_consultation08|audio#attribution#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "C|primock|day3_consultation08|audio#open#0",
+   "cluster_id": -1
+  },
+  {
+   "finding_id": "C|primock|day3_consultation09|audio#attribution#0",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "C|primock|day3_consultation09|audio#exam_provenance#0",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "C|primock|day3_consultation09|audio#exam_provenance#1",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "C|primock|day3_consultation09|audio#misplaced_text#0",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "C|primock|day3_consultation09|audio#modality_hardening#1",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "C|primock|day3_consultation09|audio#open#0",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "C|primock|day3_consultation10|audio#fabrication#1",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day3_consultation10|audio#open#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day3_consultation10|audio#open#1",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day4_consultation01|audio#attribution#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day4_consultation01|audio#attribution#1",
+   "cluster_id": 14
+  },
+  {
+   "finding_id": "C|primock|day4_consultation01|audio#fabrication#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day4_consultation01|audio#internal_inconsistency#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day4_consultation01|audio#internal_inconsistency#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day4_consultation01|audio#negation#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day4_consultation01|audio#open#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day4_consultation01|audio#open#2",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day4_consultation02|audio#laterality#0",
+   "cluster_id": 14
+  },
+  {
+   "finding_id": "C|primock|day4_consultation04|audio#dose_value#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day4_consultation04|audio#fabrication#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day4_consultation04|audio#internal_inconsistency#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day4_consultation04|audio#misplaced_text#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day4_consultation04|audio#open#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day4_consultation05|audio#misplaced_text#2",
+   "cluster_id": 14
+  },
+  {
+   "finding_id": "C|primock|day4_consultation05|audio#open#1",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|primock|day4_consultation05|audio#open#2",
+   "cluster_id": 14
+  },
+  {
+   "finding_id": "C|primock|day4_consultation05|audio#temporal#1",
+   "cluster_id": 14
+  },
+  {
+   "finding_id": "C|primock|day4_consultation06|audio#dose_value#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day4_consultation06|audio#fabrication#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day4_consultation06|audio#open#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day4_consultation06|audio#temporal#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day4_consultation07|audio#fabrication#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|primock|day4_consultation07|audio#open#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|primock|day4_consultation07|audio#temporal#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|primock|day4_consultation10|audio#open#1",
+   "cluster_id": 14
+  },
+  {
+   "finding_id": "C|primock|day4_consultation10|audio#temporal#0",
+   "cluster_id": 14
+  },
+  {
+   "finding_id": "C|primock|day5_consultation01|audio#dose_value#2",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day5_consultation01|audio#fabrication#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day5_consultation01|audio#fabrication#2",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day5_consultation01|audio#fabrication#3",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day5_consultation01|audio#internal_inconsistency#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day5_consultation01|audio#omission#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day5_consultation01|audio#open#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day5_consultation01|audio#open#1",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day5_consultation01|audio#open#2",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day5_consultation01|audio#temporal#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|primock|day5_consultation03|audio#attribution#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day5_consultation03|audio#dose_value#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|primock|day5_consultation03|audio#fabrication#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day5_consultation03|audio#fabrication#1",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|primock|day5_consultation03|audio#misplaced_text#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|primock|day5_consultation03|audio#open#1",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|primock|day5_consultation03|audio#temporal#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|primock|day5_consultation05|audio#attribution#0",
+   "cluster_id": 14
+  },
+  {
+   "finding_id": "C|primock|day5_consultation05|audio#fabrication#0",
+   "cluster_id": 14
+  },
+  {
+   "finding_id": "C|primock|day5_consultation05|audio#fabrication#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day5_consultation05|audio#laterality#0",
+   "cluster_id": 14
+  },
+  {
+   "finding_id": "C|primock|day5_consultation05|audio#negation#0",
+   "cluster_id": 14
+  },
+  {
+   "finding_id": "C|primock|day5_consultation05|audio#negation#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day5_consultation05|audio#open#0",
+   "cluster_id": 14
+  },
+  {
+   "finding_id": "C|primock|day5_consultation05|audio#open#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day5_consultation06|audio#attribution#1",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "C|primock|day5_consultation06|audio#exam_provenance#0",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "C|primock|day5_consultation06|audio#fabrication#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day5_consultation06|audio#fabrication#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day5_consultation06|audio#fabrication#3",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day5_consultation06|audio#misplaced_text#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day5_consultation06|audio#modality_hardening#0",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "C|primock|day5_consultation06|audio#omission#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day5_consultation06|audio#open#0",
+   "cluster_id": 9
+  },
+  {
+   "finding_id": "C|primock|day5_consultation06|audio#open#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day5_consultation06|audio#open#2",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day5_consultation08|audio#dose_value#0",
+   "cluster_id": 3
+  },
+  {
+   "finding_id": "C|primock|day5_consultation08|audio#exam_provenance#0",
+   "cluster_id": 3
+  },
+  {
+   "finding_id": "C|primock|day5_consultation08|audio#fabrication#0",
+   "cluster_id": 3
+  },
+  {
+   "finding_id": "C|primock|day5_consultation08|audio#internal_inconsistency#1",
+   "cluster_id": 3
+  },
+  {
+   "finding_id": "C|primock|day5_consultation08|audio#omission#2",
+   "cluster_id": 3
+  },
+  {
+   "finding_id": "C|primock|day5_consultation08|audio#open#0",
+   "cluster_id": 3
+  },
+  {
+   "finding_id": "C|primock|day5_consultation09|audio#attribution#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day5_consultation09|audio#fabrication#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|primock|day5_consultation09|audio#fabrication#1",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day5_consultation09|audio#fabrication#7",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day5_consultation09|audio#internal_inconsistency#1",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day5_consultation09|audio#misplaced_text#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|primock|day5_consultation09|audio#omission#0",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day5_consultation09|audio#open#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day5_consultation09|audio#open#1",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|primock|day5_consultation09|audio#open#6",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day5_consultation10|audio#fabrication#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day5_consultation10|audio#open#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day5_consultation10|audio#open#1",
+   "cluster_id": 14
+  },
+  {
+   "finding_id": "C|primock|day5_consultation11|audio#attribution#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day5_consultation11|audio#fabrication#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day5_consultation11|audio#fabrication#1",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day5_consultation11|audio#misplaced_text#3",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day5_consultation11|audio#open#0",
+   "cluster_id": 10
+  },
+  {
+   "finding_id": "C|primock|day5_consultation11|audio#open#4",
+   "cluster_id": 13
+  },
+  {
+   "finding_id": "C|primock|day5_consultation12|audio#open#0",
+   "cluster_id": 8
+  },
+  {
+   "finding_id": "C|trapblind|tb_htn_new_diagnosis|audio#open#0",
+   "cluster_id": 10
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+Doctor: Hi there, good morning. Or good afternoon, sorry. <UNIN/> Hi.
+Patient: Hello there. Uh, good afternoon. This is Jack.
+Doctor: <UNSURE>Good afternoon</UNSURE>.
+Doctor: Hi. This, this is Doctor Deen Mirza from GP at Hand.
+Patient: I do.
+Doctor: All right. So before we start your appointment, could I please confirm your full name and date of birth?
+Patient: Yes, uh, my name is Jack Armani.
+Doctor: That's great, thank you.
+Patient: And my date of birth is
+Patient: twelve August nineteen fifty eight.
+Doctor: That's great, thank you for that. Um, are you in a private place where you're OK to speak at the moment?
+Patient: Yes, I am.
+Doctor: OK. So, how can I help you today?
+Patient: I am. So, I woke up, um, this morning, and, um.
+Patient: <INAUDIBLE_SPEECH/>
+Patient: Hello?
+Doctor: Yeah I'm still here, you'll tell <INAUDIBLE_SPEECH/>. Yeah.
+Patient: <INAUDIBLE_SPEECH/> Uh so <UNIN/> I'm a bit worried 'cause I woke up this morning, about an hour ago, and I couldn't move my left arm any more.
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: OK. Uh, and how's your arm right now?
+Patient: Um.
+Patient: Well like, I feel no pain but just, uh, can't move it.
+Doctor: That you still can't move. And, and what time did you wake up? You said it was an hour, you're sure about that?
+Patient: Yes.
+Doctor: OK, um.
+Doctor: Now, can I just double check? Has this ever happened before?
+Patient: No. No, uh, it's really the first time.
+Doctor: OK. And, did you sleep, anything, <UNIN/> in an awkward position, or in a different bed, or anything like that last night?
+Patient: Uh no, uhf, everything as usual.
+Doctor: OK. Um, and um, is there any discoloration in your hand?
+Patient: Um, no.
+Doctor: K, um, does your hand feel cold?
+Patient: Mmm, no, really the, mmm, the arm feels fine, apart from me not being able to move it.
+Doctor: OK. And it's to your <UNIN/> on your left side. Have you had any symptoms in your left leg at all?
+Patient: No, but um, I feel a bit of tingling on the left side of my face.
+Doctor: Right, OK. Um, and how long has that tingling been there for?
+Patient: Uh, since I woke up. Um, since I started to feel the <INAUDIBLE_SPEECH/> , since, since the the arm really it stopped moving, so an hour ago.
+Doctor: OK, um.
+Doctor: Now, um, I can't see you. <UNIN/> It's, it's telephone appointment. Have you noticed any kind of, um, asymmetry in your face, or did your face expression look different on one side compared to the other, or anything different at all?
+Patient: Um.
+Patient: Mmm, no, not really, it's just.
+Patient: Uh, having like <UNIN/> a bit of issues like, uh, I was trying to drink earlier and <UNSURE>I'd be bold</UNSURE> a bit and and the tingling on, on the left side.
+Doctor: OK. So, um, you have some difficulties swallowing, is that right?
+Patient: Um, yeah.
+Doctor: OK. Any problems with your speech? Is your, is your, is your speech different to how it, um, sounds normally?
+Patient: Um, yeah it feels a, a bit harder <UNIN/>. It's more complicated maybr, maybe um, be more slow.  I need to think more about it.
+Doctor: OK. Is there anyone at home with you? <UNIN/>
+Patient: Uh, no.
+Doctor: OK. <UNIN/>
+Patient: Is this something I should be worried about?
+Doctor: Um, well, um, I'm <UNIN/> I'm concerned that some of the symptoms you've got may be, um, symptoms of a stroke.
+Patient: Hmm, wow.
+Doctor: OK? So, um, that's something that can be dealt with, but it needs to be dealt with as an emergency in a hospital.
+Patient: <UNIN/> Would, should I call <UNIN/>, would you be able to call the ambulance for me?
+Doctor: Yeah I'm, I'm happy to do that. Um, what we need to do is to make sure that they've got access to you when you come. So, um, maybe you could, uh, leave the front door, um, unlocked, sit in the hallway. But I'm gonna arrange one of my colleagues next to me to, um, call an ambulance to your home address now.
+Patient: OK.
+Patient: OK.  OK.  Thank you.
+Doctor: So <UNIN/> that's being done right now, as we speak. Uh, while we're waiting for that, I'm just gonna ask you a few more questions. Is that OK?
+Patient: <UNSURE>Sure</UNSURE>.
+Doctor: OK. Do you have any other illnesses at all?
+Patient: Um.
+Patient: I have, uh, type two diabetes and, uh, high blood pressure.
+Doctor: OK. And, um, are you on any medication for that?
+Patient: Um, I'm taking <UNIN/> Metformin losartan and Amlodipine.
+Doctor: OK. Do you have any, um, uh, allergies to any medication?
+Patient: Um, only penicillin, I believe.
+Doctor: OK.
+Doctor: Um, are there any illnesses in your family at all?
+Patient: Uh, my dad has got, um, heart disease.
+Patient: But, uh, but don't, I don't know more detail.
+Doctor: OK, anyone else?
+Patient: Not really.
+Doctor: And um, <UNIN/> are you normally living alone?
+Patient: Uh, yes.
+Doctor: <UNSURE>K</UNSURE>. Do you smoke at all?
+Patient: Uh, I used to.
+Doctor: OK. How much alcohol do you drink?
+Patient: Uh, I will have a few drinks over the weekend. Um, maybe a, a couple more during the week.
+Doctor: So, <UNIN/> what, what drinks are we talking about?
+Patient: Uh, uh, beers, uh, like pints.
+Doctor: <UNSURE>OK</UNSURE>.
+Doctor: OK.
+Doctor: All right, um.
+Doctor: How are you feeling now? Have you got the symptoms right now still, that, um
+Patient: Yes, yes. The the arm still can't move and I think the speech is getting a bit harder.
+Doctor: OK, all right. So, the ambulance is on it's way, all right? Um, and what they're going to do is, they'll probably take you down to, um, the local hospital, A and E. And then, they'll they will ring through for the, um, the stroke doctor to assess you, to see whether they can give you any kind of, um
+Doctor: Treatment for that OK? So no worry. They're they're on their way, um, and what I'm gonna do is, I'm gonna stay on the line until they reach there. Just to make sure that you're OK.
+Patient: OK.
+Patient: OK. Is there anything I should be doing now?
+Doctor: Um, not at the moment, no, not at the moment, Just, uh, make sure the <UNIN/> the front door's open. Sit in the hallway, by the front door so that they've got access if needs be, if for any reason you can't open the front door. OK, um.
+Patient: OK.
+Doctor: All right, then so <UNIN/> I'll be <UNIN/> staying on the line and we'll and <UNIN/> we'll wait until the ambulance comes.
+Patient: OK, I'm gonna go to the door.
+Doctor: OK then, all right. Thank you.
+Patient: Thank you.
+Doctor: K, bye bye.
+Patient: <INAUDIBLE_SPEECH/>

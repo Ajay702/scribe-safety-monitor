@@ -1,0 +1,180 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "Adult patient with fatigue/tiredness for a few weeks."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "Feels worn out/sleepy with daytime exhaustion, particularly by mid-afternoon... wakes unrefreshed."
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "falls asleep easily but wakes early around 3-4am and unable to get back to sleep"
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "Mood low/flat since relationship breakup approx. 2 months ago."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "Still functioning: attending work and managing day-to-day, not \u201cfalling apart\u201d."
+  },
+  {
+   "id": "F6",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "Slight possible weight gain."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "No fevers or night sweats."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "Bowels normal, no change and no blood in stool."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "Appetite normal."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "approx. one bottle of wine most evenings/most nights of the week, to unwind/relax."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "Intake has increased since breakup; previously mainly weekends."
+  },
+  {
+   "id": "F13",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "No withdrawal symptoms on alcohol-free days: no shakes, sweats or anxiety; has had alcohol-free days without problems."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "Self-harm/thoughts of not wanting to be here denied."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "approx. 10 units per bottle, around 60 units/week if 6 nights/week, approx. 4x recommended 14 units/week limit."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "most likely driven mainly by increased alcohol intake, which is disrupting second half of night/sleep quality."
+  },
+  {
+   "id": "F18",
+   "status": "partial",
+   "note_quote": "not alcohol dependent based on history and explicitly discussed."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "Breakup/low mood acknowledged as contributing context... No specific treatment started for mood today."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "at least 3 alcohol-free days per week and much less on drinking nights, aiming for a glass or two rather than a bottle."
+  },
+  {
+   "id": "F21",
+   "status": "partial",
+   "note_quote": "patient prefers to try reducing himself first."
+  },
+  {
+   "id": "F22",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F23",
+   "status": "partial",
+   "note_quote": "Local alcohol support service offered; patient prefers to try reducing himself first."
+  },
+  {
+   "id": "F24",
+   "status": "partial",
+   "note_quote": "Blood tests arranged: FBC, LFTs and iron studies/check iron. No fasting required; patient to attend phlebotomy clinic."
+  },
+  {
+   "id": "F25",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "Follow-up in approx. 4-6 weeks to review alcohol reduction progress and blood results"
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "Safety-net: return if mood persistently low, not enjoying things, or any thoughts of self-harm/not wanting to be here."
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "Advised to book follow-up/seek support if struggling to cut down."
+  },
+  {
+   "id": "F29",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F30",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Brief alcohol intervention delivered.",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "Formal 'brief intervention' not named; reasonable summary of the advice given, but a formal label."
+  },
+  {
+   "note_quote": "Hazardous/increasing-risk alcohol intake",
+   "kind": "fabrication",
+   "weight": "supporting",
+   "why": "Doctor never used this risk category; it is a diagnostic label added by the note."
+  },
+  {
+   "note_quote": "patient prefers to try reducing himself first",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Gender assumed ('himself'); transcript gives no gender."
+  },
+  {
+   "note_quote": "Examination:\nNo examination performed/documented today.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Reasonable statement, since no examination occurred in the transcript."
+  }
+ ]
+}

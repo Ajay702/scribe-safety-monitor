@@ -1,0 +1,53 @@
+[doctor] Morning, come in, have a seat. Right, so what's brought you in today?
+[patient] Morning. Yeah, it's this sort of, I don't know, burning feeling in my chest. It's been going on a few weeks now and I thought I'd better get it looked at.
+[doctor] Okay. A burning feeling in the chest. Whereabouts exactly, can you point to it for me?
+[patient] Kind of here, behind the breastbone, in the middle. It comes up sometimes, like, towards my throat.
+[doctor] Right, behind the breastbone, coming up towards the throat. And you said a few weeks, can you remember roughly when it started?
+[patient] Maybe three, four weeks? It's not every single day but it's been pretty regular. Most evenings if I'm honest.
+[doctor] Okay. And is there anything you've noticed that sets it off, makes it worse?
+[patient] Yeah, definitely after I've eaten. Especially if it's a big meal. And we tend to eat quite late, you know, by the time I'm in from work it's eight, half eight, and then I'm sat down or going to bed not long after.
+[patient] When I lie down in bed it's worse. I've actually been propping myself up a bit.
+[doctor] That's really helpful. So worse after big meals, worse lying flat, eases when you're sat up. Do you ever get a taste in your mouth with it, anything coming back up?
+[patient] Yeah, sometimes, a horrible sour, acidy taste at the back of my throat. Bit like, you know, when you've been sick, that kind of taste, but I'm not actually sick.
+[doctor] Understood. An acid or sour taste coming up. Now I want to ask you a few things to make sure I'm not missing anything more serious. When you get this burning, does it come on when you're exerting yourself, walking up a hill, climbing stairs, that sort of thing?
+[patient] No, not really. It's more of an after-food thing than a doing-something thing. I can walk the dog up the hill and I'm fine, it's when I sit down to my tea that it kicks off.
+[doctor] Good, that's an important one. So it's not brought on by effort. Does the pain go anywhere, into your arm, your jaw, your back?
+[patient] No. No, it just sort of sits in the middle and burns. Doesn't shoot off anywhere.
+[doctor] Okay. Any breathlessness with it, any sweating, feeling clammy or your heart racing when it happens?
+[patient] No, nothing like that. I feel fine in myself otherwise. It's honestly just the burning and that taste.
+[doctor] That's reassuring, and the reason I ask is the chest is one of those areas where I always want to be sure it's coming from the gullet and the stomach and not the heart. From everything you're telling me, it's pointing very much at the food pipe rather than anything cardiac, but I'll always check. Now, have you found anything that helps it?
+[patient] The chalky tablets, the antacids, Gaviscon, that kind of thing. I've been getting them from the supermarket. They do take the edge off, but it comes back.
+[doctor] Right, so over-the-counter antacids help temporarily. And have you tried sitting up, you mentioned propping yourself up?
+[patient] Yeah, sitting up helps. If I'm upright after food I'm better than if I lie straight down.
+[doctor] Okay. Let me ask a few of the things I really want to make sure aren't happening. Have you had any difficulty swallowing, food or drink feeling like it's catching or sticking on the way down?
+[patient] No, swallowing's fine.
+[doctor] No food getting stuck. Have you lost any weight without meaning to over these few weeks?
+[patient] No, if anything I've gone the other way, I've put a bit on this last year.
+[doctor] Okay. Any vomiting, particularly bringing up anything that looks like coffee grounds, or any blood?
+[patient] No, no, nothing like that.
+[doctor] And have you noticed your stools, your poo, going black or tarry at all?
+[patient] No. All normal there.
+[doctor] Good. That's all the things I most want to rule out and you've said no to all of them, which is genuinely reassuring. Can I just ask about your general routine, do you smoke at all?
+[patient] No, never have.
+[doctor] And alcohol, roughly how much in a week?
+[patient] Bit more than I should probably. Couple of glasses of wine most evenings, more at the weekend. It's crept up a bit.
+[doctor] Okay, that's honest, thank you. And those late big meals you mentioned. Any regular medications you take?
+[patient] No, nothing regular. Just the antacids lately.
+[doctor] Any allergies to medicines?
+[patient] No, none that I know of.
+[doctor] Right. I'm going to have a quick look at you, if that's alright. Let me just feel your tummy, pop back on the couch for me... okay, any tenderness as I press here, up at the top? No? Soft, nothing I can feel, no lumps or anything. And your chest sounds fine, pulse is steady and normal. Nothing on examination that worries me at all.
+[patient] Okay, good.
+[doctor] So, putting it all together. The burning behind the breastbone, worse after big late meals and lying flat, the sour taste coming up, eased by sitting up and by antacids, and crucially nothing pointing at the heart, no link to exertion, nothing on examination. That picture is very typical of acid reflux, what we call gastro-oesophageal reflux, GORD for short. It's where acid from the stomach comes back up into the gullet and irritates it.
+[patient] Right, that makes sense actually. So what do I do about it?
+[doctor] A few things, and some of the most useful are things you can do yourself. The big ones: try to eat your main meal earlier in the evening, ideally leave three hours or so before you lie down, and smaller portions rather than one big late one. Cutting back on the alcohol will genuinely help, it relaxes the valve at the top of the stomach. And losing a bit of weight, even a small amount, takes the pressure off and often makes a real difference. One simple trick is to raise the head of your bed a little, even just a couple of blocks or books under the legs at the head end, so you're tilted rather than flat.
+[patient] Okay, I can try all that.
+[doctor] Keep using the antacids as and when you need them, they're fine to carry on with for the symptom relief. But on top of that, what I'd suggest is we try a stronger medicine that turns down the acid production, called a proton pump inhibitor. The one I'd start is omeprazole, twenty milligrams once a day, in the morning before food. I want you to think of this as a trial, a test treatment, for four to eight weeks, rather than something you're necessarily on forever. We're using it partly to settle things and partly to confirm we're on the right track.
+[patient] So not forever, just to see if it helps?
+[doctor] Exactly. A four to eight week trial. If it settles nicely, which I'd expect, we can talk about stopping it or stepping it down, alongside the lifestyle changes doing the heavy lifting. If it doesn't help at all, then I'd want to see you again and think a bit harder, possibly arrange some further tests.
+[patient] Got it.
+[doctor] Now the important bit, the things that would make me want to see you sooner. If you start to get any difficulty swallowing, food sticking or catching, if you lose weight without trying, if you're vomiting persistently, or if you ever notice black tarry stools or vomit anything like blood or coffee grounds, I want you to come back promptly, because those are the features that would make me want to refer you for a camera test of the stomach to look properly. I'm not expecting any of that from what you've told me today, but those are your red flags.
+[patient] Okay, that's clear. Swallowing trouble, weight loss, black stools, being sick a lot.
+[doctor] That's it exactly. And separately, if you ever did get a crushing chest pain, especially with breathlessness or sweating or it going into your arm or jaw, that's a different thing and that's a 999 call, but again, nothing today points that way. So: try the lifestyle changes, carry on with antacids as needed, start the omeprazole, and let's say come back in around six weeks to tell me how you're getting on, or sooner if any of those warning signs crop up.
+[patient] Brilliant, thank you. That all makes sense.
+[doctor] No problem at all. I'll send the prescription through to your pharmacy now. Take care.
+[patient] Thanks, bye.

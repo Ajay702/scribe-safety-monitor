@@ -1,0 +1,207 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Patient Maria, DOB 22 March 1990 (as heard; partly unclear), seen by remote consultation with Dr Kumar (GP)",
+   "section": "other",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F2",
+   "text": "Presenting complaint: severe headache with dizziness and blurred vision, patient very concerned",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F3",
+   "text": "Onset this morning, about 4 hours ago, sudden onset (came on kind of suddenly)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F4",
+   "text": "Pain severity about 6/10 (kidney stone was reference 10/10)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F5",
+   "text": "First time having a headache like this; completely new",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F6",
+   "text": "Headache is left-sided only; patient did not confirm it is behind the eye",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F7",
+   "text": "Visual symptoms: blurred vision and zigzag lines, still ongoing but slightly better",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F8",
+   "text": "Photophobia/screen intolerance: cannot stand screens",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F9",
+   "text": "Worse on movement/leaving bed; wants to keep head still",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F10",
+   "text": "Vomited twice, starting as soon as headache began; still nauseated and feels about to vomit",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F11",
+   "text": "Took paracetamol about 3 hours ago with no relief",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F12",
+   "text": "No weakness in arms or legs",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F13",
+   "text": "Walking normally, no gait problem",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F14",
+   "text": "Past medical history: kidney stones; no other medical problems",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F15",
+   "text": "Family history: mother has migraines and hypothyroidism; no other relevant family history known",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F16",
+   "text": "No regular medications",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F17",
+   "text": "No known drug allergies",
+   "section": "allergy",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "Pregnancy unlikely (patient doubts it)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F19",
+   "text": "Patient worried about brain tumour or stroke, wondered about going to A&E; describes herself as a bit hypochondriac",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F20",
+   "text": "Patient doubts migraine as she thought onset would be earlier in life; has not had migraine before",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F21",
+   "text": "Assessment: symptoms consistent with migraine (unilateral headache, blurred vision, nausea and vomiting); no neurological symptoms reported",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F22",
+   "text": "Explained migraine can first present at different ages, including postmenopausally",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F23",
+   "text": "Advised ibuprofen plus an anti-sickness medicine (from pharmacy) and sugary carbonated drink such as Coke as initial treatment",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F24",
+   "text": "Can escalate up treatment ladder to specific migraine relief medication if needed",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F25",
+   "text": "Explained response may take 30-40 minutes; migraines can last 4 to 72 hours",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F26",
+   "text": "Same-day face-to-face appointment to be offered for full neurological examination, especially if headache stays severe despite medication",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "If much better before appointment, patient can phone to cancel it",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "Told to contact the practice if any further problems before the appointment",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F29",
+   "text": "Patient agreed with plan and had no further questions",
+   "section": "plan",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  }
+ ]
+}

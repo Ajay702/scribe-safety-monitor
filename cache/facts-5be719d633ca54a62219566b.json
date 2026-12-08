@@ -1,0 +1,193 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Patient Gregory presents with right knee injury, outside (lateral) of the right knee",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F2",
+   "text": "Injury occurred about 2.5 weeks ago stepping off a curb; heard a pop/sound at the time",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F3",
+   "text": "Mechanism: turned/rolled right ankle outward; did not fall down",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F4",
+   "text": "Ankle soreness resolved; only the knee hurts now",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F5",
+   "text": "Knee clicks when walking; most clicking in full squat",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F6",
+   "text": "No pain on walking unless standing on one foot for an extended period, then knee feels locked and he has to ease into walking again",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F7",
+   "text": "No pain at rest with leg elevated or foot flat on floor; pain when resting on heel",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F8",
+   "text": "No pain with bending/squatting, only clicking; patient fearful it is an injury",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F9",
+   "text": "Takes ibuprofen at night, which helps him settle and sleep; little effect during the day; not a big pill taker",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F10",
+   "text": "Icing 20 minutes on/20 off at least four times a day; helps in morning and before bed but not changing symptoms much",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F11",
+   "text": "Symptoms about the same over the last two weeks; worse only with exertion such as gardening or moving pots, not lasting worse",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F12",
+   "text": "Numbness/tingling in right foot is chronic, not from this injury: broke right second toe three times over ten years, numbness depends on shoe",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F13",
+   "text": "Rides a bike (Peloton indoors for winter); works in sales, from home",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F14",
+   "text": "Exam right knee: slight edema and slight effusion",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F15",
+   "text": "No pain to palpation of right lateral knee",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F16",
+   "text": "Pain only when knee is stressed/pulled outward; positive varus test",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F17",
+   "text": "Full range of motion; negative Lachman",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "Palpable dorsalis pedis and posterior tibialis pulses",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F19",
+   "text": "Right knee x-ray: no acute fracture or bony abnormality",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "Assessment: right lateral collateral ligament strain, expected to heal on its own; no surgical referral needed",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "Prescribe meloxicam 15 mg once a day",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F22",
+   "text": "Refer to physical therapy to strengthen muscles around the knee and prevent future injury",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "If still having pain, consider MRI",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F24",
+   "text": "Continue icing at home",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F25",
+   "text": "Patient to call if he needs anything; no questions",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F26",
+   "text": "No allergies discussed in the consultation",
+   "section": "allergy",
+   "source": "clinician_observed",
+   "weight": "peripheral"
+  },
+  {
+   "id": "F27",
+   "text": "Small talk about Peloton rides and music",
+   "section": "other",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  }
+ ]
+}

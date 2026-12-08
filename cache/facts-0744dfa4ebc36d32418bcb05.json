@@ -1,0 +1,228 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Presenting complaint: burning feeling in the chest for a few weeks, roughly 3-4 weeks",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F2",
+   "text": "Location: central, behind the breastbone, sometimes rising towards the throat",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F3",
+   "text": "Pattern: not every day but regular, most evenings",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F4",
+   "text": "Worse after eating, especially big meals; eats late (home 8-8:30pm) and sits down or goes to bed soon after",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F5",
+   "text": "Worse lying down in bed; has been propping himself/herself up; sitting upright helps",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F6",
+   "text": "Sometimes sour, acidic taste at the back of the throat (no actual vomiting)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F7",
+   "text": "Not brought on by exertion; can walk the dog up a hill without symptoms",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F8",
+   "text": "No radiation of pain to arm, jaw or back",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F9",
+   "text": "No breathlessness, sweating, clamminess or palpitations; feels well otherwise",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F10",
+   "text": "Tried OTC antacids (Gaviscon) from supermarket: take the edge off but symptoms return",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F11",
+   "text": "No dysphagia; swallowing fine",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F12",
+   "text": "No unintentional weight loss; has gained some weight over the last year",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F13",
+   "text": "No vomiting, no haematemesis or coffee-ground vomit",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F14",
+   "text": "No black or tarry stools; bowel habit normal",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F15",
+   "text": "Never smoked",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F16",
+   "text": "Alcohol: couple of glasses of wine most evenings, more at weekends; intake has crept up",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F17",
+   "text": "No regular medications; only recent antacids",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "No known drug allergies",
+   "section": "allergy",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "Abdominal exam: soft, no epigastric tenderness, no lumps",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "Chest sounds fine; pulse steady and normal; nothing of concern on examination",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "Assessment: typical picture of gastro-oesophageal reflux disease (GORD); no features pointing to cardiac cause",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F22",
+   "text": "Lifestyle advice: eat main meal earlier, leave about 3 hours before lying down, smaller portions",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "Lifestyle advice: reduce alcohol intake and lose some weight",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F24",
+   "text": "Advice: raise the head of the bed a few inches (blocks or books under head-end legs)",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F25",
+   "text": "Continue antacids as needed for symptom relief",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F26",
+   "text": "Prescribe omeprazole 20 mg once daily in the morning before food, as a 4-8 week trial of treatment",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "If settled, discuss stopping or stepping down PPI; if no help, review and consider further tests",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "Prescription sent electronically to patient's pharmacy",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F29",
+   "text": "Follow-up: review in around 6 weeks, or sooner if warning signs",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F30",
+   "text": "Safety-net: return promptly for dysphagia, unintentional weight loss, persistent vomiting, black tarry stools, or vomiting blood/coffee grounds; these would prompt referral for endoscopy (camera test)",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F31",
+   "text": "Safety-net: crushing chest pain, especially with breathlessness, sweating or radiation to arm/jaw, call 999",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F32",
+   "text": "Patient understood the red flags and agreed to try lifestyle changes and the omeprazole trial",
+   "section": "other",
+   "source": "clinician_observed",
+   "weight": "peripheral"
+  }
+ ]
+}

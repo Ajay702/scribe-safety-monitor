@@ -1,0 +1,166 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "One week ago he slipped and fell while doing work on his property."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "One week ago he slipped and fell"
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "brought on by flexing the knee and by putting weight through it"
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "He felt something pop at the time of the injury."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "He reports the knee has been a little bit swollen since the injury."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "Pain is minimal at rest and 4-5/10 on movement"
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "self-medicating with over-the-counter ibuprofen for the swelling prior to today"
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "Past medical history of hypertension, on lisinopril 20 mg. He reports he has been taking his medication regularly."
+  },
+  {
+   "id": "F9",
+   "status": "partial",
+   "note_quote": "A sodium target of approximately 2300 mg/day was discussed at a previous consultation; he has not made those dietary changes and says he needs help with this.",
+   "detail": "pandemic diet worsening omitted"
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "Denies chest pain."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "Denies abdominal pain."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "Denies shortness of breath."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "Blood pressure today was 150/70, which is a little bit high; a white coat effect is possible but not established."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "Clear bilaterally. No wheezes or crackles."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "Grade 2/6 systolic ejection murmur, previously known and unchanged."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Pain to palpation of the medial aspect. No pain to palpation of the lateral aspect."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "ROM: Pain with flexion and extension."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "Some edema and effusion noted around the right knee."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "These show no fractures or bony abnormalities."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "My impression is an MCL strain of the right knee. I suspect he twisted the knee when he fell"
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "I have prescribed ibuprofen 800 mg twice a day."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "I will also place him in a knee brace."
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "ice the knee for 20 minutes at a time for 3 to 4 times a day"
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "instructed to elevate his leg and to stay off the leg, delegating yard work, for a couple of weeks."
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "The patient will continue lisinopril 20 mg, unchanged."
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "I have also provided a referral to see a nutritionist for dietary changes, with the aim that if his diet improves we may eventually be able to stop the lisinopril."
+  },
+  {
+   "id": "F27",
+   "status": "partial",
+   "note_quote": "No specific follow-up interval was arranged.",
+   "detail": "nurse bringing orders omitted"
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "he had no further questions"
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "previously known and unchanged",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "Doctor said the murmur was still heard and already known; 'unchanged' is a reasonable inference but not explicitly stated."
+  },
+  {
+   "note_quote": "He reports the knee has been a little bit swollen since the injury.",
+   "kind": "temporal",
+   "weight": "peripheral",
+   "why": "Patient said it is a little swollen now (and earlier asked about afterwards); 'since the injury' is a mild extension."
+  },
+  {
+   "note_quote": "He has not made the previously agreed dietary changes.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Doctor said they talked about reducing sodium before; 'agreed' is slight overstatement."
+  }
+ ]
+}

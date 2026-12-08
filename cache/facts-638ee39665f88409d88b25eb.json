@@ -1,0 +1,200 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Patient Peter Peterson, 35 years old; telehealth consultation with Dr Jacob (Babylon); identity confirmed, patient in a secure, confidential location",
+   "section": "other",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  },
+  {
+   "id": "F2",
+   "text": "Presenting complaint: loss of appetite and low energy, feeling down/low mood, feeling out of place",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F3",
+   "text": "Loss of appetite started about 3 to 3.5 months ago, around when he changed to a new law firm",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F4",
+   "text": "Weight loss of about a stone (approx., 'less than a stone'), over at least 6 months, started before the appetite loss",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F5",
+   "text": "Wife has complained about reduced nightly activities (reduced libido/intimacy)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F6",
+   "text": "Patient reluctant to label his mood as depression; mood low",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F7",
+   "text": "Occupation: lawyer; work is OK and he can do it, likes his job, but sometimes has headaches and nausea at work",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F8",
+   "text": "Home life OK; no significant stress at home other than not eating much",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F9",
+   "text": "Intermittent nausea, every now and again, tries to eat but doesn't want to; never actually vomited; feels unwell in the bowel region",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F10",
+   "text": "No particular food triggers for nausea",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F11",
+   "text": "No acid reflux",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F12",
+   "text": "Bowels OK, painless; no diarrhoea; no blood or mucus in stool",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F13",
+   "text": "Episodes of shortness of breath with heart beating fast (palpitations, feeling own heartbeat), particularly in the lift; happens every time, not specific to closed spaces",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F14",
+   "text": "No shortness of breath when walking; says he can walk about a mile without breathlessness; later added he hasn't been walking lately so exercise tolerance is hard to judge",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F15",
+   "text": "No cough; no chest pain",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F16",
+   "text": "Past medical history: underactive thyroid (hypothyroidism), previously on thyroxine",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F17",
+   "text": "Not taking thyroxine anymore; stopped since changing doctor; unsure whether symptoms coincide with stopping",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "No blood test for a long time (none recently)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "No physical examination performed (remote consultation)",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F20",
+   "text": "Assessment: symptoms not a clear picture; palpitations are more typical of overactive than underactive thyroid, so picture unclear",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "Plan: general set of blood tests, including anaemia, kidney function, liver function, vitamin levels and others, to look for cause of low energy, low mood and weakness",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F22",
+   "text": "Physical examination to follow if bloods are clear; nothing in history urgently warrants examination now",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "Patient to call support on the 0300 number in the app to organise the blood test; doctor will provide the form",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F24",
+   "text": "Results will be followed by a text message telling patient to book an appointment",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F25",
+   "text": "Safety net: palpitations or chest pain is a medical emergency, go to A&E",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F26",
+   "text": "Safety net: contact the service if bowel habits change or he is being sick",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "Safety net: if feeling poorly, don't wait for the results text, get in touch again",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "Patient understood and agreed with the plan",
+   "section": "plan",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  }
+ ]
+}

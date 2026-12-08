@@ -1,0 +1,168 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "James is a 57-year-old male with a past medical history significant for coronary artery disease and lupus"
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "His bilateral knees have been sore in the last 3 to 4 days."
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "estimates he has roughly doubled his daily mileage as part of his regular workout"
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "He states his bilateral knees are equally painful."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "He notes stiffness and soreness in the morning and, by the end of the day, around dinner time, he feels the same sensation."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "his knees look a little inflamed in the morning and remain so, though less noticeably, by the afternoon"
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "He denies pain in any other joints including his elbows, wrists, or shoulders."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "The patient denies any other associated fatigue.  ... He denies fever"
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "He denies any injury to his knees, attributing the pain to repetitive motion."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "James had a coronary stent placed last year. He has since been taken off Plavix"
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "states he is compliant with his aspirin and Crestor"
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "reporting no problems whatsoever with the Crestor"
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "He denies chest pain or shortness of breath."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "The patient denies recent symptoms related to his lupus over the last year. His kidney function has been good historically."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "He denies fever, abdominal pain, nausea, and vomitting."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Afebrile. Blood pressure and heart rate within normal limits."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "2/6 systolic ejection murmur, stable and previously heard."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "Lungs are clear to auscultation bilaterally."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "Edema and slight erythema of bilateral knees."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "Slight effusion of the right knee with pain to palpation."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Slight effusion of the right knee with pain to palpation."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "Decreased range of motion in bilateral knees."
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "X-ray of the right knee is unremarkable. No bony abnormalities or fractures were noted."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "Electrocardiogram obtained prior to today's visit is unremarkable."
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "I am concerned this may represent a flare of his lupus"
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "We will order an autoimmune panel for further evaluation."
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "He is asymptomatic at this time. ... His recent EKG was unremarkable and his vital signs are good."
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "We will order a lipid panel and a repeat echocardiogram."
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "We will order a lipid panel and a repeat echocardiogram."
+  },
+  {
+   "id": "F30",
+   "status": "present",
+   "note_quote": "The patient had no questions regarding the plan. The nurse will be in shortly to check the patient out."
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "though this is not established at this stage",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "The doctor did not say the diagnosis was unestablished. This hedge is added wording, though it is consistent with 'concerned it might be'."
+  },
+  {
+   "note_quote": "His bilateral knees have been sore in the last 3 to 4 days.",
+   "kind": "temporal",
+   "weight": "peripheral",
+   "why": "The patient said the pain was worse ('more so') in the last 3-4 days. The note reads as if onset was 3-4 days ago. Its meaning is close but slightly shifted."
+  }
+ ]
+}

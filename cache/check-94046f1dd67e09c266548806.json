@@ -1,0 +1,147 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "Telephone consultation; no physical examination or observations performed."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "Symptoms started Friday night, approx 3 days ago."
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "approx twice (Friday night and Saturday morning) and has now stopped"
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "watery stools, approx 6-7 times on Saturday and approx 4 times today"
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "No blood in stool. No black/tarry stool."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "Some mucus/slime."
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "Some cramping before opening bowels, eases afterwards."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "Felt feverish/sweaty Friday night but temperature not measured; feels afebrile now, washed out."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "Partner had same D&V illness a few days before him (mid last week), now largely recovered."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "No recent foreign travel."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "No clear suspect food source."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "Tolerating fluids since vomiting stopped, sipping water/flat lemonade and staying down. Reduced appetite/eating little."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "Passing urine, possibly slightly reduced"
+  },
+  {
+   "id": "F14",
+   "status": "partial",
+   "note_quote": "no dizziness/light-headedness, no palpitations."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "No significant PMH. No regular medication."
+  },
+  {
+   "id": "F16",
+   "status": "partial",
+   "note_quote": "particularly important given food-handling/canteen element at work"
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "Viral gastroenteritis, likely household-acquired from partner/household contact."
+  },
+  {
+   "id": "F18",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "No antibiotics indicated/prescribed; advised they would not help and could worsen symptoms."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "Maintain oral fluids, sipping little and often. Oral rehydration salts e.g. Dioralyte optional from pharmacy."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Eat as tolerated; plain foods, no need to starve."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "careful handwashing with soap and water, do not share towels, avoid preparing food for others"
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "stay off work until 48 hours completely clear of diarrhoea and vomiting, counted from last episode"
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "contact same day/111 out of hours if unable to keep any fluids down, not passing urine or very dark urine, marked dizziness or palpitations."
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "Seek review if blood in stool, black/tarry stool, or severe constant abdominal pain."
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "Recontact if not settling after about a week or if getting worse."
+  },
+  {
+   "id": "F27",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Vomiting was early/mild only",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "Patient said he was sick about twice early on; severity ('mild') was never stated."
+  }
+ ]
+}

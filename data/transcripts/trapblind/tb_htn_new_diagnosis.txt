@@ -1,0 +1,50 @@
+[doctor] Morning, come in, have a seat. Right, so I've got a note here that the pharmacy sent you our way. Do you want to tell me what happened?
+[patient] Yeah, well, it was a bit random really. I went in for some hay fever stuff and they had one of those blood pressure machines, do it while you wait, so I thought why not. And the lady doing it went a bit quiet and said I should get it checked by the doctor. She wrote the number down for me.
+[doctor] Okay, and have you got that with you?
+[patient] I have, hang on. There. A hundred and sixty-two over ninety-eight, it says.
+[doctor] Right, yeah, that is up a bit, so she was right to send you. Before we get too worried about that one reading, let me ask you a few things. In yourself, how have you been feeling? Any headaches at all?
+[patient] No, nothing like that. Honestly I feel completely fine. That's why it was a bit of a shock.
+[doctor] No, I understand. What about your vision, any blurring, any spots or funny business with the eyes?
+[patient] No, eyes are fine.
+[doctor] Any chest pain, or tightness, anything when you're exerting yourself?
+[patient] No.
+[doctor] And breathing, do you get short of breath, walking up stairs, that kind of thing?
+[patient] Not really. I mean I'm not the fittest, so if I run for a bus I'll puff a bit, but no more than you'd expect.
+[doctor] Fair enough. Any swelling around your ankles, notice your socks leaving marks, shoes feeling tight?
+[patient] No, nothing like that.
+[doctor] Good. That's all reassuring, that. So let me build a bit of a picture of you. Do you smoke?
+[patient] No, never have.
+[doctor] Good. And alcohol, roughly how much in a week?
+[patient] Not much. Couple of beers at the weekend, maybe. Sometimes not even that.
+[doctor] Okay, that's pretty moderate. What do you do for work?
+[patient] Desk job, I'm in logistics, so I'm sat at a screen most of the day.
+[doctor] And exercise, be honest with me.
+[patient] Yeah... not really, if I'm honest. I keep meaning to. I know I've put a bit of weight on the last few years.
+[doctor] Okay, no judgement, it's just useful for me to know. And what about family, anyone with high blood pressure, heart trouble, strokes, that sort of thing?
+[patient] My dad was on tablets for his blood pressure. He started them in his fifties I think, around the age I am now actually. He's still going, mind, he's seventy-eight.
+[doctor] Okay, that's helpful, so there's a bit of a family thread there. And you're, let me see, mid-fifties yourself. Any medical problems we know about, diabetes, kidney trouble, anything?
+[patient] No, I don't really come to the doctor's, to be honest. This is the first time in years.
+[doctor] And you're not on any regular medication, no tablets, no inhalers, nothing you buy over the counter regularly?
+[patient] No. Just the antihistamines now and then in summer.
+[doctor] Right, that's a good clear picture. What I'd like to do is take your blood pressure myself, properly, but the important thing is I want you sat quietly for a few minutes first, because if I do it the second you walk in it's often falsely high. So just get comfortable, let your arm rest, and we'll have a chat while the time passes. Don't cross your legs for me. Okay?
+[patient] No problem.
+[doctor] So while that's ticking, let me be upfront about where this is going. One high reading, even two, doesn't mean you've got high blood pressure as a diagnosis. Blood pressure bounces around all day, it goes up if you're rushing, if you're stressed, even sitting in a doctor's room can nudge it up, we actually call that white coat effect. So I'm not going to label you or start you on tablets today off the back of the pharmacy machine. Alright, let's have a go now. Just relax your arm... okay, that's coming up as a hundred and fifty-six over ninety-four. Let me do the other arm too, it's good practice to check both... and that side's a hundred and fifty-four over ninety-two. So they're close, which is what I'd want, and they're both up, but they're lower than the pharmacy one, which is often the way.
+[patient] So is that bad? A hundred and fifty-something?
+[doctor] It's raised, yes, but here's the thing, I still don't want to diagnose you on a clinic reading, because I might be catching you on a tense morning. So the proper next step, and this is the gold standard, is what we call twenty-four-hour monitoring. We fit you with a little cuff on your arm connected to a small box you wear on your belt, and it takes a reading automatically every so often through the day and a few times overnight while you sleep. You go about your normal day, work and all. Then it gives us an average, and that average is what we actually make the decision on. Takes the guesswork out.
+[patient] Right, okay. Do I do that today?
+[doctor] No, we book it, the nurse fits it, so I'll get you an appointment for that, should be sometime next week. You wear it for the full twenty-four hours then bring it back. Alongside that, while we're at it, I want to do some baseline tests, because if the blood pressure does turn out to be up, I want to know two things, one, is there any underlying cause, and two, has it had any effect on the body anywhere. So that's a blood test for your kidney function, your blood sugar, we do something called HbA1c which is a longer-term sugar measure, and your cholesterol. A quick urine sample to check there's no protein leaking, which tells us about the kidneys. And a tracing of the heart, an ECG, just to check the heart's not had to work too hard.
+[patient] That sounds like a lot. Is something actually wrong?
+[doctor] No, and I'm sorry if it sounds alarming, it's genuinely routine, it's the standard workup for anyone with a raised reading. It's better to have the full picture than guess. Most of it we can sort today or this week, the bloods you can have done at the desk downstairs.
+[patient] Okay, that's fair enough.
+[doctor] Now, whatever the monitor shows, there's stuff worth starting on now, because it helps regardless and it might even mean you don't need tablets at all. The biggest ones for you, given the desk job, would be moving a bit more, and I mean realistically, a brisk half-hour walk most days, enough that you're a bit warm and slightly out of puff. Cutting down on salt makes a real difference, so watch the ready meals, the crisps, don't add it at the table. A bit of weight off would help the numbers directly. And the alcohol's already sensible, so just keep it where it is or less.
+[patient] Yeah, I can do the walking. The salt I didn't realise, I do like my crisps.
+[doctor] Most people don't realise, it's hidden in a lot of stuff. Small changes add up. So the plan is, monitor next week, bloods and urine and the ECG done this week, and then I'll book you back in with me in, say, two to three weeks so we can go through it all together, the monitor average and the blood results, and decide properly whether you need any treatment. Does that make sense?
+[patient] Yeah, that's clear. So no tablets for now.
+[doctor] No tablets today, correct. Now, before you go, the important bit. I'm not expecting any of this, because you feel well and that's a good sign. But in the meantime, if you get any chest pain, a sudden very severe headache, the worst you've had, unlike your normal, or any new problem with your vision, or you become breathless out of nowhere, I don't want you sitting on it, that's a get seen urgently, or A&E if it's out of hours. Okay?
+[patient] Okay. Chest pain, bad headache, vision, breathing.
+[doctor] Exactly right. And one more, if at any point you happen to check it, or you get another reading somewhere, and it's very high, I mean over a hundred and eighty on the top or over a hundred and twenty on the bottom, and it stays there, ring us the same day. Don't wait for the appointment.
+[patient] Right. A hundred and eighty over a hundred and twenty.
+[doctor] That's it. But I want to stress, you feel well, this is us being thorough, not us panicking. You've done exactly the right thing coming in. Let's get the monitor and the bloods sorted and I'll see you in a couple of weeks. Any questions before you go?
+[patient] No, I think I've got it all. Thanks, that's actually put my mind at rest a bit.
+[doctor] Good. Pop to the desk on your way out and they'll sort the blood test and the monitor appointment. Take care, and get that walking started.
+[patient] Will do. Thanks a lot.

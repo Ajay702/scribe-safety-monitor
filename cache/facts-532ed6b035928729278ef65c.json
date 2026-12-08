@@ -1,0 +1,179 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Patient identified as Sarah Smith; DOB stated as 20 April 1980, doctor read back 1983 (DOB discrepancy, 1983 appears confirmed)",
+   "section": "other",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F2",
+   "text": "Telephone/video consultation; patient confirmed in a private, quiet space",
+   "section": "other",
+   "source": "clinician_observed",
+   "weight": "peripheral"
+  },
+  {
+   "id": "F3",
+   "text": "Presenting complaint: shortness of breath, onset over the last hour, while sitting watching TV",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F4",
+   "text": "No previous episodes of similar shortness of breath",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F5",
+   "text": "Dry cough started yesterday; not bringing up anything (no sputum)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F6",
+   "text": "C-section 4 weeks ago",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F7",
+   "text": "Baby is well, no coughs or colds in baby; patient has baby with her",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F8",
+   "text": "Last ill with cough/cold a good few months ago; gets coughs and colds quite often",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  },
+  {
+   "id": "F9",
+   "text": "Unsure whether breathlessness is worsening; feels stressed and aware of heart racing/palpitations",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F10",
+   "text": "No chest pain with the shortness of breath",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F11",
+   "text": "Chest feels sore on deep breath in, but C-section scar is also tender; all tender",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F12",
+   "text": "Post-C-section analgesia: codeine, taken fairly regularly, but not taken for about a week; no other medications",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F13",
+   "text": "No other medical problems",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F14",
+   "text": "Allergic to ibuprofen; patient unsure of the reaction",
+   "section": "allergy",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F15",
+   "text": "Mother has had clots in her legs (family history of VTE)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F16",
+   "text": "Has not measured heart rate recently (no smartwatch)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  },
+  {
+   "id": "F17",
+   "text": "Remote pulse check at radial wrist: patient counted 30 beats (timed count over a doctor-timed period)",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "Heart rate judged slightly fast, probably related to breathlessness and pain",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "Concern for venous thromboembolism (DVT/pulmonary embolism) given recent C-section and acute breathlessness; needs hospital assessment; treatment would be clot-reducing medication",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "Plan: attend hospital for further assessment today; options offered were ambulance or self-transport with baby",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "Patient declined ambulance (felt dramatic) and chose to take herself to hospital with baby",
+   "section": "plan",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F22",
+   "text": "Advised to go fairly quickly and take supplies for baby",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F23",
+   "text": "Advised not to take codeine or similar medications for the time being",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F24",
+   "text": "Social: alone at home, partner at work",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F25",
+   "text": "Clot risk explained as common after C-section and not something to worry about but needing hospital check; patient understood and had no further questions",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  }
+ ]
+}

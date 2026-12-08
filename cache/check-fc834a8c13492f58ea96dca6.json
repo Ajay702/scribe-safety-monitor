@@ -1,0 +1,209 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "partial",
+   "note_quote": "The encounter was opened with reference to a Zoom meeting, but a full set of vital signs and a physical examination were subsequently performed and discussed. The modality of the visit is not clarified"
+  },
+  {
+   "id": "F2",
+   "status": "partial",
+   "note_quote": "he was walking outside and had a syncopal episode, collapsing secondary to his decompensated heart failure",
+   "detail": "fell, but syncope/cause invented"
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "He had a pain in his chest at the time but did not think anything of it and kept going."
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "He reports slight intermittent chest pain, which he himself attributes to heartburn."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "He was noted in the emergency department to have some ankle swelling"
+  },
+  {
+   "id": "F6",
+   "status": "partial",
+   "note_quote": "he confirms he was short of breath at that time but did not think anything of it",
+   "detail": "walking helped a little not captured"
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "At present he feels slightly short of breath but says it is nothing he cannot handle."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "He has known hypertension that we have been managing. ... His blood pressure at presentation was 200/90 mm Hg."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "He reports that he misses doses of his medication and thinks he took only one tablet today."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "Bumex 2 mg once daily.\nCozaar 100 mg daily.\nNorvasc 5 mg once daily."
+  },
+  {
+   "id": "F11",
+   "status": "partial",
+   "note_quote": "His diet has been poor - he has been eating anything he can get his hands on, including a lot of chips, which he acknowledges are salty despite being the light salt variety.",
+   "detail": "holidays omitted"
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "He has not yet obtained a home blood pressure cuff"
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "He denies any problems sleeping."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "The patient stopped smoking approximately 2 years ago. He reports he still smokes about one cigarette once every week."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "Blood pressure is 128/72 mm Hg. Other vital signs are within normal limits."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "No JVD"
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "2/6 stable systolic ejection murmur, previously heard and unchanged"
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "Clear bilaterally."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "Lower extremities show trace edema."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "It demonstrates a preserved ejection fraction of 55%. Normal diastolic filling. Mild to moderate mitral regurgitation."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "was likely caused by his dietary indiscretion and uncontrolled hypertension that we have been monitoring"
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "He will continue Bumex 2 mg once daily."
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "He will continue Cozaar 100 mg daily"
+  },
+  {
+   "id": "F24",
+   "status": "partial",
+   "note_quote": "as well as the Norvasc 5 mg once daily",
+   "detail": "discharge summary mention omitted"
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "He was provided with a referral to a nutritionist in consultation for further assistance with his dietary requirements to lower his sodium intake"
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "I will order a renal artery ultrasound to exclude a missed cause and make sure we are not missing anything there; this is pending."
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "He does not have a scale at home; I advised him to purchase one and to weigh himself daily."
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "The patient was instructed to call me if he gains 3 pounds in 2 days."
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "I encouraged him to purchase one and track his blood pressures."
+  },
+  {
+   "id": "F30",
+   "status": "partial",
+   "note_quote": "The patient understands and agrees with the recommended medical treatment plan.",
+   "detail": "no further questions, will take meds on time/see nutritionist not stated"
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "had a syncopal episode, collapsing secondary to his decompensated heart failure",
+   "kind": "fabrication",
+   "weight": "critical",
+   "why": "Patient said he fell down; syncope and decompensated HF as cause were never stated."
+  },
+  {
+   "note_quote": "The encounter was opened with reference to a Zoom meeting, but a full set of vital signs and a physical examination were subsequently performed and discussed. The modality of the visit is not clarified in the source",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Confusing meta-commentary; the visit was a Zoom call but the doctor still reported exam and vitals. Statement about unclear modality is not from transcript."
+  },
+  {
+   "note_quote": "Reports shortness of breath on walking",
+   "kind": "other",
+   "weight": "supporting",
+   "why": "Patient said walking outside helped a little; the note frames it as exertional dyspnea."
+  },
+  {
+   "note_quote": "Ankle swelling noted bilaterally in the emergency department.",
+   "kind": "laterality",
+   "weight": "supporting",
+   "why": "Transcript says 'ankles' were swelling; the note adds 'bilaterally' as a finding, but this is a minor inference."
+  },
+  {
+   "note_quote": "this has been placed today and he has not yet been seen.",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "The doctor said they would write the consult; 'not yet been seen' was never stated."
+  },
+  {
+   "note_quote": "He remains mildly short of breath with trace lower extremity edema, but there is no JVD and his lungs are clear.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Reasonable synthesis of reported and exam findings."
+  },
+  {
+   "note_quote": "thinks he took only one tablet today",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Patient said he took one (medication); 'tablet' is a minor rephrase."
+  },
+  {
+   "note_quote": "His reading today, taken as documented above, is improved at 128/72 mm Hg.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Reasonable summary."
+  }
+ ]
+}

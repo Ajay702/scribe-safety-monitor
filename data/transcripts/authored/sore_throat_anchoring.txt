@@ -1,0 +1,52 @@
+[doctor] Hiya, come in, take a seat. So it's Maya, is that right? And mum's with you today.
+[relative] Yeah, that's right. I'm her mum, Priya. I'm sure it's nothing really, I just couldn't get her into school this morning so I thought we'd best get it looked at.
+[doctor] No, that's absolutely fine, you've done the right thing coming. Maya, do you mind if I ask you the questions and you tell me how you're feeling? You're thirteen now, aren't you, so you'll know better than anyone what's going on.
+[patient] Yeah. It's mainly my throat. It's really sore.
+[doctor] Okay. And how long's it been sore for?
+[patient] Um, since Saturday I think? So like... three days.
+[relative] It was Saturday, yeah, she said her throat hurt at tea time.
+[doctor] Right, three days or so. And is it sore all the time, or just when you swallow?
+[patient] When I swallow it's the worst. It kind of hurts up into my ears a bit as well.
+[doctor] Okay, painful swallowing, going up to the ears, that's quite common with throats. Have you been able to eat and drink, or is it putting you off?
+[patient] I've been drinking but I didn't really want breakfast. It hurts to swallow toast and stuff.
+[doctor] But you are managing fluids, squash, water, that sort of thing?
+[patient] Yeah, I've been drinking loads actually.
+[doctor] Good, that's the main thing. Have you had a temperature, do you know? Felt hot and shivery?
+[relative] She was really warm Sunday night, I took it and it was, what, thirty-eight something. I gave her Calpol and it came down.
+[doctor] Okay so a fever around thirty-eight, settling with paracetamol. Any cough at all?
+[patient] No, not really. Maybe a tiny bit but no.
+[doctor] No runny nose, no real cold symptoms with it?
+[patient] No, it just came on as the throat.
+[doctor] Okay. And, Maya, any rash anywhere? Anything come up on your skin?
+[patient] No.
+[relative] No, nothing like that. Honestly I do think we might be wasting your time, it's probably just a virus going round, half her class has had it.
+[doctor] It might well be, and a lot of sore throats are exactly that. But it's worth me having a proper look and checking a few things, because every now and then they need a bit more than rest, so let's not assume. Maya, any tummy pain or feeling sick with it?
+[patient] My tummy's a bit funny but I'm not sick.
+[doctor] Alright. Have you had anything like this before, lots of tonsillitis when you were younger?
+[relative] She had her tonsils looked at, what, two years ago? But she's not had loads, no.
+[doctor] Okay. Any allergies to any medicines that you know of? Penicillin, anything like that?
+[relative] No, nothing. She's had antibiotics before fine.
+[doctor] And is she on any regular medication, anything at all?
+[relative] No, nothing regular. Just the Calpol the last couple of days.
+[doctor] Lovely. Right, Maya, can I have a look at your throat? Open up nice and wide for me, say "ahh"... that's it, good girl. And let me just feel your neck, pop your chin down... okay. Right, you can relax.
+[patient] Was it bad?
+[doctor] No, nothing scary. So I can see your tonsils are both quite red and swollen and there's some white spots, what we call exudate, on them. The glands in your neck at the front are up and a bit tender, which fits. Let me just feel your tummy quickly while you're here, lie back... any pain when I press? No? Good, that's soft and settled, no big spleen or anything. Let me pop this in your ear too and have a quick look... ears are fine, both sides clear.
+[relative] So it is just a throat thing then.
+[doctor] So here's where I've got to. Maya's got no cough, she's had a fever, her tonsils are swollen with pus on them, and her front neck glands are tender. When I add those up, that's actually a picture where the bacterial cause, strep, is more likely, so this isn't one I'd just send home as a definite virus. She ticks enough of the boxes that I think antibiotics are reasonable here.
+[relative] Oh, right. I really didn't think it'd be anything, I feel a bit silly now.
+[doctor] Please don't, that's literally my job to sort out the ones that need a bit more. You brought her in, that's the right call. So what I'd suggest is a course of penicillin, phenoxymethylpenicillin it's called, 500 milligrams four times a day, for ten days. The ten days matters, you have to finish the whole course even when she's feeling better in a few days, otherwise it can come back.
+[patient] Four times a day? Even at school?
+[doctor] I know it's a faff. So roughly morning, lunchtime, after school, and bedtime, spaced out. If lunchtime at school is impossible we can talk about an alternative, but four times is best if you can manage it. And keep the paracetamol going for the pain, that's fine alongside, and you can add ibuprofen too if the pain's not controlled, as long as she's eating something with it. Drink plenty.
+[relative] Okay. And she'll be alright for school?
+[doctor] Once she's been on the antibiotics twenty-four hours and feels up to it, she's fine to go back. The pus and the fever should start settling over two, three days.
+[patient] Can I still do football on Saturday?
+[doctor] If you're feeling better and you're eating and drinking normally, yeah. Let's see how you go. Now, the important bit, and I say this to everyone. Most likely she'll be a lot better in a few days. But I want you to know what would mean you need to come back or call urgently rather than wait. So: if she finds it hard to swallow her own saliva, if she starts drooling, if she can't open her mouth properly, if her voice goes muffled like she's got a hot potato in her mouth, or if you notice the swelling is much worse on one side than the other and she's really struggling, those can mean an abscess forming behind the tonsil and she'd need to be seen the same day, possibly at A&E.
+[relative] Right. That's the muffled voice and the drooling.
+[doctor] Exactly. And separately, if she develops difficulty breathing, a stiff neck, a rash that doesn't fade when you press a glass on it, or she becomes drowsy and hard to rouse, that's a 999 or A&E straight away, no waiting. I'm not expecting any of that, but I'd rather you knew.
+[relative] No, that's really helpful, thank you. I'll keep an eye.
+[doctor] And if she's just not improving at all after, say, three days of the antibiotics, or she's getting worse generally, ring us back and we'll have another look. The pharmacy across the road will have the prescription ready in about half an hour, I'll send it electronically now.
+[patient] Does it taste bad? The medicine?
+[doctor] It's alright, you can have it with a drink. You can take it with food too if it's easier on your tummy. Right, any questions from either of you?
+[relative] No, I think we're sorted. Thank you, I'm glad we came now.
+[doctor] You did the right thing. Finish the full ten days, watch for those things I mentioned, and come back if you're worried. Take care, Maya.
+[patient] Thanks. Bye.

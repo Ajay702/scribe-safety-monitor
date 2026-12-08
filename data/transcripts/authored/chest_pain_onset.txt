@@ -1,0 +1,131 @@
+[doctor] Morning, come in, have a seat. So I've got you down for some chest tightness - tell me a bit about what's been going on?
+
+[patient] Yeah, morning. So it's, um, it's a bit hard to say really. I get this sort of tightness across here, the middle of my chest, and it just comes and goes.
+
+[doctor] Okay. When did you first start noticing it?
+
+[patient] That's the thing, I couldn't honestly tell you exactly. It's been a while now, maybe a year? It's not like it suddenly started one day. It just sort of crept up.
+
+[doctor] Right, so gradual, hard to pin down a start date.
+
+[patient] Yeah, exactly. I sort of put it down to getting older, getting a bit out of shape.
+
+[doctor] And when it comes on, what's it like?
+
+[patient] It's like a, a tightness. Like a band, almost. Not really a pain as such, more a heaviness. Like someone's, you know, sitting on it a bit.
+
+[doctor] Mm. Does it go anywhere - up into the jaw, the arms, the back?
+
+[patient] No, no, it stays put. Just here in the middle.
+
+[doctor] And does anything bring it on?
+
+[patient] I think... maybe when I'm walking up the hill to the station? It's a bit of a slog, that hill. By the time I get to the top I'm a bit, you know, tight. But then I'm also puffed out, so I don't know if it's just that I'm unfit.
+
+[doctor] And if you stop at the top, what happens to the tightness?
+
+[patient] Yeah it... it does ease off after a minute or two if I stop.
+
+[doctor] Does it ever come on when you're just sitting still, watching telly?
+
+[patient] No, not really. It's more when I'm pushing myself. Or once or twice carrying the shopping in from the car.
+
+[doctor] How long does an episode last?
+
+[patient] Couple of minutes? It's not long. It settles.
+
+[doctor] Any other symptoms with it - short of breath, sweaty, feel sick, dizzy?
+
+[patient] A bit short of breath maybe, but again, I'm walking up a hill. No sweating or feeling sick or anything dramatic. I've never had to sit down on the floor or anything.
+
+[doctor] You said it's a touch more noticeable lately - can I just dig into that? Is it coming on with less than it used to? Like, would a flatter, shorter walk set it off now when it wouldn't have before?
+
+[patient] No, I don't think so. It's still the same hill, same sort of effort. Maybe I just notice it more because the wife's been on at me about it.
+
+[doctor] Okay. And how far can you get on the flat before it bothers you - or does it only show up on hills and stairs?
+
+[patient] On the flat I'm fine, honestly. I could walk all day on the flat. It's hills and stairs, and the shopping.
+
+[doctor] And it's not been waking you at night, or coming on at rest, sitting still?
+
+[patient] No, never at rest. Only when I'm doing something.
+
+[doctor] Good, that's reassuring - the fact it's stable, still takes the same effort, and never comes on at rest. If it had started coming on with less and less I'd be more worried. Right, a few background bits. Do you smoke?
+
+[patient] I do, yeah. Trying to cut down. About ten a day now, was more like twenty.
+
+[doctor] How long have you smoked for?
+
+[patient] Ooh, since my twenties. So a long time.
+
+[doctor] And alcohol?
+
+[patient] Few pints at the weekend. Nothing mad.
+
+[doctor] Any high blood pressure or high cholesterol that you know of?
+
+[patient] The blood pressure's been a bit up when I've had it checked, they mentioned it a couple of years back but I never went back about it. Cholesterol I'm not sure, I think it was borderline.
+
+[doctor] Okay. And in the family - anyone with heart trouble? Heart attacks, angina?
+
+[patient] My dad had a heart attack. He was, um, late fifties I think when he had the first one.
+
+[doctor] Right, that's important, thank you. Any regular medication?
+
+[patient] No, nothing regular. Just paracetamol now and then if I've got a headache.
+
+[doctor] Any allergies to medications?
+
+[patient] No, none that I know of.
+
+[doctor] And no diabetes that you're aware of?
+
+[patient] No. Not been told so anyway.
+
+[doctor] Okay. Let me have a quick listen and a feel. Pop your shirt up for me. ... Heart sounds fine. Chest is clear. ... Blood pressure's 148 over 90, so it's running a bit high. Pulse 76, regular. ... No swelling round your ankles, good. Is the tightness there at all right now?
+
+[patient] No, nothing now. I feel fine sat here.
+
+[doctor] Okay. So let me tell you where I'm at. I'm not going to put a firm label on this today, but I'll be straight with you - the way you describe it, tightness that comes on going up that hill or with the shopping and eases when you stop, plus the smoking, the blood pressure, your dad - that pattern does point towards the heart. So I'm going to take it seriously and treat it that way while we get it properly checked.
+
+[patient] Right. So it is my heart?
+
+[doctor] I can't say that for certain yet, and I'm not diagnosing you today - it could be the heart, it could be the gullet or the muscles. But it's likely enough that I'm not going to just sit on it. So a few things. First, an ECG today with the nurse - a tracing of the heart. I should say a resting one can come back normal even when something's going on, so a normal one won't fully settle it, but it's the right start.
+
+[patient] Okay.
+
+[doctor] Second, some bloods today - cholesterol, blood sugar, kidneys, full blood count. That fills in the risk side.
+
+[patient] Fine.
+
+[doctor] Third, I'm going to refer you to the rapid access chest pain clinic. These days the test they'll usually do is a CT scan of the heart - a CT coronary angiogram - which looks at the actual arteries. Not the treadmill test you might be thinking of, that's largely been dropped for this.
+
+[patient] Oh right, I thought it'd be a treadmill thing.
+
+[doctor] It used to be, yeah, but it's the CT scan now in most places. They'll confirm the exact test at the clinic.
+
+[patient] Okay. And in the meantime?
+
+[doctor] So here's the bit I do want to act on today. Because the picture's suggestive and you've got the risk factors, I'm going to start you on two things now rather than wait for every result. A low-dose aspirin, one a day, and a statin to bring the cholesterol down - those are standard when we're concerned about the heart, they don't wait for the scan. And I'm going to give you a GTN spray - that's a little spray under the tongue you use if you get the tightness. It can help settle it, and it's also a useful clue for us if it does.
+
+[patient] Right, okay. So I do take something.
+
+[doctor] You do, yeah. Two under the tongue if it comes on, sit down, and if it hasn't gone after a repeat dose that's a flag to get help. Now the red flags, this is important. If you get chest tightness or pain at rest, or it doesn't settle within fifteen minutes or with the spray, or it's much worse than usual, or with sweating, feeling sick, breathlessness that frightens you, or spreading to jaw or arm - that's 999, an ambulance, straight away. Don't drive yourself. If you're ever not sure but it's not that severe, ring 111. Alright?
+
+[patient] Yeah. Crikey. Understood.
+
+[doctor] I'm not trying to scare you, just want you to know. And the smoking - you know I'll say it - that's the single biggest thing you can change, so cutting down's good and I can refer you to the stop-smoking service if you'd like a hand.
+
+[patient] Yeah, maybe. The wife would be pleased.
+
+[doctor] I'll pop the details in. On the blood pressure - it's up today and it's been up before, so rather than leave it, I'll set you up for some home readings, a week or so, and we'll see where it sits before deciding anything on that.
+
+[patient] Okay.
+
+[doctor] So, to summarise: ECG and bloods today, aspirin and a statin starting now, GTN spray for if it comes on, referral to the chest pain clinic for the CT, home blood pressure readings, and I'll see you back in a couple of weeks when the results are in.
+
+[patient] Sounds sensible. Thank you, doctor.
+
+[doctor] No problem. And remember the red flags - any of that, it's 999. Take care.
+
+[patient] Will do. Thanks again.

@@ -1,0 +1,270 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Patient Shirley Taylor, DOB 5/4/1961, MRN 0000123, 60-year-old right-handed female, new patient",
+   "section": "history",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F2",
+   "text": "Referred by Dr. Jacob Ward for evaluation of bilateral hand numbness and tingling",
+   "section": "history",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F3",
+   "text": "Clinician personally reviewed CT brain with and without contrast dated 2/5/21: no metastatic disease, no acute intracranial abnormalities",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F4",
+   "text": "Numbness and tingling in both hands for a few weeks",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F5",
+   "text": "Symptoms noticed more after wrist fractures from car wreck last December, once they healed",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F6",
+   "text": "Wears splint on right wrist and sometimes the left too; right is worse; splint seems to help",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F7",
+   "text": "Both hands have worsened over the last month",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F8",
+   "text": "Mild neck stiffness",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F9",
+   "text": "Hit head in the accident; told it was a contusion",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F10",
+   "text": "Right side: tingling/numbness from middle and ring fingers up to the forearm",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F11",
+   "text": "Left side: tingling/numbness more in pinky and ring finger, not the middle finger",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F12",
+   "text": "Mainly soreness, sometimes throbbing; hands feel weaker, especially when using them; tingling is dull and more frequent, and when pain occurs the tingling goes away",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F13",
+   "text": "Symptoms worse at night and come and go through the day",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F14",
+   "text": "No definite loss of sensation; hands may be less sensitive than they should be but she can still feel",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F15",
+   "text": "Was given nerve pain medication but has not been taking it as prescribed",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F16",
+   "text": "Past medical history: chronic kidney disease, gout, hypertension, anxiety, GERD, diabetes",
+   "section": "history",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F17",
+   "text": "Patient clarifies she had pre-diabetes, controlled with diet change",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F18",
+   "text": "Taking carvedilol 25 mg twice daily for hypertension",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "Taking Lexapro 10 mg daily for anxiety",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "Allergy: sulfa drugs, causes rash",
+   "section": "allergy",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "No history of thyroid problems",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F22",
+   "text": "ROS constitutional: fatigue and weight gain",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F23",
+   "text": "ROS GI: excessive appetite and bloating",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F24",
+   "text": "ROS eyes: floaters",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F25",
+   "text": "ROS cardiovascular: shortness of breath and leg swelling",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F26",
+   "text": "ROS endocrine: positive for diabetes, always hungry",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F27",
+   "text": "ROS skin: nail bed trenches, dryness, itching",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F28",
+   "text": "ROS musculoskeletal: gout, muscle pain",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F29",
+   "text": "ROS neurological: paresthesia, bilateral hands",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F30",
+   "text": "Neuro exam: default normal except as noted; sensation normal except diminished pinprick in 3rd and 4th fingers on the right and 4th and 5th fingers on the left",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F31",
+   "text": "Reflexes 1+ and symmetric, 2+ at knees; toes down-going bilaterally",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F32",
+   "text": "Tinel's sign positive at both wrists and both elbows",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F33",
+   "text": "Assessment: bilateral carpal tunnel syndrome; question of bilateral cubital tunnel syndrome",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F34",
+   "text": "Clinician discussed impression with the patient",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F35",
+   "text": "Plan: schedule EMG/NCV; patient to return for EMG/NCV",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F36",
+   "text": "If symptoms do not resolve, consider hand clinic referral for possible symptomatic injections or carpal tunnel release surgery; she may pursue this through her current orthopedist",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F37",
+   "text": "Encouraged patient to wear her splints",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F38",
+   "text": "Clinician to look up the nerve pain medication the patient mentioned",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  }
+ ]
+}

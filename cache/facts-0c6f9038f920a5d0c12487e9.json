@@ -1,0 +1,179 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "24-year-old patient attending asthma review after reminder text; nearly cancelled as feels alright",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F2",
+   "text": "Chest tight when running for the bus and in cold weather; otherwise fine most of the time",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F3",
+   "text": "Uses blue salbutamol reliever most days, in the morning and when out and about; always carries it",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F4",
+   "text": "Night waking with cough/wheeze/tightness 1-2 nights a week; a couple of nights last week; takes blue inhaler and goes back to sleep",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F5",
+   "text": "Believed reliever use and night symptoms were normal for asthma",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F6",
+   "text": "Brown steroid preventer is prescribed and at home but taken poorly: about once or twice a week, sometimes not at all; uses it in bad spells then stops",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F7",
+   "text": "Patient doesn't feel the preventer does anything so forgets it; did not understand its role",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F8",
+   "text": "No known drug allergies",
+   "section": "allergy",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F9",
+   "text": "No other health conditions; takes no other regular medication besides the inhalers",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F10",
+   "text": "Non-smoker",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F11",
+   "text": "Inhaler technique observed poor: fast shallow inspiration and actuating a beat before inhaling, so drug hitting back of throat",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F12",
+   "text": "Technique much improved after coaching (slow steady breath, press as starting to inhale, deep breath, hold about 10 seconds)",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F13",
+   "text": "Speaking full sentences, not wheezy, not breathless at rest; not an acute attack today",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F14",
+   "text": "Asthma not well controlled: reliever most days plus night waking 1-2 nights/week",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F15",
+   "text": "Poor control attributed to poor preventer adherence and poor inhaler technique",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F16",
+   "text": "Counselled that preventer calms airway inflammation and must be taken daily even when well; reliever only works in the moment",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F17",
+   "text": "Continue same brown preventer, no step-up today; two puffs twice a day, every day, morning and night, with spacer and corrected technique",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "Spacer added to prescription and sent to patient's pharmacy, available this afternoon",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "Continue blue reliever as needed; expect use to fall as preventer takes effect",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "If control still poor despite daily preventer with good technique, step up, most likely to combination inhaler (steroid plus long-acting bronchodilator)",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "Written personalised asthma action plan to be printed and given to patient (daily inhalers, worsening actions, when to seek help)",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F22",
+   "text": "Safety-net: call 999 if reliever not lasting 4 hours, needing it more and more, breathless at rest, or unable to speak full sentences; don't wait for a GP appointment",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "Patient accurately repeated back the 999 safety-net advice (reliever not lasting four hours, can't talk, breathless at rest)",
+   "section": "safety_net",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F24",
+   "text": "Follow-up in 4 weeks to review preventer use and technique, peak flow, night waking, and decide on step-up; patient to book on way out",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F25",
+   "text": "Patient agreed to take preventer daily and give it a proper go",
+   "section": "plan",
+   "source": "patient_reported",
+   "weight": "supporting"
+  }
+ ]
+}

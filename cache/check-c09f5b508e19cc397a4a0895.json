@@ -1,0 +1,179 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "Adult patient with headache for approximately 2 days."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "Headache was already present on waking yesterday morning; onset not witnessed/felt as patient was asleep."
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "Patient genuinely unable to say whether onset was sudden/thunderclap or gradual"
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "unable to say if this is the worst headache ever as does not normally get headaches/no clear comparison."
+  },
+  {
+   "id": "F5",
+   "status": "partial",
+   "note_quote": "Pain mainly at back of head radiating into neck.",
+   "detail": "all over omitted"
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "Constant pressure-type pain, non-throbbing."
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "Largely unchanged over last 2 days."
+  },
+  {
+   "id": "F8",
+   "status": "partial",
+   "note_quote": "Paracetamol and ibuprofen have given only partial/temporary relief."
+  },
+  {
+   "id": "F9",
+   "status": "partial",
+   "note_quote": "No nausea or vomiting."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "No visual disturbance: no blurring, diplopia or blind spots."
+  },
+  {
+   "id": "F11",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "No focal neurological symptoms: no weakness, numbness, speech disturbance or confusion."
+  },
+  {
+   "id": "F13",
+   "status": "contradicted",
+   "note_quote": "Current fever, no rash."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "no rash"
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "Neck aches but no frank stiffness; able to move neck"
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "No recent head injury."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "No regular medications and no anticoagulants/blood thinners."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "NKDA."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "no sharp pain on flexion"
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "BP normal."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Fundoscopy normal with no papilloedema/swelling."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "Eye movements normal. Face symmetrical. Power normal and equal bilaterally."
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "Neck moves without meningism-type stiffness."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "Afebrile, no rash reported/seen."
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "Most likely benign headache, e.g. tension-type... Normal examination does not rule out serious cause, including subarachnoid haemorrhage."
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "Urgent same-day referral to acute medical team for further assessment today... Hospital team to consider CT head"
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "To phone and send referral during consultation. Patient advised to attend hospital today"
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "not to drive; partner to take."
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "Safety-net: call 999 immediately if sudden much-worse/worst-ever headache, vomiting, neck stiffness, visual change, weakness/numbness/slurred speech, drowsiness/confusion, or seizure."
+  },
+  {
+   "id": "F30",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F31",
+   "status": "present",
+   "note_quote": "May continue paracetamol within recommended dose limits... nothing has been ruled out yet today."
+  },
+  {
+   "id": "F32",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Current fever, no rash.",
+   "kind": "negation_flip",
+   "weight": "critical",
+   "why": "Patient denied fever and feeling feverish; the note states current fever, contradicting the history and the exam (afebrile)."
+  },
+  {
+   "note_quote": "Patient advised to attend hospital today, not to drive; partner to take.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The doctor asked about someone to take them, but did not explicitly advise not to drive; this is a reasonable inference."
+  }
+ ]
+}

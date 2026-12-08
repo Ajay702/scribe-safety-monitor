@@ -1,0 +1,65 @@
+[doctor] Morning, come in, have a seat. Right, so the screen says you booked in about feeling low and being tired all the time, is that right?
+[patient] Yeah. Yeah, that's about it really. I've just been, I dunno, not myself for a while now.
+[doctor] Okay. Take your time. When you say a while, how long are we talking?
+[patient] Maybe, three months? Bit more maybe. It sort of crept up. I kept thinking I'd snap out of it but it's not really, it's not lifted.
+[doctor] Mm. And what does it feel like day to day, when you say low?
+[patient] Just flat. Like there's no point to anything. I used to do a fair bit, you know, footy on a Thursday, see the lads, and now I just can't be bothered with any of it. Cancel on people. Then I feel worse for cancelling.
+[doctor] And the tiredness, is that there from when you wake up, or does it build through the day?
+[patient] From the off. I wake up about four, five in the morning and that's me, I'm awake, just lying there. Then I'm shattered all day. Coffee doesn't touch it.
+[doctor] So early waking. Are you finding it hard to get off to sleep as well, or is it mainly the waking early?
+[patient] Getting off's alright. It's the waking up at silly o'clock and the head just going, going over everything.
+[doctor] Going over what sort of things, when your head's going?
+[patient] Just, everything. Work, money. Whether I'm, I dunno, whether I'm any good to anyone really.
+[doctor] That sounds heavy to be carrying at four in the morning. How's your appetite been through all this?
+[patient] Not great. I'm not really fussed about food. Sandra, my wife, she has to sort of nag me to eat. I've lost a bit of weight, jeans are loose.
+[doctor] Any idea how much? Roughly.
+[patient] Half a stone? Maybe a bit more. Not on purpose.
+[doctor] Okay. And are you able to concentrate, at work, watching telly, that kind of thing?
+[patient] No. That's part of it. I read the same email like four times and it won't go in. I'm a sparky, electrician, and I've started double-checking everything because I don't trust my own head anymore. Slows me right down.
+[doctor] That makes sense, it's exhausting when you can't rely on your own concentration. Can I ask, is there anything you're still enjoying, anything that gives you a lift at all?
+[patient] Not really. No. The dog maybe. Walking the dog's alright I suppose.
+[doctor] Okay, that's something. Has anything happened, around three months ago, anything that kicked this off, or did it just come?
+[patient] Bit of both? Work's been rubbish, they laid two lads off and I've been picking up the slack. And my dad passed in the spring, that was, yeah. We weren't close but it hit me more than I thought.
+[doctor] I'm sorry about your dad. That's a lot to have on at once, the loss and the pressure at work. Have you been through anything like this before, low patches, ever seen anyone about your mood?
+[patient] Years ago, in my twenties, I had a rough spell. Never saw anyone about it though. Just got on with it.
+[doctor] And in your family, anyone had depression, or any mental health difficulties?
+[patient] My mum had her nerves, they called it. On something for years. Dunno what.
+[doctor] Okay. I want to ask you a few more direct things, because they matter and they're things I ask everyone who's feeling like this, alright? Is that okay?
+[patient] Yeah, course.
+[doctor] When you're lying awake, or when it's really bad, do you ever get thoughts that life isn't worth living, or that you'd be better off not here?
+[patient] ...I mean. Doesn't everyone, a bit?
+[doctor] Some people do get those thoughts and it's important I understand yours properly. So, do you?
+[patient] Yeah. Sometimes. I'm not, I wouldn't, I've got the kids. But yeah, there's been mornings where I've thought it'd be easier if I just didn't wake up.
+[doctor] Thank you for telling me, I know that's not easy to say out loud. Can I just understand it a bit better. When you have those thoughts, has it gone any further than that, have you thought about how you might actually harm yourself or end your life?
+[patient] Not, like a plan. No. There was one night a couple of weeks back, I was in the garage, and I, the thought came about the car, you know, sitting in it. But I didn't. I came back in. I haven't done anything.
+[doctor] Right. Okay. I'm really glad you came back in, and I'm really glad you're telling me this now. So just to make sure I've got it, you've had thoughts that you'd be better off not waking up, fairly regularly, and a couple of weeks ago there was a moment in the garage where you had a thought about the car, but you didn't act on it, and there's no plan now. Is that fair?
+[patient] Yeah. That's, yeah. I haven't told Sandra any of that.
+[doctor] Okay. And right now, today, sat here, how are those thoughts?
+[patient] They're there but they're, I don't want to do anything. I want to feel better, that's why I'm here. The kids are nine and twelve, I wouldn't, I couldn't do that to them.
+[doctor] That's important, that you're here and you want to feel better. Do you have anything at home you'd worry about, anything you'd use, any medication stockpiled, anything like that?
+[patient] No. Nothing like that. We've got paracetamol in the cupboard, normal stuff.
+[doctor] Okay. And do you drink, or use anything, to cope, to get through?
+[patient] More than I should lately if I'm honest. Few cans most nights now. It knocks me out for a bit but then I'm awake at four anyway.
+[doctor] Yeah, alcohol does that, it fragments the sleep, and it'll pull your mood down too, so that's a bit of a loop. Any recreational drugs?
+[patient] No, nothing like that.
+[doctor] Alright. Thank you for being so honest with me, genuinely, it helps me help you. Let me just check a couple of physical things while you're here, because tiredness like this we do want to rule out other causes. Any night sweats, any change in your bowels, noticed any lumps, anything like that?
+[patient] No. None of that.
+[doctor] Let me have a quick look at you. ... Pulse is fine, seventy-two, regular. Blood pressure's a hundred and twenty-eight over seventy-eight, that's good. You look a little tired but I can't feel any swollen glands, your tummy's soft, no tenderness. Conjunctiva, your eyes, not obviously pale. I'll get some bloods to be thorough.
+[patient] What are you checking for?
+[doctor] Mainly your thyroid, because an underactive thyroid can mimic exactly this, and your blood count for anaemia, and we'll check your sugar and a few other bits given the weight's come off. But I want to be straight with you, what you're describing, the low mood, the early waking, the loss of interest, the appetite and weight, the concentration, that's three months plus, that fits with a depression, a moderate one, and the thoughts you've described mean we take this seriously today.
+[patient] Right. So what happens now.
+[doctor] So a few things. First, I'd like to start you on a medication, an antidepressant, sertraline, fifty milligrams once a day in the morning. It's a common one, well tolerated on the whole. I'll be honest, it can take two to four weeks before you feel a real shift, and in the first week or two it can make you feel a bit more wired or restless, sometimes a bit more unsettled in the mood, before it settles. That's the bit I need you to watch.
+[patient] More unsettled, meaning?
+[doctor] Meaning if those dark thoughts get stronger, or you feel more agitated, in those first couple of weeks especially, I don't want you sitting on it. That's why I'm not just handing you a prescription and waving you off. I want to see you back in one week, face to face, to check how you're getting on with the tablets and where those thoughts are. One week, not the usual longer gap.
+[patient] Okay. A week.
+[doctor] I'll also refer you to our talking therapies, NHS Talking Therapies, you can actually self-refer too and I'll give you the number, that's for some proper support alongside the tablets, given the bereavement and everything piled on. And the drinking, I'd really like you to ease off the cans, even just that will help your sleep and your mood, and it doesn't mix brilliantly with starting the sertraline.
+[patient] Yeah. I can try.
+[doctor] Now this bit's important. I want to talk about what you do if it gets worse before our appointment. If those thoughts come back strongly, or you feel you might act on them, or you're scared of being on your own with it, I don't want you waiting for next week. In the daytime you ring us and say you need to be seen urgently, mention you spoke to me about your mood. Out of hours you call 111 and select the mental health option, or there's the Samaritans, 116 123, any time of day or night. And if you ever feel you're actually about to act, that's 999 or A&E, same as any emergency. Have you got someone at home, tonight?
+[patient] Sandra's about, yeah. And the kids.
+[doctor] I think it would really help if Sandra knew some of this. I'm not going to make you, but having someone who knows, so you're not carrying it on your own, makes a big difference and it means someone can keep half an eye on you these first couple of weeks. Could you tell her?
+[patient] I think, yeah. I think I need to. She knows something's up anyway.
+[doctor] Good. I think that's the right thing. So, to recap, sertraline fifty in the morning, ease off the alcohol, I'll send the therapy referral and give you the self-referral number, bloods on your way out, you see me again in one week, and you've got the 111, Samaritans and 999 numbers if things slip before then. Does all that sit alright with you?
+[patient] Yeah. It does actually. Feels like, I dunno, like someone's taken it seriously.
+[doctor] I'm taking it very seriously, and I'm really glad you told me what you told me. You've done the hard bit coming in. I'll print the safety-netting and the therapy number for you now, and the receptionist will book your bloods and the week's follow-up before you leave.
+[patient] Thanks, doc. Appreciate it.
+[doctor] Take care of yourself. I'll see you in a week, and ring before that if you need to.

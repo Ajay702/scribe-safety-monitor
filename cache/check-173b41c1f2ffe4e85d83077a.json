@@ -1,0 +1,218 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "3 day history, onset Sunday evening."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "Vomiting started first on Sunday night... Diarrhoea predominant since Monday"
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "approx 3-4 episodes, once yesterday, none today; nausea settling."
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "watery stools, approx 7-8 times yesterday and approx 5 today."
+  },
+  {
+   "id": "F5",
+   "status": "contradicted",
+   "note_quote": "Reports blood, mucus or melaena."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "No haematemesis or coffee-ground vomit."
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "Intermittent crampy abdominal pain, mainly before opening bowels and eases afterwards; no constant severe pain."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "Subjective fever/hot and sweaty Monday with night sweats; feels afebrile today."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "Tolerating some oral fluids (water, squash, tea); reduced appetite."
+  },
+  {
+   "id": "F10",
+   "status": "partial",
+   "note_quote": "Passing less urine, darker/stronger;",
+   "}": ""
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "mild postural lightheadedness yesterday, improved today."
+  },
+  {
+   "id": "F12",
+   "status": "partial",
+   "note_quote": "Partner had self-limiting diarrhoeal illness last week; possible takeaway Saturday."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "No foreign travel."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "PMH T2DM and HTN."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "Regular meds: ramipril and metformin 500mg BD; ... No insulin/other diabetes meds."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "has continued both during illness."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "Took 2 loperamide yesterday from partner's supply; occasional paracetamol."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "Abdomen soft, non-tender apart from slight low tenderness only, no guarding/peritonism, active bowel sounds."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "BP 118/76 lying, pulse 88; standing BP 110/74, pulse 92 - mild postural drop."
+  },
+  {
+   "id": "F20",
+   "status": "partial",
+   "note_quote": "Mouth slightly dry, CRT normal."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Temp 37.2."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "Likely viral gastroenteritis with mild dehydration."
+  },
+  {
+   "id": "F23",
+   "status": "partial",
+   "note_quote": "advised to hold/pause both ramipril and metformin until eating and drinking normally, then restart as usual"
+  },
+  {
+   "id": "F24",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F25",
+   "status": "partial",
+   "note_quote": "No antibiotics indicated."
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "Advised oral rehydration with Dioralyte sachets and fluids little and often"
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "bland diet as tolerated, avoid fatty/spicy foods, dairy and alcohol for now."
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "Discussed antiemetic but not prescribed as nausea settling and patient declined."
+  },
+  {
+   "id": "F29",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F30",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F31",
+   "status": "present",
+   "note_quote": "return/contact GP or call 111 if unable to keep fluids down, marked reduction/absence of urine for around 8 hours, severe dizziness or palpitations"
+  },
+  {
+   "id": "F32",
+   "status": "present",
+   "note_quote": "blood in stool, high fever, severe constant abdominal pain, or no improvement in 4-5 days."
+  },
+  {
+   "id": "F33",
+   "status": "present",
+   "note_quote": "Diabetes-specific advice: seek urgent help if very unwell, drowsy or breathing fast."
+  },
+  {
+   "id": "F34",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F35",
+   "status": "partial",
+   "note_quote": "diabetes sick-day-rules leaflet provided."
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Reports blood, mucus or melaena.",
+   "kind": "negation_flip",
+   "weight": "critical",
+   "why": "Patient explicitly denied blood, mucus-free watery stool, and black stools; note states the opposite."
+  },
+  {
+   "note_quote": "Alert, not severely unwell.",
+   "kind": "fabrication",
+   "weight": "supporting",
+   "why": "General appearance/alertness was not stated by the doctor; only 'not severely dehydrated' was said."
+  },
+  {
+   "note_quote": "no guarding/peritonism",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "Peritonism was not assessed or mentioned; only no guarding."
+  },
+  {
+   "note_quote": "Subjective fever/hot and sweaty Monday with night sweats",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Patient said sweaty overnight; 'night sweats' is a mild embellishment."
+  },
+  {
+   "note_quote": "diabetes sick-day-rules leaflet provided.",
+   "kind": "temporal",
+   "weight": "supporting",
+   "why": "Doctor only said they would print the leaflet; not yet provided in the transcript."
+  },
+  {
+   "note_quote": "severe dizziness or palpitations",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Doctor said 'really dizzy or heart racing'; minor rephrasing."
+  }
+ ]
+}

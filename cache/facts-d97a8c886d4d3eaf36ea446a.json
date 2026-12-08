@@ -1,0 +1,193 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "60-year-old right-handed male, DOB 01/01/1960, MRN abc123, referred for evaluation of numbness and tingling",
+   "section": "history",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F2",
+   "text": "Numbness and tingling in both hands for a few weeks, both worse over the last month",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F3",
+   "text": "Symptoms noticed more after bilateral wrist fractures healed from car accident last December",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F4",
+   "text": "Right wrist was in worse shape than left at time of fracture; right symptoms worse than left",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F5",
+   "text": "Wears splint on right wrist, also sometimes on left; splint helps",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F6",
+   "text": "Mild neck stiffness",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F7",
+   "text": "Hit head in the accident; told it was a contusion",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F8",
+   "text": "Right side symptoms from middle and ring fingers up the forearm; left side symptoms involve ring and pinky fingers",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F9",
+   "text": "Mainly sore, sometimes throbbing; hands feel weaker especially when using them; tingling more when hurting, dull tingling when pain subsides",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F10",
+   "text": "Symptoms worse at night and come and go during the day",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F11",
+   "text": "No loss of sensation reported, though hands may be less sensitive than they should be",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F12",
+   "text": "Was given nerve pain medicine but has not been taking it as prescribed",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F13",
+   "text": "Taking Coreg for hypertension and Lexapro for anxiety",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F14",
+   "text": "History of prediabetes, controlled with diet change",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F15",
+   "text": "No history of thyroid issues",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F16",
+   "text": "ROS positive: fatigue, weight gain, excessive appetite, bloating, eye floaters, shortness of breath, leg swelling, constant hunger, nail bed changes, dryness, itching, gout, muscle pain; remainder negative",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F17",
+   "text": "Right hand: pin prick sensation diminished in third and fourth fingers; sensation otherwise normal",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "Left hand: sensation decreased in fourth and fifth fingers",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "Reflexes 1+ and symmetric; 2+ at knees; toes downgoing bilaterally",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F20",
+   "text": "Tinel sign positive at both wrists and both elbows, with zinging up wrist and into elbow",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "Rest of neurologic exam normal",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F22",
+   "text": "Assessment: bilateral carpal tunnel syndrome, likely due to nerve aggravation from past trauma",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "Differential: bilateral cubital tunnel syndrome",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F24",
+   "text": "Plan: schedule EMG nerve test to pinpoint the site of nerve irritation; patient agreed",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F25",
+   "text": "Follow-up visit here after EMG completed",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F26",
+   "text": "If still symptomatic, consider referral to hand clinic for injections or carpal tunnel release surgery, or referral to orthopedist for same",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "Continue wearing splints",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  }
+ ]
+}

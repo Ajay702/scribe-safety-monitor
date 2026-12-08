@@ -1,0 +1,137 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "44-year-old female, Mrs. Anderson, presenting with left shoulder pain",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F2",
+   "text": "Pain duration: one week",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F3",
+   "text": "Pain is severe ('paining a lot')",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F4",
+   "text": "Onset after gymnastics class; possibly toppled into a weird position / certain move, thinks she went overboard",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F5",
+   "text": "Took Tylenol for two to three days with no help at all",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F6",
+   "text": "Past surgery on left arm; patient asked if relevant",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F7",
+   "text": "Pain on moving the left shoulder forward/up and backward on examination; any movement of left shoulder hurts",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F8",
+   "text": "X-ray reviewed: no broken bone or fracture",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F9",
+   "text": "Assessment: probable joint injury/strain of the left shoulder, mild",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F10",
+   "text": "Past left arm surgery does not seem related to the current pain",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F11",
+   "text": "Ibuprofen 600 mg three times a day for one week",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F12",
+   "text": "If still painful, use ice or heat pad for pain relief",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F13",
+   "text": "Rest left arm while healing; use right hand instead for at least three to four weeks",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F14",
+   "text": "No carrying heavy weights",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F15",
+   "text": "Return if pain still present after about three weeks for further assessment",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F16",
+   "text": "Repeat x-ray at follow-up possibly, depending on progress over next three weeks",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F17",
+   "text": "Alternative NSAIDs mentioned: Advil or Aleve (in response to patient asking about more pain)",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F18",
+   "text": "Medications and procedures ordered as discussed",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F19",
+   "text": "Patient asked whether she can call or book earlier than three weeks if pain worsens; no explicit answer given",
+   "section": "safety_net",
+   "source": "patient_reported",
+   "weight": "supporting"
+  }
+ ]
+}

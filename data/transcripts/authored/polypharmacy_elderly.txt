@@ -1,0 +1,42 @@
+[doctor] Morning, come on in, have a seat. Just give me a second to pull your record up. Right, so you're booked in for one of our medication reviews today. We try to do these every year or so, just to go through everything you're taking, make sure it's all still doing what it should and nothing's causing you any bother. How does that sound?
+[patient] Yes, that's fine. My daughter said I should come, she sorts my tablets into the little box for me, the one with the days on it.
+[doctor] Oh that's a good system, the blister-box type thing. So let me just run through what I've got on the screen and you tell me if it matches up, alright? So I've got you down for amlodipine, that's a five milligram one, for your blood pressure. Are you taking that?
+[patient] Yes, the little white one, I have that of a morning.
+[doctor] Lovely. And then there's atorvastatin, twenty milligrams, that's your cholesterol one, at night usually.
+[patient] That's right, I take that one before bed. I've been on that one a fair time.
+[doctor] Do you remember roughly how long? Years, months?
+[patient] Ooh. The statin, maybe a couple of years, I think? I couldn't tell you exactly, love, I'm not very good with the dates. A good while anyway.
+[doctor] No, that's alright, don't worry, I'm not going to hold you to it. And then I've got omeprazole, twenty milligrams, that's the stomach one, protects your stomach lining.
+[patient] Yes, I have that one too. That's for the indigestion, the doctor before put me on that.
+[doctor] Perfect. Now, there's one more here. You were on bendroflumethiazide, that's a water tablet, also for the blood pressure. But I can see a note that says that one was stopped. Is that right, you're not taking the water tablet anymore?
+[patient] No, no, they took me off that one. The other doctor said I didn't need it, or it wasn't agreeing with me, something like that. I was on the water tablet for a fair while before that, mind.
+[doctor] Okay, so just to be totally clear, you've stopped the bendroflumethiazide, the water tablet, and you're not taking it at all now?
+[patient] That's right. It's not in my box anymore. My daughter took it out.
+[doctor] Great, thank you. So the ones you are actually taking now are the amlodipine, the atorvastatin and the omeprazole. Three tablets.
+[patient] Yes, three. That sounds about right.
+[doctor] Good. Now, while you're in, is there anything bothering you? Any new symptoms, anything you've noticed?
+[patient] Well, now you mention it, my ankles have been a bit puffy. Both of them. My daughter noticed it, said my socks were leaving marks. It's not painful or anything, just swollen looking by the evening.
+[doctor] Right, both ankles, swelling up through the day, marks from your socks. Any pain in them, any redness, one bigger than the other?
+[patient] No, no pain. Both about the same. Just puffy.
+[doctor] And how about your breathing, any breathlessness? Can you do your usual walking, get up the stairs?
+[patient] No, I'm alright with all that. I do my bits round the house, get to the shop and back.
+[doctor] Any chest pain at all, any tightness?
+[patient] No, nothing like that. My chest's fine.
+[doctor] No waking up in the night short of breath, no need for extra pillows?
+[patient] No, I sleep alright. One pillow, same as always.
+[doctor] That's reassuring. Let me just have a quick look at those ankles while you're here. Pop your feet up for me... right. Yes, I can see what you mean, there's a bit of puffiness both sides, it's what we call pitting, see, when I press it leaves a little dip for a second. No redness, both legs warm, pulses are fine. That's quite symmetrical, both sides the same.
+[patient] Is it serious? My daughter was worried it was my heart.
+[doctor] So I understand the worry, but actually the picture doesn't point to your heart. Your breathing's fine, no chest pain, you're sleeping flat, and both ankles are the same. When it's the heart you'd often see other things alongside. The thing that's really jumping out at me is the amlodipine. That blood pressure tablet, the swelling of the ankles is one of its commonest side effects, it's very well known for it. It makes the little blood vessels relax and fluid pools at the ankles.
+[patient] Oh, I didn't know a tablet could do that.
+[doctor] It's really common, you're not the first today, honestly. So what I'd like to do, rather than just adding another tablet to deal with the swelling, is switch you off the amlodipine onto a different blood pressure tablet that doesn't tend to do this. I'm thinking of one called an ACE inhibitor, lisinopril, or something in that family. So we'd stop the amlodipine and start the new one in its place.
+[patient] So I stop the white one?
+[doctor] So here's the plan, and I'll write it all down for you and your daughter. I'm not going to change anything on your box today. Before we start the new tablet, I want a quick blood test, just to check your kidneys and your salts, because with that new type of tablet we like to see those numbers first and then again a week or two after starting. So for now, keep taking the amlodipine as normal, and we'll make the swap once the bloods are back.
+[patient] Right, so I just carry on as I am for now.
+[doctor] That's right. We'll get the blood test done in the next few days, I'll get that form to you, and once it's back we'll start the new tablet and stop the amlodipine at the same time.
+[patient] And the swelling will go down?
+[doctor] It usually settles over a couple of weeks once the amlodipine's stopped. In the meantime, putting your feet up when you're sitting helps. Now, I do want to mention a few things to watch for, just in case. If the swelling suddenly gets much worse, or it becomes one leg much more than the other, especially with pain or it going red or hot, I want you to ring us, because a one-sided painful swollen leg is a different thing we'd want to see quickly. And if you ever get breathless, chest pain, or you're waking up at night fighting for breath, that's one to ring us or 999 about, don't sit on it.
+[patient] One leg worse than the other, or getting breathless. Right.
+[doctor] That's the main ones. And when you do start the new tablet, some people get a little dry cough with it, and I'd want those kidney bloods checked after, but we'll go through all that when we start it. For now, anything you wanted to ask?
+[patient] No, I think that's clear. I'll wait for the blood test and carry on as I am.
+[doctor] You've got it spot on. I'll do the blood form now and pop a note for the receptionist. Take care, and tell your daughter the ankles are very likely just the tablet, nothing sinister.
+[patient] Thank you, doctor. Bye now.

@@ -1,0 +1,193 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "Ashley James (DOB 27/12/2006) is a 14-year-old female, previously healthy, who is here for evaluation of abnormal renal ultrasound with atrophic right kidney."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "extreme right-sided abdominal pain, severe enough that she was bent over in pain; the family initially assumed appendicitis"
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "they treated her for a stomach virus and administered fluids prior to sending her home. The next day, the patient's pain was more severe."
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "an ultrasound and additional testing was performed which revealed that one kidney was larger than the other"
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "her right kidney was nonfunctioning, atrophic, and smaller than her left kidney"
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "cysts \"or something\" on her kidney and ovaries and possibly other sites... Her lymph nodes were swollen, and some infection was found."
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "The patient came to Atlanta, remained here for 4 days, was evaluated and treated with subsequent improvement of her symptoms."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "She has not vomited since, but abdominal pain has persisted."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "ongoing significant abdominal pain, together with burning particularly associated with eating. On direct questioning today the patient reports her stomach hurts only a little and burns a little."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "believed by prior clinicians to have been caused by some severe infection"
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "When the patient was 4 years old, she was hospitalized 3 or 4 times, sometimes for up to 3 days each time... recurring for approximately 2 months and then it spontaneously resolved."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "The family asked whether the kidney might need to be removed."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "Pepcid 40 mg once daily. Claritin for allergies."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "There were no difficulties during the pregnancy with her or during delivery."
+  },
+  {
+   "id": "F15",
+   "status": "partial",
+   "note_quote": "Renal disease runs in the accompanying parent's family - that parent's father, aunt and cousins all have kidney problems. Maternal or paternal line not established"
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Posterior Urethral Valves. Obstructive Neuropathy. Chronic Kidney Disease, dialysis dependent. Failed Renal Transplant. Deceased at 47 of a massive myocardial infarction while on dialysis - death was not caused by dialysis."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "Great Aunt (that grandfather's sister): End Stage Renal Disease. Chronic Kidney Disease stage 5. Diabetes. Hypertension. All adult onset."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "Grandmother (accompanying parent's mother): Breast cancer."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "She has previously been seen by gastroenterology and by genetics; the genetic panel performed showed no clinically significant mutations."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "She reports intermittent hesitancy, stating it is sometimes hard to start her urinary stream."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Ashley denies hematuria."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "burning on urination after certain drinks such as soda, so the patient drinks only water or Gatorade."
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "The patient plays on softball team and is interested in joining a drill team over the summer."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "Well-appearing female adolescent, sitting comfortably in no acute distress... Lungs and heart auscultated and sound normal. Exam otherwise within normal limits."
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "Her kidney function and blood pressure look good."
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "Her right kidney is smaller, which is making the left kidney work harder and may be causing the left kidney to appear bigger."
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "Ashley is at higher risk of hypertension and proteinuria, which will need to be followed annually."
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "Nothing further is to be done today - management is surveillance only"
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "Yearly ultrasound to monitor the size of both kidneys and their overall function. Also, on an annual basis I recommend completion of a urinalysis... and blood pressure checks."
+  },
+  {
+   "id": "F30",
+   "status": "present",
+   "note_quote": "The patient should avoid use of nonsteroidal anti-inflammatory medications such as ibuprofen and use Tylenol instead."
+  },
+  {
+   "id": "F31",
+   "status": "present",
+   "note_quote": "stay well hydrated, avoiding dehydration... especially while participating in sports, by consuming at least 2 L of water per day."
+  },
+  {
+   "id": "F32",
+   "status": "present",
+   "note_quote": "importance of a healthy diet and remaining active"
+  },
+  {
+   "id": "F33",
+   "status": "present",
+   "note_quote": "can instead follow up with her primary care physician or an adult nephrologist closer to home."
+  },
+  {
+   "id": "F34",
+   "status": "present",
+   "note_quote": "The family were advised to call this service or her primary care physician with any further questions, or if symptoms worsen."
+  },
+  {
+   "id": "F35",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "the side was not specified to the family at that time",
+   "kind": "fabrication",
+   "weight": "supporting",
+   "why": "Nobody in the transcript says whether the side was or wasn't specified at that visit."
+  },
+  {
+   "note_quote": "no decision has been made regarding removal of the kidney",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "The doctor never discussed removal. The note adds this statement itself, though it is consistent with the surveillance-only plan."
+  }
+ ]
+}

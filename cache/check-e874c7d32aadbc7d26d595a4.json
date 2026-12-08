@@ -1,0 +1,137 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "partial",
+   "note_quote": "Pt stated DOB 20/04/1980. NB clinician read-back after inaudible turn said \"nineteen eighty three\" - discrepancy not confirmed by pt"
+  },
+  {
+   "id": "F2",
+   "status": "partial",
+   "note_quote": "Oex Remote telephone consultation, no examination possible."
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "SOBAR while watching tv, at rest, acute onset over the last hour."
+  },
+  {
+   "id": "F4",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "Cough 1/7 previously, unproductive."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "C section 4 weeks ago."
+  },
+  {
+   "id": "F7",
+   "status": "partial",
+   "note_quote": "take baby plus supplies for baby."
+  },
+  {
+   "id": "F8",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "Progression uncertain - pt says \"no, I mean I don't know\". Palpitations - aware of heart beating more than normal, feeling stressed by it."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "No chest pain, but chest sore on deep inspiration"
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "pt attributes to generalised tenderness incl. C section scar."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "Codeine post-section - only post-operative medication... Taken fairly regularly, but none for ~1 week."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "PMHx nill - though reply ambiguous"
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "Allergies to ibuprofen - reaction unknown to pt."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "Mother hx of clots on legs."
+  },
+  {
+   "id": "F16",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "Pt self-counted own radial pulse at LEFT wrist = 30 beats over clinician-timed interval"
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "Impression: running slightly fast, likely 2ary to SOB and pain."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "?VTE - PE or DVT... raised as concern to exclude given recent C section + rapid recent onset SOB."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "Further examination and investigation in acute setting. Ambulance offered - declined by pt"
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "declined by pt as \"a bit dramatic\"; will self-transport"
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "advised to go fairly quickly and take baby plus supplies for baby."
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "Advised to withhold codeine for the time being pending hospital assessment."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "Alone at home with 4/52 old baby; partner at work."
+  },
+  {
+   "id": "F25",
+   "status": "partial",
+   "note_quote": "Explained possible clot in legs/lungs, common post-section, treatable if found."
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Alone at home with 4/52 old baby",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "Baby's age was never stated; it was inferred from the C-section date."
+  }
+ ]
+}

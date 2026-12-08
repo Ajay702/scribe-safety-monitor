@@ -1,0 +1,56 @@
+[doctor] Hi there, come in, have a seat. So what's brought you in today?
+[patient] Yeah, so, it's a bit hard to explain really. I keep getting these episodes where my chest goes really tight and my heart starts racing, like properly pounding. And I get a bit short of breath with it. It's freaking me out a bit, to be honest.
+[doctor] Okay, that does sound unpleasant. Let's go through it properly. When you say your chest goes tight and your heart races, can you talk me through a typical episode? What happens first?
+[patient] Um, so it kind of comes on quite quickly. My chest gets tight, like a band around it almost, and then I notice my heart going really fast, and then I start breathing fast and I can't seem to get a proper breath. And my fingers go all tingly, like pins and needles, especially around the same time.
+[doctor] Tingling in the fingers, okay. And how long does one of these episodes last, roughly?
+[patient] Maybe ten minutes? Sometimes a bit longer, like twenty. Then it sort of settles by itself.
+[doctor] So ten to twenty minutes, and it eases off on its own without you having to do anything in particular?
+[patient] Yeah. I usually just sit down and try to ride it out and eventually it goes.
+[doctor] Alright. And when did all this start? When was the first time you noticed one?
+[patient] Honestly, I don't know. A few months ago maybe? It's hard to say. I can't really pin down a first time, it sort of crept up. I didn't think much of the early ones.
+[doctor] That's completely fine, lots of people can't put an exact date on it. So a few months, give or take, and it's been coming and going since. Is there anything you've noticed that sets one off? Anything happening around the time they come on?
+[patient] I think it's usually when I'm stressed. Like I've got a big deadline at work, or, I had one during an exam revision week and that was a bad one. So yeah, stress seems to be a thing.
+[doctor] That's a really useful observation. Do they ever come on when you're exerting yourself, when you're running for a bus, going up stairs, anything physical like that?
+[patient] No, not really. It's not when I'm doing exercise. It's more when I'm just sitting there worrying about stuff.
+[doctor] Okay, so not brought on by exertion, that's an important one. Have you ever actually blacked out or passed out with one of these, or felt like you were about to?
+[patient] No, I've never fainted. I feel a bit dizzy and weird sometimes but I've never actually gone.
+[doctor] Right, dizzy but no actual blackout. Any actual pain in the chest, like a crushing pain, or pain going down your arm or into your jaw?
+[patient] No, it's more tightness than pain. It doesn't go anywhere, it's just sort of in the middle.
+[doctor] And no nausea, no breaking out in a cold sweat with it?
+[patient] No, nothing like that.
+[doctor] Good. Any cough, any wheeze, any problems with your breathing in between the episodes?
+[patient] No, in between I'm totally fine. It's just when it hits.
+[doctor] Okay. Let me ask you a bit about the rest of life, because it can all be connected. How's your sleep at the moment?
+[patient] Bad, honestly. I'm finding it really hard to get off to sleep, my brain just won't switch off. And then I'm knackered the next day.
+[doctor] Sorry to hear that. And caffeine, how much coffee or energy drinks, that sort of thing, in a day?
+[patient] Quite a lot. I probably have, like, four or five coffees? More if it's a busy day. I kind of run on it.
+[doctor] Four or five, sometimes more, okay. That's worth us coming back to. And alcohol?
+[patient] I don't drink in the week really. But at the weekend I'll have a fair bit, like, to switch off after the week. Probably more than I should, if I'm honest.
+[doctor] Okay, thanks for being straight with me, that's helpful. And how are things in yourself generally, mood-wise? You mentioned worrying a lot.
+[patient] Yeah, I'd say I'm a worrier. Work's been really full on. I wouldn't say I'm depressed or anything, but I'm wound up a lot of the time.
+[doctor] That makes sense. Any family history of heart problems, anyone young in the family with heart trouble or who died suddenly?
+[patient] No, nothing like that that I know of.
+[doctor] And are you on any regular medication, or do you use any recreational drugs at all? No judgement, it just helps me.
+[patient] No regular meds. And no, I don't do any of that.
+[doctor] Any allergies to medicines?
+[patient] No, none.
+[doctor] Right, thank you. That's a really thorough picture. Let me examine you, if that's alright. I'll check your pulse and blood pressure, listen to your heart and your chest, and I've got the machine to do your oxygen levels. Pop your arm out for me.
+[patient] Sure.
+[doctor] Okay... so your blood pressure is fine, that's 122 over 76. Your pulse is 74 and it's nice and regular, no skipped beats while I'm feeling it. Oxygen level is 99 percent, that's perfect. Let me have a listen... heart sounds are normal, I can't hear any murmurs. And your chest, take some deep breaths for me... that's clear, both sides, no wheeze. Your calves aren't swollen or tender. So examining you right now, everything is reassuringly normal.
+[patient] Okay, that's good. So what do you think it is?
+[doctor] So I'll be honest with you about where my thinking is. Putting it all together, the way these come on with stress, the tightness, the racing heart, the fast breathing and the tingling in your fingers, and the fact they last ten or twenty minutes and settle on their own, the most likely explanation by some way is that these are anxiety-related episodes, what we'd call panic attacks. The tingling fingers in particular tend to come from breathing too fast during one. So that's my leading thought.
+[patient] Right, okay. That kind of makes sense actually.
+[doctor] But, and this is important, I don't want to just slap a label on it and send you out the door. It's a likely explanation, not a confirmed one. Your heart racing deserves to be taken seriously, so what I'd like to do is a couple of basic checks to make sure we're not missing anything with your heart or anything else, like your thyroid, which can sometimes cause exactly these kinds of symptoms.
+[patient] Okay, yeah, I'd feel better knowing.
+[doctor] So I'm going to arrange an ECG, that's the heart tracing, just a baseline recording of your heart's rhythm. And some blood tests, including your thyroid, a full blood count to check you're not anaemic, and your glucose. Those aren't done today, I'll get them booked, the ECG you can have done here with the nurse and the bloods at the same visit or just after. Once those are back we'll have a much clearer picture.
+[patient] How long does that take?
+[doctor] We should have the ECG straight away and the bloods back within a week or so. If anything on them needs acting on, we'll call you. If they're all normal, which I suspect they will be, then that really supports the anxiety picture and we focus on managing that.
+[patient] Okay. And in the meantime, is there anything I can do?
+[doctor] Yes, a few things. The caffeine is a big one, four or five coffees a day is genuinely enough to make your heart race and make you feel wired and anxious, so I'd really encourage you to cut right down, gradually so you don't get headaches. The weekend drinking can actually make anxiety worse the next day too, so easing off there will help. And working on sleep will make a difference. On the anxiety itself, I'd strongly suggest looking at talking therapy. You can actually refer yourself to NHS talking therapies, I'll give you the details, you don't need to wait for me. And there are some good self-help resources and breathing techniques for the moment an attack hits, which can genuinely cut them short.
+[patient] That sounds good. I didn't realise I could refer myself.
+[doctor] You can, it's straightforward, I'll write it down for you. Now, I want to be clear about when you should seek help sooner. If you get chest pain that's different from this, a heavier or crushing pain, especially if it spreads to your arm or jaw, or comes on when you're exerting yourself, or if you actually black out and pass out, or if an episode is just not settling like they usually do, then I don't want you sitting at home riding it out. That's when you call 999 or get to A and E, because we'd need to rule out the heart there and then.
+[patient] Okay, that's clear. Different pain, passing out, or it not going away.
+[doctor] Exactly. I'm not expecting any of that, given how reassuring everything is today, but I'd always rather you knew. Come back and see me once the ECG and bloods are done and we'll go from there. And if things are getting worse or you're really struggling in the meantime, book back in sooner.
+[patient] Will do. Thank you, that's really helped actually.
+[doctor] No problem at all. Let's get those checks done and take it from there. Take care.
+[patient] Thanks. Bye.

@@ -1,0 +1,173 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "partial",
+   "note_quote": "Pt gave age 32; DOB not obtained.",
+   "_": ""
+  },
+  {
+   "id": "F2",
+   "status": "partial",
+   "note_quote": "Remote consultation- video lost early on, continued audio-only with pt's agreement, so no examination performed."
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "pt describes 'weird' episodic symptoms that he cannot explain himself... initially agreed with 'about a month', then estimated 1.5-2 months himself"
+  },
+  {
+   "id": "F4",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "episodes of unilateral right hand/arm loss of feeling and pins and needles (pins and needles confined to the hand)"
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "with some arm and leg weakness... lasting 3-4 days"
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "leg weakness (side of leg not specified) and gait disturbance noticed by his colleague lasting 3-4 days... normally fit and well between episodes"
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "occurring with increasing frequency- initially once a week to once a month, now a couple of times a day"
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "then estimated 1.5-2 months himself"
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "also generally tired, weak and nauseated over this period"
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "in the last couple of days unable to hold his coffee cup and slightly harder to drink, during episodes only"
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "no dysphagia currently, though describes a sensation of something in his throat during episodes"
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "no dysphasia"
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "no visual symptoms during episodes (wears glasses)"
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "symptoms not present now"
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Father had an operation to the side of his neck to reduce stroke risk"
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "no Pmhx of CVA/TIA... PMHx: no other illnesses"
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "normal diabetes/ cholesterol/ BP checks when screened after his father's operation"
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "Aspirin 75mg OD on his own accord, self-started after his father's operation on the basis of something he read online... never previously discussed with a GP"
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "Allergies: penicillin (only)"
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Non smoker"
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "pt is a medical doctor, plastic surgeon, lives with wife"
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "no ideas or concerns of his own as to the cause"
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "so no examination performed"
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "presumptive/ working diagnosis TIAs- to be excluded rather than established, despite young age"
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "needs to be seen urgently in TIA clinic- will send referral now. Clinic expected to call within 1-2 days; today is Wednesday, ie seen by Thurs/Fri."
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "Carotid USS +/- brain imaging anticipated at clinic"
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "PALS no and TIA clinic no to be left in these consultation notes... ring the clinic himself later today (after waiting an hour or two) or tomorrow am to confirm he is in the system and booked in"
+  },
+  {
+   "id": "F29",
+   "status": "partial",
+   "note_quote": "If any prolonged symptoms occur- to attend A/E asap"
+  },
+  {
+   "id": "F30",
+   "status": "partial",
+   "note_quote": "to contact us again if any delay or he is not called"
+  },
+  {
+   "id": "F31",
+   "status": "present",
+   "note_quote": "not an immediate emergency today"
+  },
+  {
+   "id": "F32",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "no change made today",
+   "kind": "fabrication",
+   "weight": "supporting",
+   "why": "The doctor never discussed the aspirin or said whether it should be changed or stopped. The note presents this as a decision made in the consultation."
+  }
+ ]
+}

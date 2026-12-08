@@ -1,0 +1,109 @@
+{
+ "rule": "critical",
+ "threshold": 8.0,
+ "det": 0.7046979865771812,
+ "fa": 0.14545454545454545,
+ "scenario": {
+  "per_week": 40,
+  "q0": 0.313,
+  "q1": 0.6,
+  "change_week": 12,
+  "weeks": 26
+ },
+ "p0": 0.32049774252593044,
+ "p1": 0.4810006101281269,
+ "h": 7.5,
+ "sim": {
+  "false_alarm": 0.0085,
+  "detected": 0.9915,
+  "weeks_median": 3,
+  "weeks_p90": 5
+ },
+ "grid": [
+  {
+   "per_week": 20,
+   "q1": 0.45,
+   "false_alarm": 0.02875,
+   "detected": 0.97125,
+   "weeks_median": 14,
+   "weeks_p90": 31
+  },
+  {
+   "per_week": 20,
+   "q1": 0.6,
+   "false_alarm": 0.03375,
+   "detected": 0.96625,
+   "weeks_median": 5,
+   "weeks_p90": 9
+  },
+  {
+   "per_week": 20,
+   "q1": 0.8,
+   "false_alarm": 0.045,
+   "detected": 0.955,
+   "weeks_median": 2,
+   "weeks_p90": 4
+  },
+  {
+   "per_week": 40,
+   "q1": 0.45,
+   "false_alarm": 0.03125,
+   "detected": 0.96875,
+   "weeks_median": 9,
+   "weeks_p90": 18
+  },
+  {
+   "per_week": 40,
+   "q1": 0.6,
+   "false_alarm": 0.045,
+   "detected": 0.955,
+   "weeks_median": 3,
+   "weeks_p90": 5
+  },
+  {
+   "per_week": 40,
+   "q1": 0.8,
+   "false_alarm": 0.03875,
+   "detected": 0.96125,
+   "weeks_median": 2,
+   "weeks_p90": 3
+  },
+  {
+   "per_week": 60,
+   "q1": 0.45,
+   "false_alarm": 0.04125,
+   "detected": 0.95875,
+   "weeks_median": 6,
+   "weeks_p90": 12
+  },
+  {
+   "per_week": 60,
+   "q1": 0.6,
+   "false_alarm": 0.02875,
+   "detected": 0.97125,
+   "weeks_median": 2,
+   "weeks_p90": 4
+  },
+  {
+   "per_week": 60,
+   "q1": 0.8,
+   "false_alarm": 0.04125,
+   "detected": 0.95875,
+   "weeks_median": 1,
+   "weeks_p90": 2
+  }
+ ],
+ "year": {
+  "per_week": 40,
+  "q1": 0.6,
+  "false_alarm": 0.045,
+  "detected": 0.955,
+  "weeks_median": 3,
+  "weeks_p90": 5
+ },
+ "alarm": 15,
+ "plan": {
+  "n_for_5pt": 331,
+  "n_for_10pt": 83
+ }
+}

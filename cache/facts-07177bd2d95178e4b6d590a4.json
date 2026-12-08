@@ -1,0 +1,263 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Right shoulder pain for about 6 weeks, maybe a bit more",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F2",
+   "text": "Gradual onset over a couple of weeks, aching then worsening; no sudden onset",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F3",
+   "text": "Painter and decorator; recent big exterior job on a three-storey house with lots of overhead work and ladders using a roller",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F4",
+   "text": "No fall, wrench or specific injury",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F5",
+   "text": "Pain at the outer shoulder/top of arm, sometimes radiating a little down the arm but not past the elbow",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F6",
+   "text": "Worse with reaching up, especially out to the side or overhead",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F7",
+   "text": "Worse lying on it at night; wakes him from sleep",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F8",
+   "text": "Eased by resting with arm down by side; ibuprofen when bad takes the edge off",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F9",
+   "text": "No neck pain or stiffness",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F10",
+   "text": "No pins and needles, numbness or tingling in arm or hand",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F11",
+   "text": "No weakness, dropping things or arm giving way; more painful than weak",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F12",
+   "text": "No unintentional weight loss",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F13",
+   "text": "No fevers or night sweats",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F14",
+   "text": "No other joint pain or swelling; only the shoulder affected",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F15",
+   "text": "No previous problems with either shoulder; first episode",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F16",
+   "text": "No regular medications",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F17",
+   "text": "No known allergies",
+   "section": "allergy",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "Right-hand dominant; pain has significantly slowed him at work",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F19",
+   "text": "Inspection of both shoulders: no obvious swelling, no muscle wasting, symmetrical",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "Palpation: no heat or swelling, no tenderness over the acromioclavicular (collarbone) joint",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F21",
+   "text": "Painful arc on active abduction: catches mid-range, eases towards the top",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F22",
+   "text": "Resisted external rotation reproduces pain",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "Passive range of movement full with much less pain",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F24",
+   "text": "Neck moves fully and painlessly; no features of cervical or nerve root origin",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F25",
+   "text": "Diagnosis: rotator-cuff-related shoulder pain (subacromial pain syndrome), overuse/overload from repetitive overhead work",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F26",
+   "text": "Rotator cuff tear not suspected: no weakness or wasting",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F27",
+   "text": "Advised to ease off sustained overhead work where possible, get colleague to cover high overhead sections, or break up with rests; patient will try but work is stretched",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "Regular paracetamol, taken regularly rather than only when pain is bad",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F29",
+   "text": "Topical anti-inflammatory gel rubbed into the shoulder, available over the counter at pharmacy",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F30",
+   "text": "Physiotherapy referral for structured rotator cuff strengthening programme, to be sent today",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F31",
+   "text": "Home exercises while awaiting physio: pendulum exercise and wall slides, little and often, within comfort, nothing causing sharp pain; patient agrees to do evenings",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F32",
+   "text": "Review in about 6 weeks",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F33",
+   "text": "If not improved at review despite rest, gel and exercises, consider steroid injection into the shoulder",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F34",
+   "text": "Safety net: sudden loss of power or inability to lift the arm, return sooner",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F35",
+   "text": "Safety net: constant unremitting night pain regardless of position, return promptly rather than wait 6 weeks",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F36",
+   "text": "Safety net: feeling generally unwell or fevers, return promptly",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F37",
+   "text": "Patient verbalised understanding of safety-net advice (sudden weakness, constant night pain, feeling unwell)",
+   "section": "safety_net",
+   "source": "patient_reported",
+   "weight": "supporting"
+  }
+ ]
+}

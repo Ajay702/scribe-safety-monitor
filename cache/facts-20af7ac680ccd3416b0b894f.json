@@ -1,0 +1,221 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Presenting complaint: shortness of breath, slowly worsening over the last couple of weeks, markedly worse in the last few days",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F2",
+   "text": "Exercise tolerance reduced: normally walks to the shops without problem, now has to sit down to catch breath; now breathless just about the house",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F3",
+   "text": "Patient is worried about the breathlessness and that heart failure is getting worse",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F4",
+   "text": "Known heart failure, diagnosed a while ago; was breathless at diagnosis and medicine helped",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F5",
+   "text": "No chest pain",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F6",
+   "text": "Dry cough, not too troublesome",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F7",
+   "text": "Feeling a little run-down, otherwise pretty normal",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F8",
+   "text": "Both ankles swollen for the last few days; ankles also swelled last time heart failure was a problem",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F9",
+   "text": "No palpitations (\"not really\")",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F10",
+   "text": "No fevers",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F11",
+   "text": "Appetite and oral intake fine",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F12",
+   "text": "Passing urine OK; usually passes a lot of urine since starting the diuretic",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F13",
+   "text": "Past history: 'small heart attack' about five years ago with chest pain, admitted to hospital a few days, recovered, well since; exact diagnosis not remembered, told it was more than angina",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F14",
+   "text": "No other medical problems",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F15",
+   "text": "Medication: Furosemide, dose not remembered (currently one tablet a day per clinician)",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F16",
+   "text": "Medication: Aspirin (dose not stated)",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F17",
+   "text": "Medication: Bisoprolol (clinician initially suggested metoprolol; patient confirmed bisoprolol); dose not clear in audio",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "No known allergies",
+   "section": "allergy",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "Family history: father died of heart attack in his early sixties; mother has osteoporosis and is alive",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F20",
+   "text": "Social: lives alone with two cats; works part-time as a lorry driver, day shifts only, no night work; exhausting when working",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F21",
+   "text": "Worried that if he gets more unwell he won't be able to work properly",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F22",
+   "text": "Ex-smoker, about a pack a day for about 25 years; does not drink alcohol",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F23",
+   "text": "Exercise: walks to the shops at least once a day, no other exercise",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  },
+  {
+   "id": "F24",
+   "text": "Examination: chest, oxygen saturations and blood pressure all OK (no values stated)",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F25",
+   "text": "Assessment: likely flare-up (decompensation) of heart failure",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F26",
+   "text": "Plan: increase Furosemide from one tablet a day to one tablet twice a day (two tablets a day) for the first few days",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "Plan: blood tests including full blood count (anaemia) and kidney function",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "Plan: arrange echocardiogram, likely to take one to two weeks; patient has had one before at diagnosis",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F29",
+   "text": "Follow-up: review with the doctor in about one week; patient agreed to plan",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F30",
+   "text": "Safety net: phone sooner if more breathless, more unwell, or chest pain, palpitations or dizziness; can have a phone chat",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F31",
+   "text": "Consultation by remote/video link with poor connection; patient had no further questions",
+   "section": "other",
+   "source": "clinician_observed",
+   "weight": "peripheral"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+[doctor] Morning, come in, have a seat. Right, so what's brought you in today?
+[patient] Well, it's this dizziness. It's been going on a couple of weeks now and it's, honestly it's a bit alarming when it happens. The room just spins.
+[doctor] Okay. Let's get to the bottom of it. When you say the room spins, do you mean things are actually moving around you, like you've just got off a roundabout, or is it more a feeling of being light-headed, like you might faint?
+[patient] No, it's definitely spinning. Like the room's whirling round. It's not a faint feeling, I've never gone off or anything. It's the whole room going round.
+[doctor] That's a helpful distinction, thank you. And how long does each episode last, roughly? If you had to put a time on it.
+[patient] Not long at all, that's the odd thing. Seconds really. Less than a minute, always. It comes on hard and then it settles.
+[doctor] Okay, so short-lived, under a minute. And is there anything that sets it off, have you noticed a pattern to when it happens?
+[patient] Yeah, that's the thing, I have. It's when I move my head a certain way. First time it happened I was turning over in bed, rolled onto my side and woah, off it went. And then, this'll sound daft, I was at the hairdresser's having my hair washed, leaning back over the sink, and it went again.
+[doctor] That doesn't sound daft at all, that's actually really useful.
+[patient] And reaching up. We've got a high shelf in the kitchen, I looked up to get something down and there it was again. So it's the head movements, definitely.
+[doctor] Right. Turning in bed, tipping your head back, looking up. And in between the episodes, when your head's still, how do you feel then? Back to normal?
+[patient] Pretty much. Maybe a tiny bit unsteady, like I'm slightly aware of my balance, but basically fine. It's only when I move that it kicks off.
+[doctor] Okay, good. Now I want to ask you about your hearing and your ears. Have you noticed any change in your hearing, either side gone muffled or dull?
+[patient] No, hearing's fine.
+[doctor] Any ringing in the ears, buzzing, that sort of thing?
+[patient] No, nothing like that.
+[doctor] No pain in the ears, no discharge, nothing coming out of them?
+[patient] No, no. Ears feel completely normal.
+[doctor] Good. And any headaches with this? Anything severe or unusual?
+[patient] No headache, no.
+[doctor] Any problems with your vision, double vision, anything going blurry or dark?
+[patient] No.
+[doctor] Any trouble with your speech, has anyone said you've sounded slurred, or any difficulty getting words out?
+[patient] No, nothing like that.
+[doctor] And any weakness or numbness anywhere, in your face, an arm or a leg, any pins and needles?
+[patient] No, none of that. It really is just the spinning when I move my head.
+[doctor] That's reassuring to hear. Have you had any falls with it, or any blackouts, any moments where you've lost consciousness?
+[patient] No, I've not fallen. I tend to grab something and just wait for it to pass. And I've not blacked out, no.
+[doctor] Okay. Have you started any new medication recently, or changed any doses?
+[patient] No, nothing's changed. I'm on the same as always, just the blood pressure tablet and the statin.
+[doctor] Right, nothing new there. And has anything like this happened before, going back further?
+[patient] No, this is new. First time I've had anything like it.
+[doctor] Okay. Well, let me examine you and check a few things, and I think I'll have a fairly good idea of what's going on. First I'm going to check your blood pressure sitting down, and then I'll have you stand up and check it again standing, because a drop in pressure when you stand can sometimes cause dizziness and I want to rule that out. So just pop your arm out for me... okay, that's a good reading sitting. Now if you can stand up for me... and I'll take it again after a minute or so... right. That's fine, there's no significant drop there, so this isn't your blood pressure falling when you stand.
+[patient] Oh, that's good.
+[doctor] Now, the most useful test for what I think this is involves lying you down fairly quickly with your head turned and tipped back over the edge of the couch. It might briefly bring on the spinning, and I want you to keep your eyes open so I can watch your eyes, because that tells me a lot. It'll pass in under a minute. Is that alright?
+[patient] Yeah, go on. As long as you know what you're doing.
+[doctor] I do, and I'll be holding your head the whole time. So we'll turn your head to the right first, and lie you straight back... keep your eyes open, look ahead... there we go.
+[patient] Oh, oh that's it, that's it going now, that's the spinning.
+[doctor] Just stay with me, keep looking ahead, it'll settle in a few seconds. I can see your eyes doing exactly what I'd expect. And, settling now?
+[patient] Yeah. Yeah, it's going off. Gosh, that's exactly what it feels like at home.
+[doctor] Good. Let me sit you back up gently. Now I'll do the same to the left side just to compare... turning your head left, lying back... anything?
+[patient] No. No, nothing that time.
+[doctor] Right, that's what I wanted to see. And I've just checked your eye movements, your face, your arms and legs for strength and coordination while you're here, and all of that's completely normal. So let me tell you what I think this is.
+[patient] Please do.
+[doctor] This is something called BPPV, benign paroxysmal positional vertigo. It's a real mouthful, but it's actually very common and, as the name says, it's benign. What happens is you get tiny crystals in the balance part of your inner ear, and they come loose and end up in one of the little canals where they shouldn't be. So when you move your head a certain way, they shift and send your balance system a false signal that you're spinning. That's why it's so tied to head position, and why it's brief, and why your hearing's completely untouched. And from that test, it's your right ear, the back canal.
+[patient] Right. So it's not anything serious, in my head or anything?
+[doctor] No. And I want to be clear, there's nothing here that makes me think you need a scan. The pattern is so classic, brief, positional, no hearing change, and a normal neurological exam, that a scan wouldn't add anything. The good news is there's a very effective thing I can do right now.
+[patient] Oh, brilliant.
+[doctor] It's called an Epley manoeuvre. It's basically a sequence of head and body movements that uses gravity to roll those crystals back out of the canal to where they can't cause trouble. It takes a couple of minutes. You might feel the spinning during it, that's actually a sign it's working. Shall we?
+[patient] Yes, let's do it.
+[doctor] Good. So I'll take you back down the same way, head to the right... hold there... now I'm turning your head the other way slowly... and now I'm going to roll you onto your side, keep your head where I've put it... and now sitting up gently. There. How's that?
+[patient] A bit swimmy, but okay. That wasn't bad at all.
+[doctor] Good. Now, I have to be honest with you, sometimes it works first time and sometimes it takes more than one go. So don't be disheartened if it's not perfect straight away. To help it along, I'm going to teach you some exercises to do at home called Brandt-Daroff exercises. You sit on the edge of the bed, drop quickly onto one side so you're lying with your head angled up a bit, hold for around thirty seconds until any spinning stops, sit up, then do the same on the other side. Do a set of those, five each side, twice a day, morning and evening, for the next week or two. I'll print you a sheet with pictures.
+[patient] Okay, twice a day, that's manageable.
+[doctor] In the meantime, a couple of practical things. When you get out of bed, do it in stages, sit on the edge for a moment before you stand rather than leaping up. And importantly, don't drive while you're having these acute spinning spells, because if one hits at the wheel that's obviously dangerous. Once you're clear of episodes you're fine to drive again.
+[patient] Right, no driving for now, understood. Do I need any tablets for it?
+[doctor] No, and I'd rather you didn't. There are drugs people sometimes get given for dizziness, but for this they don't help and they can actually slow down your recovery by dampening the system that needs to readjust. So no medication, just the manoeuvre and the exercises.
+[patient] That suits me, I take enough tablets as it is.
+[doctor] Quite. Now let's sort out a safety net, the things that would mean this is not just simple BPPV and you'd need to be seen. So: if you develop new deafness, a genuine drop in hearing in either ear, I want to know. If the dizziness changes character and becomes constant, there all the time rather than only when you move your head, that's different and needs checking. If you get a severe headache, unlike anything usual. Or any weakness, any numbness, slurred speech, or problems with your vision. Any of those, don't sit on it, contact us urgently or, if it's sudden and severe, that's a 999 situation.
+[patient] Okay. New deafness, constant spinning, bad headache, or any weakness or speech or vision trouble. Got it.
+[doctor] Perfect, you've got it exactly. And let's book you a review in about four weeks. If it's all settled by then, wonderful, cancel it. But if you're still getting episodes, come back and I'll repeat the Epley, and often a second go finishes it off. How does that sound?
+[patient] That sounds really good, honestly. I feel a lot better knowing what it is. Thank you.
+[doctor] You're very welcome. Take the exercise sheet on your way out, be sensible getting up and about, and I'll see you in four weeks if you need me. Mind how you go.
+[patient] I will. Thanks very much.

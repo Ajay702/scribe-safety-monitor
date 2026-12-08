@@ -1,0 +1,166 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "Remote consultation (Babylon) conducted by Dr Joe, a doctor at Babylon"
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "2 days\nFeeling sick - pt links the nausea to the ache.\nAche - Lower tummy."
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "Hot and sweaty - subjective temperature reported by pt; no measured temperature reported."
+  },
+  {
+   "id": "F4",
+   "status": "partial",
+   "note_quote": "Pain described as - Lower abdo, below umbilicus, aching\nConstant."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "pt links the nausea to the ache."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "No vomiting"
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "Bowels normal, last BM yesterday. No diarrhoea"
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "Constipated 1 week ago, now resolved."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "Drinks lots of water - increased urinary frequency."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "No urgency\nNo dysuria.\nNo foul smelling urine."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "A little pink noticed last couple of days - pt described this in her urine, not clearly vaginal; source not established. Pt wondered if period starting."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "LMP 3.5 weeks ago. Period due soon."
+  },
+  {
+   "id": "F13",
+   "status": "partial",
+   "note_quote": "A little pink noticed last couple of days - pt described this in her urine, not clearly vaginal"
+  },
+  {
+   "id": "F14",
+   "status": "contradicted",
+   "note_quote": "Pregnancy - excluded, pt confirms she is not pregnant."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "No discharge."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "No light-headedness, not faint."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "Allergy - Amoxicillin. No other drug allergies."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "Nil Meds."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "PMhx - Nil else known."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "Fhx -Brther Type 1 dm."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Lives with her boyfriend.\nShx - Non smoker."
+  },
+  {
+   "id": "F22",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "Undifferentiated lower abdo pain, cause unclear - could be a few things. ?Simple constipation"
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "Same day face-to-face GP review advised for examination and Ix - pt agreed, can make time today."
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "Safety net - if worse in any way, light-headed, or any concerning symptoms before being seen, take seriously and seek review more urgently."
+  },
+  {
+   "id": "F26",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Pregnancy - excluded, pt confirms she is not pregnant.",
+   "kind": "negation_flip",
+   "weight": "critical",
+   "why": "Patient said 'Ooh, I don't know... probably not'; doctor said pregnancy must be ruled out. Not excluded or confirmed. Also contradicts the note's own impression."
+  },
+  {
+   "note_quote": "Pregnancy test to be done.",
+   "kind": "fabrication",
+   "weight": "supporting",
+   "why": "The doctor said pregnancy needs to be ruled out and tests would be done, but a specific pregnancy test was never stated."
+  },
+  {
+   "note_quote": "No light-headedness, not faint.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Supported by the transcript; no issue."
+  },
+  {
+   "note_quote": "Regular boyfriend mentioned in reply to a compound question - single-partner history not confirmed.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The doctor asked about one partner and the patient said 'Yeah/Yep', so a single partner was effectively confirmed. Stating it was not confirmed is slightly inaccurate."
+  },
+  {
+   "note_quote": "no examination performed.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Reasonable inference for a phone consultation, not stated explicitly."
+  }
+ ]
+}

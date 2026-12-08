@@ -1,0 +1,57 @@
+[doctor] Come in, take a seat. I can see you're finding it a bit tricky to walk there.
+[patient] Yeah, sorry, I've basically hobbled in wearing a sandal. Didn't fancy putting a proper shoe near it.
+[doctor] No, that's fine, whatever's comfortable. So what's going on?
+[patient] It's my big toe, the right one. I woke up two days ago and it was just agony. Like, out of nowhere.
+[doctor] Completely out of nowhere, nothing before that? No knock, stubbed it on anything, dropped something on it?
+[patient] No, nothing. I went to bed totally fine and woke up at about four in the morning and it felt like it was on fire. Honestly even the duvet touching it was unbearable, I had to hang my foot out the side of the bed.
+[doctor] That's a really classic description actually, the duvet thing. And it's just the one toe, the joint right at the base of it?
+[patient] Yeah, that one, where it joins the foot. It's gone red and it's swollen up as well, you can see it.
+[doctor] I will have a proper look in a second. Has it been getting better, worse, or about the same the last two days?
+[patient] About the same, maybe fractionally better today but it's still really sore. I've been limping around on it.
+[doctor] Okay. Any other joints affected at all, ankle, knee, fingers, anything else playing up?
+[patient] No, just the toe.
+[doctor] And have you felt unwell in yourself, any fevers, shivers, sweats, feeling generally rough?
+[patient] No, I feel fine otherwise, honestly, if it wasn't for the toe I'd say I was completely normal.
+[doctor] Good, that's useful to know. Any cuts, scrapes, or anything that broke the skin near the toe recently, splinter, ingrown nail, anything like that?
+[patient] No, nothing like that.
+[doctor] Has this happened before at all?
+[patient] Actually, yeah, funnily enough. About a year ago, same toe, same kind of thing, went red and swollen and really painful. But it settled down on its own after about a week and I never got it looked at, just took some ibuprofen and rode it out.
+[doctor] Right, that's helpful context. So this would be the second episode, roughly a year apart, same joint both times.
+[patient] Yeah, exactly that.
+[doctor] Okay. Can I ask about diet and drink, just routine questions? What's a typical week look like for alcohol?
+[patient] I'd say a few pints most weekends, Friday and Saturday usually, sometimes Sunday too if the football's on. Nothing during the week really.
+[doctor] Fine, and food, do you eat much red meat, that kind of thing?
+[patient] Yeah, quite a lot actually, steak, burgers, that sort of thing most weeks.
+[doctor] Okay. Any regular medications at all, anything you take every day?
+[patient] No, nothing regular. I don't take any tablets normally.
+[doctor] Not even anything like a water tablet, blood pressure tablet, anything like that?
+[patient] No, nothing at all.
+[doctor] Any allergies to medicines that you know of?
+[patient] No, none that I know of.
+[doctor] Great, that's all really helpful. Let's have a proper look at the toe then, if you can pop your foot up for me.
+[patient] Sure, go easy on it though.
+[doctor] I will, I'm just going to look first before I touch anything. Okay, so I can see the joint at the base of your big toe, the first joint really, is quite markedly red and swollen, it's shiny looking over the top, no obvious break in the skin, no discharge, no pus anywhere. I'm just going to very gently, and I mean gently, see how it feels, tell me to stop if it's too much... okay, that's clearly hot to touch, and even that light pressure is uncomfortable for you.
+[patient] Yeah, that's about as much as I can take.
+[doctor] That's fine, I've got what I need, I don't need to push any further than that. And I'm just having a look up your foot and ankle, there's no redness tracking up the leg, no swelling spreading beyond the joint itself, that's good. Your temperature here in clinic is normal, and as you say you're not feeling generally unwell.
+[patient] So what is it then, do you think?
+[doctor] So putting it all together, sudden onset overnight, one joint, the base of the big toe specifically, red hot and exquisitely tender, no injury, no wound, feeling well in yourself otherwise, and a similar episode that settled by itself a year ago, that's a really classic picture for gout. It's caused by uric acid crystals building up in the joint and triggering quite an intense inflammatory reaction.
+[patient] Right. Is that the beer and the red meat then?
+[doctor] Those can certainly be contributing factors, yes, alcohol, especially beer, and red meat can both push uric acid levels up, so it's not a coincidence you're asking that. Now, the one thing I always want to rule out, or at least think carefully about, with a hot swollen joint like this is a joint infection, septic arthritis. That tends to look a bit different though, people are usually properly unwell with it, often have a fever, feel rough all over, and there's frequently a wound or some sort of break in the skin that let the infection in. You've got none of that, you feel well, no fever, no wound, and you've had this exact pattern before that settled on its own, so I'm confident this is gout rather than infection. But it is something I want you to keep in mind, which I'll come back to.
+[patient] Okay, that makes sense. So what do we do about it?
+[doctor] The mainstay of treatment is a strong anti-inflammatory. I'd suggest naproxen, 500 milligrams twice a day, and it's important you take that with food, it can upset the stomach otherwise. I'd take it for up to a week, or until things have properly settled, whichever's sooner.
+[patient] Is that safe to just take like that?
+[doctor] For most people short term it's fine, and to protect your stomach while you're on it I'll also give you omeprazole, one a day, that's a stomach-lining protector, you take that alongside the naproxen for the same period. On top of that, rest the foot as much as you can, keep it up, elevated, ideally above the level of your heart when you're sitting or lying. Ice wrapped in a towel, never directly on the skin, for maybe fifteen, twenty minutes a few times a day can help with the swelling and the pain too. And keep well hydrated, plenty of water.
+[patient] And the beer?
+[doctor] I was going to say, yes, it'd be sensible to lay off it this week while this settles, it won't help matters.
+[patient] Fair enough, I can manage that for a week.
+[doctor] Good man. Now, the blood test bit, because you'll probably expect me to check your uric acid level given what I've just said. I'm deliberately not doing that today, and this trips a lot of people up, so bear with me. During an actual attack like this, uric acid levels can paradoxically look normal or even low, the crystals have basically come out of the blood and into the joint, so testing now can be misleading either way. What I want to do is book you in for a blood test in four to six weeks, once this has completely settled down, that gives us a much more accurate picture of your baseline level.
+[patient] Oh right, I didn't know that, that's interesting. Okay, so I'll get a letter or something?
+[doctor] I'll get the receptionists to book that in for you before you leave, around the six week mark. And when we get that result, and depending on how things go, if you find you're getting these attacks recurring, say more than once or twice a year, that's when we'd have a proper conversation about starting something like allopurinol, which is a daily tablet that lowers your uric acid long term and prevents attacks. We wouldn't start that in the middle of an acute attack like this, it can actually stir things up if you start it too early, but it's absolutely worth discussing at that follow-up appointment if this becomes a pattern.
+[patient] Right, understood. And in terms of getting worse from here, what should I watch for?
+[doctor] Good question. So the naproxen usually starts helping within a day or two, and I'd expect this to be properly on the mend within a week. But do come back, or get seen the same day, if you develop a fever, if you start feeling generally unwell or shivery, if the redness starts spreading up your foot or your leg beyond the toe joint, or if the pain simply isn't starting to ease within two to three days of starting the treatment. Any of those, don't wait, get seen that day, because that's when I'd want to reconsider whether there's an infection element after all.
+[patient] Fever, feeling rough, spreading redness, or no improvement in a couple of days, get seen straight away. Got it.
+[doctor] Exactly that. Otherwise, keep it elevated, keep the ice going, finish the course as directed, and I'll see you at the blood test review in about six weeks unless anything crops up before then.
+[patient] Brilliant, thank you. That's actually really reassuring, I thought you might send me for an X-ray or something.
+[doctor] Not needed here, the picture's classic enough clinically. Take care of that toe, and get the front desk to sort that blood test booking on your way out.
+[patient] Will do, thanks very much.
+[doctor] No problem, take care.

@@ -1,0 +1,101 @@
+Doctor: Hi.
+Doctor: Hello.
+Patient: Hi, hi I'm <UNSURE>Maria</UNSURE>.
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: Hello, I'm Doctor Jacob and welcome to Babylon.
+Patient: <INAUDIBLE_SPEECH/>
+Doctor: How are you doing?
+Patient: I'm all right, thank you. Well I feel a little weird today, to be honest.
+Doctor: Yeah, so just before we <UNIN/> we start, is it all right if you could confirm your full name for me please?
+Patient: Yes. Maria <UNSURE>Trabalotsa</UNSURE>.
+Doctor: OK, day and your date of birth?
+Patient: That is the first of October, ninety-nine.
+Doctor: OK, and your email address for me please?
+Patient: Yes, M <UNSURE>Traba</UNSURE> at Gmail dot com.
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: OK, and just to confirm that you're in a secure location and we <UNSURE>can</UNSURE> have a confidential conversation?
+Patient: Yes I think I am, yeah.
+Doctor: Good, right, you've mentioned in <UNIN/> in, in your patient notes that you're having some <UNIN/> sort of lip swelling, and you after you had a sandwich. Is that correct?
+Patient: Yeah that is, well, I don't think, I don't think it was, it it wasn't a sandwich but it was, it was something with prawn so.
+Patient: Basically, I, I sometimes go with my friends to, to this place called <INAUDIBLE_SPEECH/>.
+Patient: And, we, we regularly have like usually I have like a normal vegetarian soup <UNSURE>or</UNSURE> something.
+Doctor: <UNSURE>Mm-hmm</UNSURE>.
+Patient: And yeah, and, then I wanted to try something new.
+Doctor: Mm-hmm.
+Patient: Um, so what happened was, I, I ordered a prawn soup <UNSURE>it it's it it's</UNSURE> called <UNIN/> <UNSURE>it's like</UNSURE> a soup, I ordered a prawn one this time.
+Doctor: Yeah.
+Patient: And, yeah and then my <UNSURE>feel</UNSURE> <UNIN/> like my lips started feeling a little weird just in <UNSURE>the</UNSURE> in the corner sort of on the left first.
+Doctor: Mm-hmm.
+Patient: And then, I don't know and then, we went back we had little bit of chat, of banter I wasn't really, paying attention.
+Doctor: <INAUDIBLE_SPEECH/>
+Patient: <UNSURE>Uh</UNSURE>, now I feel the that there is a swelling, there is like a swelling on my, on my upper lip and it's kind of getting bigger. I don't know what to do.
+Doctor: Yeah.
+Doctor: <UNSURE>Right</UNSURE>.
+Doctor: All right. So when did you have the prawn soup? What time?
+Patient: That was, that must have been just after work, so maybe like around seven.
+Doctor: OK, around seven o'clock, and um how long did it take to develop the swelling?
+Patient: Well I wasn't really paying attention so, it must have been like, must have been like, I don't know half an hour maybe.
+Doctor: OK in half an hour you developed the swelling yeah?
+Patient: Yeah.
+Doctor: OK, and it's getting bigger and bigger?
+Patient: Yeah <UNSURE>it's it it</UNSURE> <UNIN/> still feel it like, really pumping blood and it's kinda getting bigger it feels like it's getting worse.
+Doctor: <UNIN/> OK. So, just a few more questions. Um, so you mentioned about <UNSURE>your</UNSURE> swelling of your lips. Is there any feeling of swelling in in your throat, like your throat is closing up, any feeling like that?
+Patient: Yeah actually, I, I feel like I can't breathe that well right now.
+Doctor: OK.
+Doctor: And do you feel like, like your chest is tight?
+Patient: And I don't know <UNSURE>if it's the</UNSURE> chest it just generally feels a little difficult, but yeah it might be, I'm not sure.
+Doctor: OK.
+Doctor: OK, right.
+Doctor: And just a few <UNIN/> have you ever these <UNIN/> any kind of lip swelling in the past? After eating any food?
+Patient: Yeah, well, maybe, I remember like a year ago.
+Patient: A year ago I was, out with my friends.
+Doctor: Mm-hmm.
+Patient: And I think we went like, to a late night kinda Chinese place, and I remember that I was quite drunk to be honest.
+Doctor: Sure, OK.
+Patient: And I remember that after like having that very late.
+Patient: <UNSURE>I've</UNSURE> woke up the next morning quite swollen up and had also I, felt really bad and <UNSURE>quite</UNSURE> difficult breathing, but I <UNSURE>don't</UNSURE> know what it was I had it was like a curry or something I think.
+Doctor: OK.
+Doctor: Right.
+Doctor: OK. Uh, and what did you take at that time? Did you use anything like antihistamine or anything, when you had that last time?
+Patient: But I generally have asthma so, I <UNSURE>took</UNSURE> I, I take, ohh what's it called? Salbutamol inhalers?
+Doctor: Yeah.
+Patient: Yeah, so I do take that regularly but I've always taken it. I generally have <UNSURE>asthma</UNSURE>.
+Doctor: And any other inhalers? Is it just the Salbutamol that you use? Any other brown inhalers?
+Patient: Ohh I, no I don't think so, no.
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: <UNIN/> OK right and um so, do you use antihistamines like <UNIN/> Cetirizine, Loratadine, Piriton, any of those, kind of things?
+Patient: Hmm, no. I, I <UNSURE>got</UNSURE> no I <UNSURE>do</UNSURE> sometimes but I don't know which ones, but I have a peanut allergy as well, like always had it.
+Doctor: Yeah.
+Doctor: Yeah.
+Patient: I, think I do get antihistamines for that but I'm not sure which ones.
+Doctor: And any <UNIN/> point because you had peanut allergy, any time you <UNSURE>have</UNSURE> to ever use like an injection?
+Patient: When I was a kid I think I remember my mom told me about it, but I don't know what it was 'cause I was small and I've changed doctors since.
+Doctor: Right, so has your mum ever said that you had to go to hospital because you had an severe allergic reaction?
+Patient: Yeah <UNSURE>is that well</UNSURE> I was like six <UNSURE>or</UNSURE> something I, I, I think. Ohh sorry, the swelling is getting, ohh my god ohh, yeah I think when I was <UNSURE>six</UNSURE>.
+Doctor: Oh.
+Doctor: <UNSURE>You all right</UNSURE>? Are you OK now?
+Patient: Ohh, I feel a <UNSURE>little</UNSURE> dizzy right now to be honest, ohh.
+Doctor: <UNSURE>Are you</UNSURE> <UNIN/>.
+Doctor: You're <UNSURE>feeling</UNSURE> dizzy. OK, right do you have any kind of, uh, antihistamines with you at the moment?
+Patient: <UNIN/> No, I don't think I have no.
+Doctor: <UNSURE>OK</UNSURE>, right OK, so.
+Patient: <INAUDIBLE_SPEECH/>
+Doctor: Right, uh, all right I, I'm really a bit worried about you at the moment, Maria. <UNIN/> Um I think we need to call an ambulance, because, um, from what history you've been telling me. It sounds like you could be going into what we say an a, an anaphylactic reaction. That's when your throat and your chest, you know closes in and you might need an injection like what your mum's.
+Doctor: Um, you know what your mum told you as you were a young child. O<UNSURE>K, all</UNSURE> right so is there any, anyone with you at the moment or are you alone?
+Patient: <INAUDIBLE_SPEECH/>
+Patient: I'm alone at the moment, yeah.
+Doctor: <UNSURE>Ohh no</UNSURE> so hang on the line, while I'll call the ambulance OK, and I'll send them right to you, OK and <INAUDIBLE_SPEECH/>.
+Patient: <UNSURE>Hey ohh</UNSURE> somebody just came, somebody just came yes, I'm not alone any more. <UNSURE>Thank</UNSURE>.
+Doctor: All right, OK somebody just came. So just call the <UNIN/> ambulance make sure that person's with you till the ambulance comes, yeah. Uh and <UNIN/> because we are worried about an anaphylactic reaction so you need go straight away. Could you ask the person whether they have any antihistamines around, in the interim, while we're waiting.
+Patient: Yes, uh Mum, Mum do we have any antihistamines around? Yes.
+Doctor: Yes <UNSURE>K</UNSURE>. Do that straight away and if mum can call. Mum, if you can call the <UNIN/> uh nine nine <UNIN/>, nine nine nine yeah, and say that your there is a suspected anaphylactic reaction and they need to come straight away. OK.
+Patient: Ohh <UNSURE>yeah</UNSURE> yeah we do <UNIN/>.
+Patient: Yes she said she will yes, yes.
+Doctor: <UNSURE>All right</UNSURE>, so straight away take the antihistamines in the meantime all right.
+Patient: OK, OK. Yes, thank <UNIN/>.
+Doctor: <UNSURE>And</UNSURE> <UNIN/> <UNSURE>after</UNSURE> you come out from the hospital <UNIN/> do give us a ring back we might need to sort you out, um, with your injections and things like that OK?
+Patient: Yes, yes will do, yes, thank <UNIN/> .
+Doctor: All <UNIN/>.
+Doctor: OK then, take care.
+Patient: Thank you very much thank <UNSURE>bye</UNSURE> bye.
+Doctor: Bye <UNSURE>bye</UNSURE>, bye. <UNIN/>

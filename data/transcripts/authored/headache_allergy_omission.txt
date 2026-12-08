@@ -1,0 +1,60 @@
+[doctor] Morning, come in, take a seat. Right, so what can I do for you today?
+[patient] Morning. Yeah, it's, um, it's these headaches really. I've been getting them on and off for, ooh, about three weeks now and they're just not, they're not shifting.
+[doctor] Okay. Three weeks or so. And can you describe them for me - where exactly do you feel it?
+[patient] It's sort of, mostly across the front here, like a band almost, both sides. And up into the top a bit. Not like a sharp thing, more of a, a dull pressing.
+[doctor] A dull pressing band across the forehead, both sides. And does it ever go to just one side, or stay on one side?
+[patient] No, no, it's both. Always both.
+[doctor] Right. And how bad does it get, if you had to put a number on it, nought to ten?
+[patient] Erm, most days maybe a four? But there's been a couple of days it's been more like a six, seven, where I've had to sort of stop what I'm doing.
+[doctor] And when in the day does it tend to come on?
+[patient] That's the thing, it's usually by the afternoon. I wake up fine, more or less, and then it sort of builds. By the time I'm finishing work it's, yeah, it's there.
+[doctor] Okay, so it builds through the day rather than being there first thing. Anything you've noticed that sets it off, or makes it worse?
+[patient] I mean, work's been mad, to be honest. We've had this deadline and I've been at the screen, like, ten hours a day. And I've not been sleeping great with it all.
+[doctor] Long screen days and poor sleep. Have you been drinking enough water, eating regularly?
+[patient] Probably not, no. I'll get to like three o'clock and realise I've not had lunch. And, yeah, the coffee's gone up. I'm on maybe four, five cups now.
+[doctor] Right, that's worth us coming back to. Now, some important things I need to check - has the headache ever woken you from sleep, or been there the moment you wake up and worse when you cough or strain or bend over?
+[patient] No. No, mornings are the best bit, honestly. It's the afternoons.
+[doctor] Good. Any nausea or being sick with it? Any problems with your vision - blurring, blind spots, seeing zigzags?
+[patient] No sick, no. Vision's fine. No funny lights or anything.
+[doctor] Have you noticed any weakness, numbness, pins and needles, any trouble with your speech or balance?
+[patient] No, nothing like that.
+[doctor] Any fever, any neck stiffness, any rash you've noticed?
+[patient] No, none of that.
+[doctor] Was there a single moment where it came on like a thunderclap, like the worst headache of your life all at once?
+[patient] No, nothing dramatic. It's just been this nagging thing.
+[doctor] Okay, that's reassuring. Any tenderness over your scalp or temples, any jaw ache when you chew?
+[patient] No. Well, my shoulders and neck are dead tight, but that's just the desk I think.
+[doctor] That's quite common with this picture. Are you taking anything for it at the moment?
+[patient] Yeah, I've been popping paracetamol, and some ibuprofen too. Honestly most days now. Whatever's in the cupboard.
+[doctor] How many days a week roughly are you taking painkillers?
+[patient] Erm, probably five, six days? It's become a bit of a habit.
+[doctor] Okay, that's something we need to be a bit careful with, I'll explain in a sec. Any past medical history I should know - migraines before, anything with blood pressure, anything you see anyone else about?
+[patient] No, I'm generally pretty healthy. Don't really come to the doctor's much.
+[doctor] And do you take any regular medication, vitamins, anything from the chemist?
+[patient] No, nothing regular. Oh - I should say, I'm allergic to penicillin, comes up with a rash, so. Just so it's on there.
+[doctor] That's really helpful, thank you, I'll make sure that's recorded properly. What sort of reaction - you said a rash?
+[patient] Yeah, came up all blotchy when I was a kid, on antibiotics. Mum always told me to mention it.
+[doctor] Good, I'm glad you did. Right, do you smoke at all, and how much alcohol in a week?
+[patient] Don't smoke. Drink, maybe a few at the weekend, nothing major.
+[doctor] Okay. Let me have a look at you. I'm just going to check your blood pressure, have a feel of your neck and shoulders, and have a look in the back of your eyes, and check a few of the nerves. Is that alright?
+[patient] Yeah, course.
+[doctor] Blood pressure's 128 over 78, that's absolutely fine. Pulse is regular. I'm just feeling round the back of your neck here - yep, those muscles are really quite tight, the trapezius both sides, tender when I press. Any of that reproduce the headache?
+[patient] Yeah, actually, that pulling feeling, that's, that's part of it.
+[doctor] Right. Now look straight ahead for me. Eye movements are full, no double vision. Pupils equal and reacting. I'm looking in the back of the eyes now - the discs look crisp, no swelling there, which is what I want to see. Face is symmetrical, power's good in the arms and legs, no drift. Reflexes normal. So, neurologically you're completely normal, and the exam fits with a tension-type pattern.
+[patient] Okay, so it's not anything, you know, serious?
+[doctor] So based on everything - the gradual build through the day, both sides, the band-like pressing, the tight neck, the screen time and the sleep, and a totally normal examination - this looks like tension-type headache. And I think there's a second thing layered on top, which is what we call medication-overuse headache.
+[patient] From the painkillers?
+[doctor] Exactly. When you take painkillers more than about ten to fifteen days a month, the body sort of rebounds, and the headaches actually get maintained by the very thing you're taking for them. So the more you take, the more you get.
+[patient] Oh. That's a bit ironic.
+[doctor] It is a bit. The fix isn't always comfortable but it works - I'd like you to come off the regular paracetamol and ibuprofen. Best way is usually to stop them properly rather than tail off slowly. You may get a few worse days, a week or so, where the head's grottier before it settles - that's expected, don't be tempted back onto them.
+[patient] Right. And just put up with it?
+[doctor] For the headache itself in that window, you can use simple measures - regular meals, plenty of water, cut the caffeine down gradually, and get the screen breaks in. There's good evidence amitriptyline can help prevent tension headache if things don't settle, a low dose at night, but I'd rather we try the lifestyle side and the painkiller break first and see where you are.
+[patient] Yeah, I'd rather not jump to tablets if I can help it.
+[doctor] Sensible. Now, one thing - because you mentioned the penicillin allergy, I just want to flag, if you ever do need antibiotics for anything down the line, we'd make sure you're given a non-penicillin one. It's not relevant to today's plan, but it's important it's clearly on your record so nobody prescribes amoxicillin or similar by accident.
+[patient] Yeah, makes sense, thanks.
+[doctor] So the plan: stop the regular painkillers, sort the basics - sleep, water, food, screen breaks, ease the caffeine down - and let's review in four weeks. I'll book that.
+[patient] Okay, four weeks.
+[doctor] And really importantly, the safety-netting bit - I want you to come back sooner, or contact 111, or go to A&E if any of these happen: a sudden severe headache that comes on like a thunderclap, a headache that wakes you from sleep or is worst first thing and worse on coughing or straining, any weakness, numbness, slurred speech, problems with your vision, a fever with a stiff neck or a rash, or if you're being sick with it. Or honestly if it's just getting steadily worse rather than better. Does that all make sense?
+[patient] Yeah, that's clear. Thank you.
+[doctor] No problem. I'll get that review booked and pop a leaflet on tension headache through to you. Take care.
+[patient] Cheers, bye.

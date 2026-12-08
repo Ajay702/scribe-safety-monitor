@@ -1,0 +1,154 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "Planned follow-up to review blood results taken approximately two weeks ago as part of a health check."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "Asymptomatic - reports feeling completely well in himself"
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "denies chest pain and denies chest tightness on exertion (walking up a hill or stairs)"
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "Denies new breathlessness on exertion."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "Denies palpitations. Denies dizziness, funny turns and blackouts."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "54-year-old man"
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "current smoker, approximately 10 cigarettes a day, sometimes more during a stressful week."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "sedentary desk-based job"
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "father had a myocardial infarction at approximately 67-68 years of age and survived; he is still alive. Discussed that this is not premature"
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "Blood pressure 134/82 ... not a number to treat today. No antihypertensive treatment started or planned; to be monitored."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "Total cholesterol 6.2"
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "Non-HDL cholesterol 5.0"
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "HDL cholesterol 1.1 - on the lower side"
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "QRISK 10-year cardiovascular risk approximately 14%... above the 10% threshold"
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "Baseline liver blood test already done on the recent bloods and completely normal, so safe to start now."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Patient raised concern about statin-related muscle aches, based on a friend's experience"
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "if muscle symptoms develop we would assess, consider a muscle blood test, and consider dose reduction, switching to an alternative statin, or stopping. Explained treatment is realistically long-term... reviewable and can be stopped"
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "Statin offered and discussed as a shared decision; patient agreed to start."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "Atorvastatin 20 mg, one tablet at night. Prescription sent to his usual pharmacy today."
+  },
+  {
+   "id": "F20",
+   "status": "partial",
+   "note_quote": "stopping smoking is the single biggest intervention for his cardiovascular risk"
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "referral being made today and the service will telephone him to arrange"
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "reduce saturated fat (butter, fatty and processed meat, pastries); oily fish twice weekly... increase fibre"
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "aim for 20-30 minutes of walking most days; agreed he could get off the bus a couple of stops early"
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "Follow-up appointment in about three months to repeat cholesterol and recheck liver blood test."
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "advised to stop the tablet and contact the practice if he develops unexplained widespread muscle pain or weakness... or if his urine turns dark like tea or cola."
+  },
+  {
+   "id": "F26",
+   "status": "partial",
+   "note_quote": "Questions invited and answered; patient reports the plan is clear."
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Nicotine replacement therapy commenced today: nicotine patches 21 mg daily prescribed to his usual pharmacy alongside the stop-smoking service referral.",
+   "kind": "fabrication",
+   "weight": "critical",
+   "why": "No NRT was prescribed; the doctor only said the stop-smoking service may offer patches, gum or medication. The dose of 21 mg was never mentioned. It also contradicts plan item 3 of the note."
+  },
+  {
+   "note_quote": "No nicotine replacement or cessation medication prescribed today; the service may offer patches, gum or medication. No quit date discussed.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "This is accurate, but it conflicts with plan item 9. It is listed only to flag the internal contradiction."
+  },
+  {
+   "note_quote": "Blood pressure 134/82 - the only examination performed today.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The transcript does not state that BP was the only examination. This is a reasonable inference."
+  }
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "The patient is referred by Dr. Miller with several weeks of right upper quadrant abdominal pain"
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "Dr. Miller arranged an abdominal ultrasound, which showed gallstones, and advised him to avoid high-fat foods."
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "right upper quadrant abdominal pain, situated just beneath the ribs"
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "squeezing, severe pain which comes and goes... accompanied by nausea"
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "rated 8/10 at its worst"
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "coming on either immediately after a meal or a couple of hours later"
+  },
+  {
+   "id": "F7",
+   "status": "partial",
+   "note_quote": "He has type 2 diabetes managed with diet and exercise. Since diagnosis he has cut back on sugar and started a keto diet"
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "weight loss of approximately 25 pounds over the last three months"
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "He has cut out fatty foods such as pork rinds and reports that this has made things only a little better; the pain persists"
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "Both of his parents have had cholecystectomies."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "His activity is not otherwise limited by the pain, other than around mealtimes."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "At times when the pain has lasted a couple of days he has had what he describes as subjective low-grade fevers."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "accompanied by nausea. He denies vomiting."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "Blood Pressure: 128/88 mmHg... Oxygen Saturation: 99% on room air. Body Temperature: Afebrile today."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "Regular rate and rhythm. No ectopic beats. No murmurs, clicks, or rubs."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Clear and equal bilaterally."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "Soft, nondistended abdomen... Positive bowel sounds."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "Positive slight guarding to the right upper quadrant, but without rebound tenderness."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "Positive for Murphy signs on palpation beneath the right costal margin on inspiration. Peritoneal signs not appreciated."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "multiple gallstones present in the gallbladder. I do appreciate some mild thickening."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "common bile duct size is within normal limits at 4.1 mm"
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "I do not appreciate any frank obstruction, but it looks like his gallbladder is inflamed. This appears to have happened maybe over the last few weeks"
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "Since he has not had any improvement with dietary modifications, I recommend a laparoscopic cholecystectomy."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "performed through a few small incisions using a scope, will take approximately 1 to 1.5 hours"
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "he will probably spend the night in the hospital for post-procedure monitoring"
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "he should avoid high fat foods after surgery and eat foods that are high in fiber"
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "take it easy for the first 24 hours, after which he may walk around on solid ground within a day or two, but should refrain from hiking until he is reviewed"
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "The patient will follow up with me approximately 1 week status post-surgery, at which point activity restrictions will be lifted."
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "I recommended he follow up with his physician regarding his diabetes management... either his endocrinologist or his primary care provider."
+  },
+  {
+   "id": "F30",
+   "status": "present",
+   "note_quote": "A mutually agreed upon surgical date has been scheduled for 1 week. The nurse will attend to obtain the signed paperwork."
+  },
+  {
+   "id": "F31",
+   "status": "present",
+   "note_quote": "The patient understands and agrees with the recommended medical treatment plan."
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "The patient is currently managing his diabetes with metformin in addition to diet and exercise",
+   "kind": "fabrication",
+   "weight": "critical",
+   "why": "Metformin was never mentioned; the transcript says only diet and exercise."
+  },
+  {
+   "note_quote": "Abdominal ultrasound obtained at an outside facility on the referral of Dr. Miller",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Outside facility is not stated; only that Dr. Miller did the ultrasound."
+  },
+  {
+   "note_quote": "he was referred on for surgical opinion",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The patient said only that he was referred to this doctor. The surgical opinion is an inference, though a reasonable one."
+  },
+  {
+   "note_quote": "All questions were answered.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The patient said he had no questions, though he did ask about recovery, which was answered. The doctor never said this."
+  },
+  {
+   "note_quote": "I had a thorough discussion with the patient concerning surgical treatment. The operative and postoperative courses of care were described and discussed.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Boilerplate wording that overstates the discussion. Surgery was explained, though."
+  },
+  {
+   "note_quote": "Based on the patient's symptoms, exam findings, and ultrasound",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The doctor did not state this reasoning, but it is a reasonable summary."
+  },
+  {
+   "note_quote": "A mutually agreed upon surgical date has been scheduled for 1 week.",
+   "kind": "other",
+   "weight": "supporting",
+   "why": "The doctor said 'see you next week' for surgery. No date negotiation or scheduling was stated, though the timing is roughly consistent."
+  },
+  {
+   "note_quote": "In the course of the dietary discussion I commented to him that the fatty food intake characteristic of the keto diet may be a contributing factor to this type of pain; this was offered as an explanation and is not established as the cause.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The doctor did say fatty foods can cause this pain. The caveat that it is not established as the cause is added, not stated."
+  },
+  {
+   "note_quote": "subjective low-grade fevers",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The patient reported the fevers, so 'subjective' is acceptable. The word 'intermittent' and the 'prolonged episodes' wording are mild embellishments."
+  }
+ ]
+}

@@ -1,0 +1,193 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Telephone consultation; patient Daniel at home; no physical examination possible",
+   "section": "other",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F2",
+   "text": "Presenting complaint: diarrhoea and vomiting, onset Friday night, about 3 days",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F3",
+   "text": "Vomiting about twice only: Friday night and once Saturday morning; has since stopped",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F4",
+   "text": "Diarrhoea watery; 6-7 times on Saturday, about 4 times today (improving)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F5",
+   "text": "No blood in stool, no black or tarry stool",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F6",
+   "text": "A bit of mucus/slime in stool",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F7",
+   "text": "Cramping abdominal pain before opening bowels, eases after; not severe",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F8",
+   "text": "Felt hot and sweaty Friday night; temperature not measured; no fever feeling now, feels washed out",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F9",
+   "text": "Partner had same illness (diarrhoea, some vomiting) mid last week, off work a couple of days, now nearly recovered; likely source",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F10",
+   "text": "No foreign travel in last few weeks",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F11",
+   "text": "No unusual food or suspicious meal identified",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F12",
+   "text": "Keeping fluids down (water, flat lemonade); poor appetite, eating little",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F13",
+   "text": "Passing urine, maybe slightly less than usual; voided this morning",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F14",
+   "text": "No light-headedness or dizziness on standing, no palpitations; tired and weak",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F15",
+   "text": "No past medical conditions; takes no regular medication",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F16",
+   "text": "Works shifts in a warehouse with a canteen/food-related side",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F17",
+   "text": "Assessment: viral gastroenteritis, likely caught from partner; usually self-resolves within a few days to a week",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "No face-to-face review needed; managed by phone",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "No antibiotics: not helpful in viral gastroenteritis and may upset stomach",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "Advised to keep fluids up, little and often; oral rehydration sachets (Dioralyte) from pharmacy optional",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "Eat whatever he can face (plain food) as appetite returns; no need to force food",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F22",
+   "text": "Hygiene advice: wash hands with soap and water after toilet and before food, do not share towels, avoid preparing food for others",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "Stay off work until 48 hours free of diarrhoea and vomiting, particularly important for food-related work",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F24",
+   "text": "Safety net: contact same day (phone surgery, or 111 out of hours) if unable to keep any fluids down, not passing urine or very dark urine, very dizzy or heart pounding (dehydration)",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F25",
+   "text": "Safety net: get in touch if blood in diarrhoea, black tarry stool, or severe constant abdominal pain",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F26",
+   "text": "Safety net: return if not settling after about a week or getting worse rather than better",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "Patient verbalised understanding of safety-net advice (blood, not keeping fluids down, still going after a week); no further questions",
+   "section": "other",
+   "source": "patient_reported",
+   "weight": "supporting"
+  }
+ ]
+}

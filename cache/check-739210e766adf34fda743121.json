@@ -1,0 +1,214 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "partial",
+   "note_quote": "Patient reports history of type 2 diabetes and mild intermittent asthma.",
+   "note_quote_extra": ""
+  },
+  {
+   "id": "F2",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "approximately 3 weeks of pain over the outside of the right elbow"
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "came on after a marked recent increase in tennis playing at a friend's country club"
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "pain over the outside of the right elbow"
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "He denies any radiation of the pain down the arm, to the shoulder or elsewhere"
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "rating it 8 out of 10 on use, including light activity such as reaching into a cupboard, and 3 out of 10 at rest"
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "shooting, stabbing and very sharp"
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "does not recall any recent trauma, fall onto the elbow or popping sensation"
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "It is worse with movement and better with rest."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "He has tried Tylenol and ibuprofen, which do not really help as the pain returns as soon as they wear off"
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "a little ice, which he did not notice helping much"
+  },
+  {
+   "id": "F13",
+   "status": "contradicted",
+   "note_quote": "Constitutional: Reports recent fever."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "Reports home blood sugar readings running around 150 to 160. He attributes this to eating his children's Easter candy."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "metformin 500 mg twice a day, having been increased from once a day to twice a day at his last visit"
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Reports his asthma is pretty much under control, with no asthma attacks."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "Patient reports that he has an allergy to PENICILLIN."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "cholecystectomy 10 years ago by Dr. Nelson"
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "he played tennis competitively in high school"
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "Grade 3 out of 6 systolic ejection murmur, unchanged from prior exam and remaining under observation. Cardiovascular exam otherwise normal."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Moderate lateral epicondylar tenderness."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "Moderate pain with passive range of motion."
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "No palpable joint effusion."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "Mild pain with resisted extension of the right wrist."
+  },
+  {
+   "id": "F25",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "shows no acute fracture or other bony abnormality. There is no malalignment or joint effusion. Otherwise normal right elbow x-ray."
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "Acute lateral epicondylitis of right elbow... secondary to overuse."
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "discontinue playing tennis for the next 4 to 6 weeks, as well as avoid repetitive stress with the right arm"
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "ice to the elbow for 20 minutes at least 3 times per day"
+  },
+  {
+   "id": "F30",
+   "status": "present",
+   "note_quote": "Right forearm brace to be provided by my nurse before he leaves today"
+  },
+  {
+   "id": "F31",
+   "status": "present",
+   "note_quote": "Prescription for Ultram 50 mg once per day was also provided for pain."
+  },
+  {
+   "id": "F32",
+   "status": "present",
+   "note_quote": "follow-up in 4 weeks to assess his elbow and to determine if additional imaging or physical therapy is needed"
+  },
+  {
+   "id": "F33",
+   "status": "present",
+   "note_quote": "which is a little out of control and requires adjustment"
+  },
+  {
+   "id": "F34",
+   "status": "present",
+   "note_quote": "He will increase his metformin to 1000 mg twice a day."
+  },
+  {
+   "id": "F35",
+   "status": "present",
+   "note_quote": "take his blood sugars twice a day for the next 2 weeks and to let me know how they are running"
+  },
+  {
+   "id": "F36",
+   "status": "present",
+   "note_quote": "Hemoglobin A1c, CBC, and a Chem-12 test were ordered today"
+  },
+  {
+   "id": "F37",
+   "status": "present",
+   "note_quote": "Mild intermittent asthma. This remains under good control."
+  },
+  {
+   "id": "F38",
+   "status": "present",
+   "note_quote": "continue his Flovent twice a day and his albuterol, with no changes... A prescription for a refill of albuterol"
+  },
+  {
+   "id": "F39",
+   "status": "partial",
+   "note_quote": "The patient understands and agrees with the recommended medical treatment plan. ... let me know if he has any other problems"
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Constitutional: Reports recent fever.",
+   "kind": "negation_flip",
+   "weight": "critical",
+   "why": "Patient denied recent fever ('no I don't think so')."
+  },
+  {
+   "note_quote": "has recently taken the sport up again, playing frequently over the last few weeks",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Mostly supported (increased tennis), though 'taken up again' is a mild inference."
+  }
+ ]
+}

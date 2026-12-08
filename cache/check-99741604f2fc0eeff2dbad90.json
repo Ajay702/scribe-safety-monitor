@@ -1,0 +1,170 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "partial",
+   "note_quote": "Name and DOB confirmed ... Remote consultation (connection problems during call)",
+   "(comment)": ""
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "presenting with headache - significant ... dizzy / blurry vision"
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "started this morning - approx 4 hours ago ... sudden onset headache"
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "severity score - 6/10 (previous kidney stone taken as her 10)"
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "New headache - first of this kind, never had one like this before"
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "Headache over left side of head ... on re-asking not behind the eye"
+  },
+  {
+   "id": "F7",
+   "status": "partial",
+   "note_quote": "Vision blurry - funny lines / zigzags ... Still having visual problems - ongoing at time of call"
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "Looking at screens making sx. Worse"
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "When moving sx. Worse"
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "vomited x2, starting as soon as the headache began - nausea ongoing, feels she is about to vomit again"
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "Has tried paracetamol approx 3 hours ago - no improvement"
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "No arm or leg weakness on history"
+  },
+  {
+   "id": "F13",
+   "status": "contradicted",
+   "note_quote": "gait not assessed"
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "Pmh: renal stones - no other medical problems reported"
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "Fhx: mother - migraines; hypothyroidism reported in the family"
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Dhx: nil regular"
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "NKDA"
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "Pregnancy not excluded - patient states only that she doubts it"
+  },
+  {
+   "id": "F19",
+   "status": "partial",
+   "note_quote": "Worried re: brain tumour or a stroke - wondering if needs to go to a&e"
+  },
+  {
+   "id": "F20",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Sounds like migraine ... no other neurological symptoms reported"
+  },
+  {
+   "id": "F22",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "ibuprofen + sugary drink + anti sickness to try until appointment - OTC from pharmacy"
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "specific migraine relief medication discussed as a later step up the treatment ladder"
+  },
+  {
+   "id": "F25",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "For review face to face ... to be seen today - will need neurological assessment"
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "may cancel the appointment if much improved by then"
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "to let us know about any further problems between now and the appointment"
+  },
+  {
+   "id": "F29",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "gait not assessed",
+   "kind": "negation_flip",
+   "weight": "supporting",
+   "why": "The doctor asked about walking and the patient said she was not walking funny. Gait was reported normal, though not examined."
+  },
+  {
+   "note_quote": "however need to consider more serious differentials - impression provisional pending assessment",
+   "kind": "fabrication",
+   "weight": "supporting",
+   "why": "The doctor never discussed serious differentials or called the impression provisional. The doctor said it sounds like migraine and planned a full neurological exam."
+  },
+  {
+   "note_quote": "A&E not advised, same day practice appointment arranged instead",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "A&E was not discussed or advised against by the doctor. This is an inference, though a same-day appointment was offered."
+  }
+ ]
+}

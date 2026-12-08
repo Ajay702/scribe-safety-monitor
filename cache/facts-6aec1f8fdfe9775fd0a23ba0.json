@@ -1,0 +1,214 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Referred by PCP for nonhealing foot ulcer on the right foot",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F2",
+   "text": "Wound present about six weeks; began as a blister on the pad of the heel of the foot after wearing shoes slightly too tight, with burning and stinging",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F3",
+   "text": "Had been walking on the front part of the foot because of the heel blister",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  },
+  {
+   "id": "F4",
+   "text": "Blister became unroofed, with thick soft mushy skin underneath, foul smell and yellow drainage",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F5",
+   "text": "Wound has turned black around the outside",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F6",
+   "text": "Red streak up the front of the ankle along the inside of the calf, very hot",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F7",
+   "text": "Calf muscle cramping and hard on the inside; pressing it causes pain up to behind the knee",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F8",
+   "text": "Foot pain started as stinging and is now throbbing, like a fire poker in the bottom of the foot",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F9",
+   "text": "Cough for the last two days and difficulty catching breath when walking around the house",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F10",
+   "text": "Temperature about 99.7 at home and one episode of chills needing an extra blanket; no nausea or vomiting",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F11",
+   "text": "PCP started oral antibiotics about six days ago, 10 days prescribed, now day 6-7 with 2-3 days left; initially felt better, then worsened",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F12",
+   "text": "Diabetic with diabetic neuropathy",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F13",
+   "text": "HbA1c 6.7, stable for about two years; previously on an insulin pump with A1c as high as 13, improved with an endocrinologist",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F14",
+   "text": "Checks sugars two or three times a day; usually under 200, but trending 300-400s over the last two weeks with one spike at 500-600",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F15",
+   "text": "Wears yearly diabetic shoes and inserts (inserts changed every 3-4 months); got a new pair recently, and the prosthetist advised daily foot checks for the first 1-2 weeks",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F16",
+   "text": "Hiked to Charlie's Bunion about the third or fourth day in the new shoes, about a week before the blister; thinks overdoing the hike caused it",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F17",
+   "text": "Slight fever noted on exam; other vital signs look good",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "Right heel necrotic wound about 2 x 2 cm with sloughing tissue, surrounding cellulitis and erythema, and foul odor",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "No bony exposure seen",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "Femoral and popliteal pulses palpable bilaterally; dorsalis pedis and posterior tibial pulses not palpable but present by Doppler",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "Patient has no pain on pressing the wound area (neuropathy)",
+   "section": "exam",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F22",
+   "text": "Right foot X-ray today shows no evidence of osteomyelitis",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "Assessment: nonhealing diabetic foot ulcer with cellulitis; concerned about redness moving up the leg and calf swelling and pain",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F24",
+   "text": "Order a test to check blood supply to the wound",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F25",
+   "text": "Debridement in the office today; nurse to prep the patient",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F26",
+   "text": "Wound culture to be taken",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "Continue the PCP's antibiotics for a 10-12 day total course; decide on extending or changing the antibiotic once the culture returns",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "Follow-up in seven days; monitor closely",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F29",
+   "text": "Follow up with the endocrinologist to keep HbA1c below 7; monitor blood sugars closely during antibiotics and possible other medications",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F30",
+   "text": "Patient understood and agreed with the plan, no further questions",
+   "section": "plan",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  }
+ ]
+}

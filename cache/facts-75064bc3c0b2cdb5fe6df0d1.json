@@ -1,0 +1,249 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Presenting with diarrhoea and vomiting for 3 days; onset Sunday evening, today is Wednesday",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F2",
+   "text": "Vomiting came first (Sunday night, unable to keep anything down); diarrhoea took over from Monday",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F3",
+   "text": "Vomiting 3-4 times Sunday night, once Monday... yesterday once, none today; mild nausea only, vomiting settling",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F4",
+   "text": "Diarrhoea watery, 7-8 times yesterday, about 5 so far today",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F5",
+   "text": "No blood, mucus or black/tarry stools",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F6",
+   "text": "No blood in vomit or coffee-ground vomit",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F7",
+   "text": "Intermittent crampy abdominal pain, mainly before opening bowels and easing after; not constant or severe",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F8",
+   "text": "Felt hot and sweaty overnight on Monday, temperature not measured; no feverish feeling today",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F9",
+   "text": "Sipping water, squash and tea, keeping fluids down; poor appetite for food",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F10",
+   "text": "Reduced and darker urine, noticed this morning",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F11",
+   "text": "Mild lightheadedness on standing quickly yesterday; better today",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F12",
+   "text": "Partner had a one-day diarrhoeal illness last week; takeaway eaten Saturday, partner ate same and is well",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F13",
+   "text": "No recent travel abroad",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F14",
+   "text": "Past history: type 2 diabetes and hypertension",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F15",
+   "text": "Regular medication: ramipril (for blood pressure) and metformin 500 mg twice daily; not on insulin or other diabetes drugs",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F16",
+   "text": "Had continued taking ramipril and metformin through the illness",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F17",
+   "text": "Takes paracetamol occasionally; took a couple of loperamide yesterday (partner's supply)",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F18",
+   "text": "Abdomen: soft, no guarding, at most very mild low tenderness, active bowel sounds",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "BP 118/76 lying, pulse 88; standing BP 110/74, pulse 92 (small postural drop)",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "Mouth slightly dry, eyes not sunken, capillary refill normal",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "Temperature 37.2, afebrile",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F22",
+   "text": "Assessment: viral gastroenteritis with mild dehydration, not severe",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "Sick day rules: hold ramipril and metformin until eating and drinking normally (expected 1-2 days), then restart as usual",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F24",
+   "text": "Advised blood sugars may run higher off metformin for a couple of days; expected and safer",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F25",
+   "text": "No antibiotics: not helpful and may worsen diarrhoea",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F26",
+   "text": "Fluids little and often; Dioralyte rehydration sachets from pharmacy alongside water",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "Diet: don't force food; bland food when fancied; avoid fatty/spicy food, go easy on dairy and alcohol",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F28",
+   "text": "Antiemetic offered but declined/not prescribed as vomiting nearly settled; can revisit if it flares",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F29",
+   "text": "Loperamide acceptable short-term in occasional use as no blood or high fever",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F30",
+   "text": "Expected course: diarrhoea usually settles in 5-7 days, sometimes longer",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F31",
+   "text": "Safety-net: unable to keep any fluids down, passing much less or no urine for 8 hours or more, marked dizziness or racing heart -> see GP or call 111 if closed",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F32",
+   "text": "Safety-net: blood in diarrhoea, high fever and shakes, severe constant abdominal pain, or no improvement after another 4-5 days -> return",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F33",
+   "text": "Safety-net: as diabetic, feeling very unwell, drowsy or breathing fast needs urgent attention",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F34",
+   "text": "If still poorly and unsure in a few days, ring the surgery for advice",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F35",
+   "text": "Sick day rules leaflet to be printed for patient; patient accepted; patient understood plan",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  }
+ ]
+}

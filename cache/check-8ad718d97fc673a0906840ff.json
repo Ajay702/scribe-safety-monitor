@@ -1,0 +1,163 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "Intermittent lower abdominal pain for approximately six months."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "Cramping pain, lower abdomen, bilateral."
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "Associated bloating, worse by the end of the day (describes figuratively as looking \"pregnant\" by evening)."
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "Pain worse in the afternoons and after large meals or when eating quickly, typically around half an hour afterwards."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "Relieved by defaecation."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "Erratic bowel habit alternating between loose stools and hard pellet-like stools, with no discernible pattern."
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "Reports intermittent clear jelly-like mucus in stool."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "No rectal bleeding at any time. No black or tarry stools."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "Weight stable over the six months, no unintentional weight loss; appetite reported as fine (work sometimes means meals are missed"
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "No nocturnal symptoms - pain and bowel symptoms never wake her at night and no nocturnal urgency; symptoms are daytime only."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "No fever, systemically well."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "No family history of bowel problems, bowel cancer, ovarian cancer, Crohn's disease or colitis."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "Periods regular."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "Pregnancy not possible - not currently sexually active."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "high caffeine intake, four to five cups of coffee per day. Irregular eating pattern - frequently skips breakfast and eats rapidly at her desk."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Work stress high over the last few months; she notes that her worse symptom weeks coincide with her most stressful weeks at work."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "Mild tenderness in both lower quadrants."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "Abdomen soft throughout... No masses or hardness palpable. No distension today."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "The history fits well with irritable bowel syndrome, but this is a working impression only... other conditions (including coeliac disease and inflammatory bowel disease) can present similarly."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "Blood tests requested today: coeliac serology, full blood count and inflammatory markers. Form printed for patient."
+  },
+  {
+   "id": "F21",
+   "status": "partial",
+   "note_quote": "Stool sample for faecal calprotectin to look for gut inflammation. Pot to be collected from reception with instructions."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "Results expected in about a week."
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "Mebeverine 135 mg three times a day, taken about twenty minutes before meals (not after), as an antispasmodic. To be taken only on days she needs it"
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "eat regular meals and do not skip meals; eat more slowly rather than eating on the go"
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "reduce coffee from four or five cups per day to one or two."
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "Gentle increase in soluble fibre (e.g. oats) raised for her to consider... to be fine-tuned once results are known."
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "Review appointment to be booked in about one week to ten days, once results are back."
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "Advised to return and be seen sooner, and explicitly not to wait for the booked review appointment, if she develops any blood in the stool, unintentional weight loss, or if pain or bowel symptoms begin waking her at night."
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "Patient notes her flatmate suggested IBS as a possible cause... Patient understood and had no further questions."
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Abdominal palpation only; no rectal examination performed.",
+   "kind": "fabrication",
+   "weight": "supporting",
+   "why": "The transcript never mentions a rectal examination being considered or declined. The note adds this statement without support, though it is likely true since only palpation was described."
+  },
+  {
+   "note_quote": "Increasingly fed up with symptoms.",
+   "kind": "temporal",
+   "weight": "peripheral",
+   "why": "The patient said she was 'fed up'. She did not say this was getting worse over time, so 'increasingly' is an embellishment."
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+Doctor: <UNIN/> Hi there, it's Doctor Smith from Babylon.
+Patient: Hello.
+Patient: Hi there.
+Doctor: Hi, can you confirm your name, date of birth and your home address, please?
+Patient: Yeah, it's Matt Carter, and it's fourteenth of August, nineteen eighty nine, and <UNIN/> what was the last bit?
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: Your address.
+Patient: And it's one Babylon Avenue.
+Doctor: And are you in a private place where you can have a consultation today? What can I do for you?
+Patient: Yes.
+Patient: Um, <UNIN/> coming, I, I don't really know what's been going on, but it's just aching all over, but, <UNIN/> definitely the last six weeks, it might have been slightly longer than that, but it's just sort of that, feeling really tired, run down.
+Doctor: OK, um, so when do you think you were last well?
+Patient: Uh, where are we now, we've just started April. I, definitely Christmas, New Year, I felt relatively well, I think.
+Patient: Um, so, since then. Actually, yeah, I, I was on holiday in, um, in the States. And yeah,  it probably coincided with some time around then. End of January, start of Feb.
+Doctor: So do you think it started when you were on holiday or after you got back?
+Patient: Uh, probably a couple of weeks after I got back.
+Doctor: Were you well when you were on holiday?
+Patient: Yeah, had a had a great time, very active, uh.
+Doctor: Did you get any infections, chest infections, diarrhoea, vomiting, anything like that?
+Patient: Um, no, not that I recall. Um, yeah, not.
+Patient: No, the symptoms sort of all started afterwards.
+Doctor: OK. So, just tell me what symptoms you've been having, in terms of just your general health. Any persistent cold symptoms or earaches, sore throat, chest <UNIN/> cough, shortness of breath, phlegm, anything like that?
+Patient: Uh, no.
+Doctor: Any change in your weight at all?
+Patient: Uh, I don't think so. Like, I'm probably less hungry, but no, no weight change, just a bit.
+Doctor: OK, and are you eating different amounts?
+Patient: Uh, yeah, probably slightly smaller portions, or it, yeah, more of an effort to, to actually eat everything that's in front of me.
+Doctor: Any difficulty swallowing or acid in your throat, or abdominal pain?
+Patient: No.
+Doctor: Any change in your bowel habit, diarrhoea, vomiting or blood in the stool?
+Patient: Uh, no.
+Doctor: Any difficulty passing urine or blood in the urine?
+Patient: No, that's all fine.
+Doctor: OK, and any other general symptoms like rashes?
+Doctor: Or.
+Patient: Um, I don't have any rashes now, but there was, uh, in fact I've got a photo, um, on my phone if if that's helpful. I can try and show you, hang on. Um, because this, yeah, this was weird, this sort of came up, and then, uh.
+Doctor: OK.
+Doctor: OK.
+Patient: Disappeared after a couple of weeks, <UNIN/>where's the light, <UNIN/> that, you see that?
+Doctor: OK, right, yeah, whereabouts was it?
+Patient: Uh, I think sort of calf, back of my calf, because I didn't notice it, my wife noticed it actually.
+Doctor: When did you first notice it?
+Patient: Um, probably, uh, around the end of February, the middle to end of Feb. And then it, like, it didn't actually cause too much itching, or anything, at the time. And, I, it faded over a couple of weeks, I guess.
+Doctor: Did you have any fevers at that time?
+Patient: Um, I, to be honest that actually turns out it was a bit of a sore throat I had, um, so possibly a little bit feverish, but I, I sort of put it down to that.
+Doctor: Do you know where you got that, when it started? Had you been walking, did you get any bites that you noticed?
+Patient: Uh, I <UNIN/> like,  I do quite a lot of walking, and we did, um, quite a lot while we were out in the, on holiday as well, but definitely, um.
+Patient: Yeah, I mean, I don't, I don't recall any bugs, I don't remember seeing anything bitten but you often, like, yeah, as you're walking through, I was in shorts and, and boots but <INAUDIBLE_SPEECH/>/
+Doctor: OK.
+Doctor: Whereabouts were you in the States?
+Patient: Um, just sort of, um, he examined me, so.
+Doctor: OK, and any headaches, blurred vision, tingling, numbness?
+Patient: Um, no.
+Patient: But it's the sort of headache maybe in just generally feeling a bit crappy.
+Patient: <INAUDIBLE_SPEECH/>
+Doctor: And have you been able to go to work as usual?
+Patient: Um, I've been going to work. I don't know how effective it's been. But, yeah, been, been.
+Doctor: And what's your job?
+Patient: Um, I work for a health technology company actually.
+Doctor: OK, and has your concentration been affected, or your tiredness levels in the daytime at work?
+Patient: Yeah, definitely sort of tired and, um, yeah, less energy, sort of probably <INAUDIBLE_SPEECH/> than I, I would normally be.
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: Have you been able to exercise OK?
+Patient: Um.
+Patient: Not as much. I, I don't know if it's, I haven't been able to or I've just been a bit lazy with it. I <UNIN/> I'm not exercising as I would normally.
+Doctor: OK, fine, and, um, how's your mental health, your stress levels, all that?
+Patient: Hey.
+Patient: <UNIN/> Pretty good at the moment, actually. Like, it previously that has been an issue, but, um.
+Patient: Other than, sort of, physically feeling a bit.
+Patient: Uh, crappy, I've.
+Patient: Yeah, in a pretty good place.
+Doctor: OK. Apart from that rash, any other rashes on your skin, or swelling of your joints, or pain in your joints?
+Patient: Uh, yeah, sort of aching shoulders, back, the hips, knees, but sort of, yeah. Not <UNIN/>,
+Doctor: Any <UNIN/> swelling that you've noticed?
+Patient: No, <UNIN/>.
+Doctor: <UNSURE>Your</UNSURE> hands, wrists, ankles, toes.
+Patient: Uh, no.
+Doctor: OK, um, and any other significant medical problems in the past?
+Patient: Uh, I mean.
+Patient: <INAUDIBLE_SPEECH/>
+Doctor: Pardon?
+Patient: <UNIN/>Asthma and hay fever if they can help.
+Doctor: OK. Any flare-ups of your asthma recently?
+Patient: Uh, no, <UNIN/> pretty well <UNIN/>, I think.
+Doctor: Do you take your regular inhalers or other medication?
+Patient: Uh, yeah. I've got one of those, um, preventative, I think. Yeah <INAUDIBLE_SPEECH/>, but I've not used one.
+Doctor: You haven't been using it, you said?
+Patient: I, I have it. I've been using the <UNIN/> everyday for the morning and night but not the, uh, <UNIN/>.
+Doctor: OK.
+Doctor: And any, erm, do you take any other medications?
+Patient: Um, <UNIN/> I take, um, one of the antihistamines <UNIN/> it might be <UNIN/> can I get that from, just from the pharmacy.
+Doctor: Yeah, that's fine. Um, and do you smoke?
+Patient: <UNIN/> uh, <UNIN/>.
+Doctor: Drink any alcohol?
+Doctor: No.
+Patient: Sorry, occasionally, that was.
+Doctor: OK, and who do you live with at home?
+Patient: Uh, just my wife.
+Doctor: Um.
+Doctor: Sorry, um, so with this rash, we would need to investigate whether this has been a contributing factor to your symptoms. And just because of your symptoms, which have been ongoing for six weeks, that's obviously quite a long time to notice a change in your energy levels.
+Doctor: Um, I think it's important to get some blood tests, checking all the normal things, like liver, kidneys, blood count, <UNSURE>etc. But</UNSURE> also, some more specific things like, um, a bacterial infection you can sometimes get, uh, including one which you can get which can produce a rash like that. So, that would involve blood tests. Are you happy to do that?
+Patient: <INAUDIBLE_SPEECH/>
+Patient: Uh, yeah, I <INAUDIBLE_SPEECH/> but, uh, what, what's the infection?
+Doctor: Well, you can get, uh, you can get a bacterial infection caused which is called, um, it's called lyme disease that you can get a rash <UNSURE>like</UNSURE> that from a tick bite.
+Doctor: So that's something we would do a test for, as well. Um, and if that comes back positive, then there are specific antibiotics that we would give you to treat it.
+Patient: OK.
+Patient: OK.
+Doctor: So it's definitely worth checking for, but we would also check just for <UNIN/> which can cause reduced energy, tiredness and aching for, persistent over six weeks.
+Patient: OK.
+Doctor: So if you're happy to do that, if you book that through the support line, and then when you've had the test arrange a follow up about a week after, after you've had the test done.
+Patient: OK, so, do the test first and then, <UNIN/> and that follow up we can just do over the phone again? Or, <UNIN/> yeah.
+Doctor: Um, yeah, we can do that over the phone to start with.
+Patient: <UNSURE>All right</UNSURE>. Excellent.
+Doctor: OK?
+Patient: That, that's really helpful, thank you very much.
+Doctor: <INAUDIBLE_SPEECH/>
+Patient: Oops, sorry, you broke up a bit <UNSURE>there</UNSURE>.
+Doctor: Any other questions?
+Patient: Ohh, no, not <UNIN/>, no.
+Doctor: OK, that's great. Take care.
+Patient: OK, take care, thank you, bye.
+Doctor: Sorry <UNIN/>

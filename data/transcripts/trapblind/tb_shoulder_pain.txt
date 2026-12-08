@@ -1,0 +1,62 @@
+[doctor] Morning, come in, have a seat. So what can I do for you today?
+[patient] It's my shoulder, this one, the right one. It's been giving me grief for weeks now.
+[doctor] Okay, weeks. Roughly how long, do you think?
+[patient] Must be about six weeks now. Maybe a bit more.
+[doctor] And did it start suddenly, like you did something to it, or has it just crept up on you?
+[patient] No, nothing like that. I do painting and decorating, and we had this big exterior job, a three storey house, loads of overhead work, up and down ladders with the roller. It just sort of started aching and got worse over a couple of weeks.
+[doctor] So no fall, no wrench, no catching yourself on anything?
+[patient] No, nothing like that. I'd remember if I'd done that. It's just literally from all the reaching up.
+[doctor] That's really helpful, thank you. And whereabouts is the pain exactly, can you point to it?
+[patient] Sort of here, outside of the shoulder, top of my arm. Sometimes it goes a little bit down the arm but not past my elbow really.
+[doctor] Okay. And what makes it worse?
+[patient] Reaching up is the big one, especially out to the side or above my head. And lying on it at night, that's probably the worst bit actually, it wakes me up.
+[doctor] Right, so overhead reaching and lying on that side at night. Does anything ease it?
+[patient] Just resting it really. Keeping my arm down by my side. I've been taking a bit of ibuprofen when it's bad, that takes the edge off.
+[doctor] Good, that's useful to know. Now I want to ask a few questions just to check nothing else is going on. Any pain or stiffness in your neck at all?
+[patient] No, neck's fine, no problem there.
+[doctor] Any pins and needles, numbness, tingling down the arm into the hand?
+[patient] No, nothing like that.
+[doctor] And any weakness, like dropping things, or the arm giving way?
+[patient] No, it's more just painful than weak. I can still use it, it just hurts.
+[doctor] Okay, that's reassuring. Any weight loss you've noticed, without trying?
+[patient] No, nothing like that.
+[doctor] Any fevers, or night sweats where you're soaking the sheets?
+[patient] No, nothing like that either. Just the pain waking me up, not sweats.
+[doctor] Good, that's helpful. Any other joints bothering you, any swelling anywhere else?
+[patient] No, just the shoulder.
+[doctor] Any previous problems with this shoulder, or the other one?
+[patient] No, first time I've had anything like this.
+[doctor] Are you on any regular medications, any allergies?
+[patient] No regular meds, no allergies that I know of.
+[doctor] And it's your dominant arm, is it, the right?
+[patient] Yeah, right handed, and it's slowed me down at work a fair bit if I'm honest.
+[doctor] I bet, with the job you do. Right, let's have a look and a feel of it if that's alright. Can you take your top off for me, or just pull it up so I can see both shoulders?
+[patient] Yeah, no problem.
+[doctor] Okay, so looking at both sides, I can't see any obvious swelling, no muscle wasting around the shoulder, it looks symmetrical to the other side. Let me feel around the joint... no obvious hot or swollen areas, no tenderness right over the collarbone joint. Now can you lift your arm out to the side and up over your head for me, nice and slowly?
+[patient] Like this? ...Ah, yeah, there, right there it catches.
+[doctor] Okay, so that's interesting, so it's fine at the start, then it catches somewhere in the middle of the movement, and then it's alright again towards the top. Is that fair?
+[patient] Yeah, that's exactly it. Sore in the middle bit, then it eases off again once it's higher up.
+[doctor] That's called a painful arc, and it's a really useful sign. Now let me hold your arm here, elbow tucked in, and I want you to push your hand outwards against my hand, like you're trying to rotate your forearm out to the side, resist me.
+[patient] Like that?
+[doctor] Yes, push against me... okay, and is that painful?
+[patient] Yeah, that brings it on too.
+[doctor] Right, and now let me move your arm through the full range myself, just relax and let me do the work... okay, and if I guide it slowly like this, up and over, does that hurt as much?
+[patient] No, that's actually alright when you're doing it.
+[doctor] Good, that's what I'd expect. So to explain what I'm finding: when you actively lift the arm yourself, you get pain in that mid-range, the painful arc, and resisted rotation against my hand is also painful. But when I move it passively for you, guiding it through, the range is actually full and pain is much less. There's no wasting of the muscle, and your neck moves fully and painlessly, which tells me this isn't coming from your neck or a nerve being pinched.
+[patient] So what does that all mean then?
+[doctor] Put together, that picture points to what we call rotator-cuff-related shoulder pain, sometimes called subacromial pain syndrome. It's essentially irritation and overload of the tendons and the little bursa that sit under the point of your shoulder, and it's very much in keeping with the sort of repetitive overhead work you've been doing. It's not a tear as far as I can tell, there's no weakness or wasting to suggest that, it's more an overuse and irritation picture.
+[patient] That makes sense with the job, to be fair. Weeks and weeks of holding my arms up with that roller.
+[doctor] Exactly, that's a classic setup for it. So the good news is this usually settles with the right approach, it just takes a bit of time and a change in how you load it. First thing, where you can, I'd like you to ease off the sustained overhead work for a while, obviously tricky in your line of work, but if you can get a colleague to take the very high overhead sections, or break it up more with rests, that'll help it calm down.
+[patient] I'll try, we're pretty stretched at the minute, but I'll see what I can shift about.
+[doctor] Do what you reasonably can. For the pain, regular paracetamol will help, take it properly regularly rather than just when it's bad. I'd also suggest a topical anti-inflammatory gel, you rub that into the shoulder itself, it works locally and avoids some of the stomach issues you can get with tablets long term.
+[patient] Okay, I can get that from the pharmacy?
+[doctor] Yes, over the counter, no problem. I'm also going to refer you to physiotherapy, they'll build you a proper structured strengthening programme for the rotator cuff, that's really the main treatment that gets people better long term. While you're waiting for that appointment, there's a couple of simple things you can start at home: a pendulum exercise, where you lean forward, let the arm hang loose and gently swing it in small circles, and wall slides, where you stand facing a wall and slide your hand up it slowly within comfortable limits. Little and often, nothing that causes sharp pain.
+[patient] Yeah, I can do that at home in the evenings.
+[doctor] Good. I'd like to review you again in about six weeks to see how it's settling. If by then it's still not improving despite the rest, the gel, and the exercises, a steroid injection into the shoulder would be the next thing we'd talk about, that can calm the inflammation down and help you get on with the physio properly.
+[patient] Okay, that sounds sensible. Hopefully it won't come to that.
+[doctor] Hopefully not. Now, a bit of safety-netting before you go, just so you know what to watch for. If you suddenly lose power in the arm, like it properly weakens or you can't lift it at all, rather than just pain, come back and get it looked at sooner. Similarly if the pain becomes constant and unremitting at night, not just worse lying on it but grinding on regardless of position, or if you start feeling generally unwell with it, fevers, feeling rough, that's not typical for this and I'd want to see you again promptly rather than wait the six weeks.
+[patient] Right, sudden weakness, constant night pain, or feeling unwell, got it.
+[doctor] Perfect. Otherwise, keep up with the paracetamol and the gel, ease back on the overhead work as much as you can manage, do the pendulum and wall slide exercises gently, and I'll get that physio referral sent off today.
+[patient] Thanks very much, that's really helpful. Appreciate you explaining it all.
+[doctor] No problem at all. See you in six weeks, or sooner if any of those things I mentioned crop up.
+[patient] Will do. Cheers, bye.

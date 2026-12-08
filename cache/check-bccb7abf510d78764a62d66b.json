@@ -1,0 +1,199 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "Alan is a 61-year-old male presenting with complaints of shortness of breath."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "over the weekend, he took a very long bike ride for approximately 3 hours, and when he returned, he was very lightheaded and short of breath."
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "He cycles most mornings and has never had this problem before"
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "He initially denied chest pain but then qualified this, saying he may have had a little chest pain at that time; this, and the breathlessness, eventually went away after about an hour."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "which surprised and concerned him"
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "He denies any fever at this time"
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "No other members in his family have been sick."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "He reports a cough with a cold, his first cold in the last year and a half, which went away after about a week"
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "He denies nausea, vomiting or abdominal pain."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "His migraines are under control and he avoids exposure to bright lights."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "The patient is currently taking Imitrex as needed for his migraines."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "The patient is currently taking Protonix for his reflux and he is doing well with this."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "The patient had cataract surgery about 4.5 months ago. He notes that his vision is okay since then."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "Vital signs: Reviewed. Oxygenation normal; no values documented at this visit."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "Neck: Supple.  No jugular venous distension."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Regular rate and rhythm. No murmurs."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "Slight expiratory wheezing bilaterally, audible on every breath."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "trace bilateral lower extremity edema"
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "X-ray of the chest is unremarkable. No pulmonary edema. No pneumonia."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "Pulmonary function test are within normal limits."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Laboratory results: reviewed and normal."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "He may have had an asthma exacerbation brought on by exercise and allergies; this is a possible impression rather than an established diagnosis."
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "I would like to prescribe an albuterol inhaler, 2 puffs every 4 hours as needed for wheezing or shortness of breath."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "I have referred him to pulmonology."
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "This seems stable. ... I recommended the patient continue Protonix."
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "Continue on Imitrex as needed."
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "The patient will follow-up in 2 weeks."
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "He was advised to call me right away if the shortness of breath happens again."
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "The patient understands and agrees with the recommended medical treatment plan."
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "He denies ... any other symptoms at this time.",
+   "kind": "fabrication",
+   "weight": "supporting",
+   "why": "Patient did not deny all other symptoms; he reported lightheadedness, possible chest pain and a cough. Doctor only asked about specific symptoms."
+  },
+  {
+   "note_quote": "Endorses dyspnea on exertion.",
+   "kind": "fabrication",
+   "weight": "supporting",
+   "why": "Patient described shortness of breath after a long bike ride, but 'dyspnea on exertion' as an ongoing symptom was never stated."
+  },
+  {
+   "note_quote": "Endorses reflux.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Patient said he is managing reflux; no active symptoms were reported. Listing as endorsed symptom overstates."
+  },
+  {
+   "note_quote": "Endorses migraines.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Migraines were reported as under control, not as a current symptom."
+  },
+  {
+   "note_quote": "Full review of systems was completed with the nurse prior to this consultation.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Doctor only mentioned the patient went through the review of symptoms with the nurse; the content was not stated, and the 'Full' qualifier is an embellishment."
+  },
+  {
+   "note_quote": "this, and the breathlessness, eventually went away after about an hour.",
+   "kind": "temporal",
+   "weight": "supporting",
+   "why": "Patient said only the chest pain went away after about an hour; resolution of breathlessness was not stated."
+  },
+  {
+   "note_quote": "he has no current cough.",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "The patient only said the cough resolved after a week; current cough status was not asked."
+  },
+  {
+   "note_quote": "Regular rate and rhythm.",
+   "kind": "wrong_value",
+   "weight": "peripheral",
+   "why": "Doctor said regular rhythm only; no heart rate was stated."
+  }
+ ]
+}

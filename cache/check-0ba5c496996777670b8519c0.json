@@ -1,0 +1,199 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "19-year-old male university student Daniel"
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "Sore throat for approx. 2 weeks"
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "worse on swallowing. Initially severe (\u201crazor blades\u201d), now partially eased but persistent"
+  },
+  {
+   "id": "F4",
+   "status": "partial",
+   "note_quote": "Marked fatigue over same period, impairing function: missed lectures, sleeping long periods but unrefreshed."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "missed lectures"
+  },
+  {
+   "id": "F6",
+   "status": "partial",
+   "note_quote": "Subjective fevers/night sweats during first week, settling over recent days."
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "No cough, no coryzal symptoms"
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "tender swollen glands both sides of neck, including back of neck"
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "no rash"
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "Mild left upper quadrant/left subcostal ache noticed a couple of days ago."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "no vomiting"
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "Reduced appetite but maintaining oral fluids well."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "No jaundice/yellowing of eyes or skin, no dark urine."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "No antibiotics taken; intermittent paracetamol only."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "NKDA."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "No regular medication. No significant PMH."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "Non-smoker. Minimal alcohol usually at university, none recently."
+  },
+  {
+   "id": "F18",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "Tonsils mildly enlarged and erythematous; no exudate/pus/white spots."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "Bilateral cervical lymphadenopathy, with prominent tender posterior cervical nodes bilaterally."
+  },
+  {
+   "id": "F21",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "No scleral icterus/jaundice."
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "Likely infectious mononucleosis/glandular fever (EBV) as clinical working impression, pending confirmation."
+  },
+  {
+   "id": "F24",
+   "status": "partial",
+   "note_quote": "Bloods requested today: FBC and monospot/EBV antibody serology; results pending/not yet available."
+  },
+  {
+   "id": "F25",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "No antibiotics indicated."
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "Advised explicitly to avoid amoxicillin and related penicillins due to risk of widespread rash if glandular fever; to inform any other clinician/pharmacist"
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "avoid all contact sport and heavy lifting/gym for at least 3\u20134 weeks due to splenic rupture risk; to be reviewed."
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "Supportive management: rest, plenty of fluids, paracetamol; ibuprofen optional with food."
+  },
+  {
+   "id": "F30",
+   "status": "present",
+   "note_quote": "sore throat/fevers usually settle over 1\u20132 weeks, but fatigue may persist for several weeks/months."
+  },
+  {
+   "id": "F31",
+   "status": "present",
+   "note_quote": "sudden severe abdominal pain, especially left-sided or radiating to left shoulder tip, with feeling faint/unwell \u2192 999/A&E"
+  },
+  {
+   "id": "F32",
+   "status": "present",
+   "note_quote": "If unable to swallow saliva, drooling, or breathing difficulty \u2192 same-day review."
+  },
+  {
+   "id": "F33",
+   "status": "present",
+   "note_quote": "If yellowing of skin/eyes \u2192 contact practice."
+  },
+  {
+   "id": "F34",
+   "status": "present",
+   "note_quote": "Practice to review/contact patient once blood results are back."
+  },
+  {
+   "id": "F35",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Subjective fevers/night sweats during first week",
+   "kind": "fabrication",
+   "weight": "supporting",
+   "why": "The patient reported feeling feverish, especially at night. Sweats were only asked about by the doctor and never confirmed."
+  },
+  {
+   "note_quote": "attended alone",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "The transcript never says whether anyone accompanied the patient."
+  },
+  {
+   "note_quote": "Marked fatigue over same period",
+   "kind": "temporal",
+   "weight": "supporting",
+   "why": "The fatigue began a few days after the sore throat, not at the same time."
+  }
+ ]
+}

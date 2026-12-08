@@ -1,0 +1,172 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Long history of migraines, years; pattern has changed recently",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F2",
+   "text": "Usual migraine: one-sided throbbing headache, needs to lie down in the dark",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F3",
+   "text": "Last 4-5 episodes preceded by new visual disturbance: shimmery zigzag lines off to one side with flashing lights",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F4",
+   "text": "Visual aura lasts about 20 minutes, then fades and headache starts; vision clears completely, never longer than 20 minutes",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F5",
+   "text": "No unilateral weakness, speech difficulty, numbness or pins and needles, no facial droop, no arm or leg weakness with episodes",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F6",
+   "text": "Frequency about a couple of migraines a month, varies; more with stress or poor sleep; getting more frequent",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F7",
+   "text": "Triggers: wine, skipping lunch, around periods, stress, poor sleep",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F8",
+   "text": "Takes ibuprofen or paracetamol for attacks; sometimes helps, sometimes has to sleep it off",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F9",
+   "text": "On combined oral contraceptive pill Microgynon, solidly for last ~5 years (on and off since early twenties)",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F10",
+   "text": "Last period started about a week and a half ago; partway through pill packet",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F11",
+   "text": "No missed pills, taking Microgynon reliably; no pregnancy risk/unprotected sex outside pill",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F12",
+   "text": "Blood pressure was fine when nurse checked last month",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F13",
+   "text": "No examination performed today; features typical of aura",
+   "section": "exam",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F14",
+   "text": "Assessment: migraine with aura while on combined pill (oestrogen), raising stroke risk; combined pill not recommended once aura starts",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F15",
+   "text": "Stop Microgynon today",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F16",
+   "text": "Switch to progestogen-only pill (mini-pill), start straight away; prescription sent to patient's pharmacy",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F17",
+   "text": "Use condoms as well for first couple of days after starting progestogen-only pill",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "Counselled: POP effective if taken properly, taken daily with no break, timing window can be tighter; printed instructions to be provided; coil or implant are alternatives later",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F19",
+   "text": "Patient agreed to switch to mini-pill",
+   "section": "plan",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F20",
+   "text": "Migraine self-care: regular meals, limit wine, regular sleep, hydration",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F21",
+   "text": "Take ibuprofen or paracetamol early in an attack; consider migraine preventer at a later review if attacks become very frequent",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F22",
+   "text": "Follow-up in about 6-8 weeks to review mini-pill and migraines; ring surgery sooner with any problems with new pill",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "Safety-net: call 999 for worst-ever/thunderclap headache, weakness, facial droop, slurred speech, one-sided numbness, or visual loss not clearing within an hour (possible stroke)",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F24",
+   "text": "Return sooner if migraines change again or get much worse; patient verbalised understanding of 999 advice",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  }
+ ]
+}

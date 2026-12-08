@@ -1,0 +1,214 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Referred by pharmacy after a walk-in blood pressure machine reading; patient was at the pharmacy for hay fever medication and the reading was incidental",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F2",
+   "text": "Pharmacy BP reading 162/98 mmHg (written down by pharmacy staff)",
+   "section": "results",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F3",
+   "text": "No headaches; feels completely fine",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F4",
+   "text": "No visual disturbance (no blurring or spots)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F5",
+   "text": "No chest pain or tightness, including on exertion",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F6",
+   "text": "No abnormal breathlessness; only puffs a bit running for a bus, no more than expected",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F7",
+   "text": "No ankle swelling",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F8",
+   "text": "Never smoked",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F9",
+   "text": "Alcohol: couple of beers at the weekend, sometimes none",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F10",
+   "text": "Desk job in logistics, sedentary, screen-based most of the day",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F11",
+   "text": "Does not exercise; has gained some weight over the last few years",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F12",
+   "text": "Family history: father on antihypertensive tablets, started in his fifties; father alive aged 78",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F13",
+   "text": "Patient is in his/her mid-fifties",
+   "section": "other",
+   "source": "clinician_observed",
+   "weight": "peripheral"
+  },
+  {
+   "id": "F14",
+   "text": "No known medical problems (no diabetes or kidney disease); rarely attends the GP, first visit in years",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F15",
+   "text": "No regular medication; occasional antihistamines in summer for hay fever",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F16",
+   "text": "Clinic BP measured after resting seated for a few minutes: 156/94 mmHg in one arm and 154/92 mmHg in the other arm; readings similar between arms and lower than pharmacy reading",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F17",
+   "text": "Assessment: raised BP readings but hypertension not diagnosed on clinic or pharmacy readings; possible white coat effect",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "No antihypertensive medication started today",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "Plan: 24-hour ambulatory BP monitoring, fitted by the nurse, appointment to be booked for sometime next week; wear for full 24 hours then return it",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "Baseline bloods this week: kidney function, glucose, HbA1c, cholesterol; done at the desk downstairs",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "Urine sample to check for protein",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F22",
+   "text": "ECG to be done this week",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "Lifestyle advice: brisk half-hour walk most days",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F24",
+   "text": "Lifestyle advice: reduce salt (ready meals, crisps, no added salt at table); patient admits liking crisps",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F25",
+   "text": "Lifestyle advice: weight loss; keep alcohol at current level or lower",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F26",
+   "text": "Follow-up with the doctor in 2 to 3 weeks to review ambulatory monitor average and blood results and decide on treatment",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "Safety net: chest pain, sudden very severe headache (worst ever), new vision problem, or sudden breathlessness requires urgent assessment, or A&E if out of hours",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "Safety net: if any BP reading is over 180 systolic or over 120 diastolic and stays there, phone the surgery the same day rather than waiting for the appointment",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F29",
+   "text": "Patient understood the plan, repeated back the safety-net advice, and was reassured; no further questions",
+   "section": "other",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F30",
+   "text": "Patient to book blood test and monitor appointment at the front desk on the way out",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  }
+ ]
+}

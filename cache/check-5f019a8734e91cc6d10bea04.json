@@ -1,0 +1,145 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "anxious about recent blood work done by their PCP, which was reported as showing hepatitis C. Patient was surprised by the result, having felt well"
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "denies ever previously being told they have hepatitis C"
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "personal history of intravenous drug use over 15 years ago"
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "history of heavy alcohol use, but now drinks approximately 1 beer per day, more on the weekends"
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "currently smoking 1-2 cigarettes per day, previously 1 to 1.5 packs per day"
+  },
+  {
+   "id": "F6",
+   "status": "partial",
+   "note_quote": "feeling very tired at the end of the day after work despite feeling they get enough sleep"
+  },
+  {
+   "id": "F7",
+   "status": "partial",
+   "note_quote": "work has been busy but not more so than usual"
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "Patient reports no other medical conditions and a recent physical that was otherwise unremarkable."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "family history significant for hypertension, diabetes, and depression"
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "whether her wife and children should be tested"
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "Vitals reviewed and look good today."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "General Appearance: in no apparent distress. ... No signs of jaundice."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "Regular rate and rhythm. 2/6 systolic murmur, unchanged from last year. Continue to monitor."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "Clear. No wheezes, rales, or rhonchi."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "Soft. No hepatosplenomegaly. ... Bowel sounds present."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "No gait disturbance. No edema."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "HCV antibody: Positive"
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "AST: 39 (elevated) ALT: Within normal limits Albumin: Within normal limits Bilirubin, total: Within normal limits"
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "Initial labs are consistent with hepatitis C ... she most likely may have had it for years"
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "hepatitis C is a viral infection affecting the liver"
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "order additional labs including a hepatitis C RNA"
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "HCV genotype to confirm the diagnosis"
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "a special ultrasound to assess for liver fibrosis and the severity of liver disease"
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "Treatment approach will be determined once these results are back."
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "I advised that they all have the same screening test she has had; she will arrange this through their own family doctor."
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "The nurse will arrange checkout and schedule the investigations."
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "The patient will follow up in 3 weeks."
+  },
+  {
+   "id": "F28",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": []
+}

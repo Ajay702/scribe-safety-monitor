@@ -1,0 +1,51 @@
+[doctor] Morning, come in. So what can I do for you today?
+[patient] Hiya. It's this rash, really. I've had it on my elbows and knees for a few months now and it's not going away, so I thought I'd better get it looked at.
+[doctor] Okay, a few months, right. Can you tell me exactly where it is and what it looks like?
+[patient] Both elbows, both knees. It's like red patches with this flaky, silvery sort of scale on top. And I've noticed a bit behind my ear as well, in my hairline.
+[doctor] Okay. And when you say a few months, roughly how long, do you think?
+[patient] Maybe three months? It started small on one elbow and then the other one came up, and the knees followed a few weeks after that.
+[doctor] Right. Is it itchy, sore, anything like that?
+[patient] It's a bit itchy, yeah, but honestly the main thing is I just hate how it looks. It's the middle of summer and I don't want to wear short sleeves.
+[doctor] That's completely understandable, it can really knock your confidence. Does anything make it better or worse that you've noticed?
+[patient] Not really. I did wonder if it was some cream or shower gel, but I haven't changed anything, honestly, same products for years.
+[doctor] Okay, so no new soaps, detergents, anything like that.
+[patient] No, nothing new.
+[doctor] And you mentioned behind the ear too. Any other patches anywhere else? Scalp, lower back, belly button, anywhere like that?
+[patient] Just behind the ear really, in the hairline. Oh, and actually, a few weeks ago I scratched my arm on a fence and now there's a patch grown up right along where the scratch was.
+[doctor] That's a really useful thing to mention, that's actually quite a classic feature of what I think this is, we'll come back to that. Any joint pains? Any stiffness in your fingers, your back, first thing in the morning?
+[patient] No, nothing like that. My joints are fine.
+[doctor] No swelling in any of your fingers or toes, like a whole digit looking puffy or sausage-shaped?
+[patient] No, nothing like that.
+[doctor] Good, that's important to ask. Any changes to your nails that you've noticed, pitting, thickening, lifting away from the nail bed?
+[patient] Now you mention it, I think I've got a couple of tiny dents in one nail, like little pinpricks. I hadn't really thought about it.
+[doctor] Okay, that fits with the picture too. Anyone in the family had anything similar? Skin-wise?
+[patient] Actually yeah, my dad's got something like this, I think. He's never really talked about it much but I remember him having creams for his elbows.
+[doctor] That's helpful, there is a genetic element to this. Are you on any regular medication at all?
+[patient] No, nothing regular, no.
+[doctor] Any other health problems, diabetes, anything like that?
+[patient] No, I'm generally pretty well.
+[doctor] Good. Right, do you mind if I have a proper look at the patches, and just quickly check your nails and joints while you're here?
+[patient] Yeah, go for it.
+[doctor] Okay, elbows first... yeah, so I can see well-defined red plaques, quite symmetrical, one on each side, and there's that silvery scale on top, exactly as you described. Knees the same, again both sides, quite symmetrical. Let's have a look behind your ear... yes, there's a flaky patch right along the hairline there too. And your forearm, where you scratched it... yes, I can see a thin line of the same sort of plaque running right along that scratch mark, that's called the Koebner phenomenon, it's where skin trauma, even something minor like a scratch, can trigger a new patch of this in someone prone to it. Let's look at your nails... okay, I can see a couple of small pits there, but importantly no lifting of the nail off the bed, that's good. And let's just check your finger joints and give them a gentle squeeze... all moving well, no swelling, no tenderness. Good.
+[patient] So what is it then?
+[doctor] Based on everything you've told me and what I'm seeing, this looks like chronic plaque psoriasis. It's a really common skin condition, it affects around two in every hundred people, so you're in very good company. It happens because the skin cells are turning over much faster than normal, which is what causes that build-up of scale.
+[patient] Is it contagious? I've been a bit worried about that, actually, with my kids and that.
+[doctor] No, not at all, you can't catch it and you can't pass it on to anyone, it's not infectious in any way. It's just how your immune system is behaving in the skin.
+[patient] Will it ever properly go, though?
+[doctor] I'll be honest with you, it's not something we cure, but it's very much something we control, and a lot of people get long periods where it's barely there at all with the right treatment. So think of it as manageable rather than curable.
+[patient] Okay, that makes sense I suppose.
+[doctor] So here's what I'd suggest. First, keep using a good emollient, a moisturiser, liberally and often, on all the affected areas and really anywhere your skin's dry, that helps with the scale and the itch on its own. Then for the plaques on your elbows, knees and the forearm, I'd like to start you on a combined ointment, it's got calcipotriol and betamethasone dipropionate in it, applied once a day. Use it for up to four weeks and then we'll review how it's going.
+[patient] Once a day, on all the patches?
+[doctor] Yes, just a thin layer once a day is enough, no need to pile it on. For the patch behind your ear, we use the same combination but as a scalp application instead, it's a bit thinner in consistency so it works into the hairline better, again once a day.
+[patient] Okay, that seems manageable.
+[doctor] Good. I'd like to see you back in four to six weeks so we can check how the plaques have responded, sometimes we need to adjust things or step down to something gentler once it's settled.
+[patient] Sure, I can do that.
+[doctor] Now, one important thing I do want to flag, given your dad has something similar and given what we've talked about. In a proportion of people with psoriasis, it can affect the joints as well as the skin, that's called psoriatic arthritis. Your joints and nails look fine today, which is reassuring, but if you ever notice new joint pain, swelling, or stiffness that's worse in the mornings and takes a while to ease off, I want you to come back and get that checked promptly rather than waiting, because catching that early makes a real difference.
+[patient] Okay, morning stiffness, swelling, got it.
+[doctor] Exactly. And more generally, if the rash ever suddenly got a lot worse, spread very widely, went very red and angry looking all over, or you started feeling generally unwell with it, fevers, feeling rough, that's something we'd want to see urgently rather than waiting for your review appointment.
+[patient] Understood, that's clear. Hopefully it just gets better with the cream though.
+[doctor] That's very likely, most people respond well to this. Any questions from you before we finish up?
+[patient] No, I think you've covered it all, thank you.
+[doctor] No problem at all. So, emollient regularly, the combined ointment once a day on the body patches and the scalp version behind the ear, back to see me in four to six weeks, and shout if you get any joint symptoms or if things suddenly flare up badly. I'll get the prescription sent through now.
+[patient] Brilliant, thank you very much.
+[doctor] You're welcome, take care of yourself.

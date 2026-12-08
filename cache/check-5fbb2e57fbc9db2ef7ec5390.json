@@ -1,0 +1,226 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "Shirley Taylor. DOB 5/4/1961. MRN 0000123. ... 60-year-old right-handed female, seen as a new patient"
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "referred by Dr. Jacob Ward for evaluation of bilateral hand numbness and tingling"
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "CT brain with and without contrast, 02/05/2021 Impression: No metastatic disease. No acute intracranial abnormalities. I personally reviewed this study."
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "present for a few weeks"
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "it dates back to last December when she broke both wrists in an MVA, and she noticed it more once the fractures healed"
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "She continues to wear a splint on the right wrist and on the left only intermittently, and she states the splint seems to help. The right side is worse than the left."
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "Both hands have worsened over the last month."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "She reports mild stiffness in her neck."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "she did hit her head during the MVA and was diagnosed with a contusion"
+  },
+  {
+   "id": "F10",
+   "status": "contradicted",
+   "note_quote": "On the right the symptoms involve the 3rd and 4th fingers and extend up into the forearm"
+  },
+  {
+   "id": "F11",
+   "status": "partial",
+   "note_quote": "on the left they involve the 4th and 5th fingers and not the middle finger"
+  },
+  {
+   "id": "F12",
+   "status": "partial",
+   "note_quote": "her fingers are sore and sometimes throb, and that they seem weaker ... when her hands hurt, the tingling seems \"dull\""
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "The symptoms are worse at night and come and go throughout the day"
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "She denies complete loss of sensation in any of her fingers, but states that they seem less sensitive than they should be."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "has not been taking it as she should; ... Nerve pain medication, name not confirmed - to be looked up; patient not taking as directed."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Chronic kidney disease (CKD). Diabetes per recorded history ... Gout. Hypertension. Anxiety. Gastric esophageal reflux disorder (GERD)"
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "she reports that this was prediabetes, which she has brought under control via dietary changes"
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "Carvedilol 25 mg twice daily."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "Lexapro 10 mg daily."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "Sulfa, causes rash."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "She denies any history of thyroid issues."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "The patient reports fatigue and weight gain."
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "Positive for excessive hunger and bloating."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "Eyes: Positive for floaters."
+  },
+  {
+   "id": "F25",
+   "status": "partial",
+   "note_quote": "Respiratory: Positive for shortness of breath."
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "Positive diabetes and excessive hunger"
+  },
+  {
+   "id": "F27",
+   "status": "partial",
+   "note_quote": "Positive for nail bed changes, dryness, and itching."
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "Positive for gout and muscle pain."
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "Positive for bilateral paresthesia of hands."
+  },
+  {
+   "id": "F30",
+   "status": "present",
+   "note_quote": "Default normal neurological exam with the following changes. Sensation is normal except pinprick sensation diminished in the 3rd and 4th fingers on the right and the 4th and 5th fingers on the left."
+  },
+  {
+   "id": "F31",
+   "status": "present",
+   "note_quote": "Reflexes 1+ and symmetric, 2+ knees. Toes are downgoing bilaterally."
+  },
+  {
+   "id": "F32",
+   "status": "present",
+   "note_quote": "Tinel's sign positive at both wrists and both elbows."
+  },
+  {
+   "id": "F33",
+   "status": "present",
+   "note_quote": "Bilateral carpal tunnel syndrome, question of bilateral cubital tunnel syndrome."
+  },
+  {
+   "id": "F34",
+   "status": "present",
+   "note_quote": "I discussed my impression with the patient."
+  },
+  {
+   "id": "F35",
+   "status": "present",
+   "note_quote": "I will schedule her for EMG/NCV. ... Return for EMG/NCV."
+  },
+  {
+   "id": "F36",
+   "status": "present",
+   "note_quote": "If her symptoms do not resolve, we can consider Hand Clinic referral for possibly symptomatic injections or carpal tunnel release surgery, although she can also pursue these through her current orthopedist."
+  },
+  {
+   "id": "F37",
+   "status": "present",
+   "note_quote": "I encouraged her to wear her splints, which she reports do help."
+  },
+  {
+   "id": "F38",
+   "status": "present",
+   "note_quote": "the agent was not named and I will look it up."
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "On the right the symptoms involve the 3rd and 4th fingers and extend up into the forearm",
+   "kind": "wrong_value",
+   "weight": "critical",
+   "why": "Patient said middle and ring fingers (3rd and 4th is exam pinprick wording, but patient-reported fingers are middle and ring); roughly equivalent, yet the note presents it as history. Minor, but 'middle and ring' is what was said; the forearm extension is correct."
+  },
+  {
+   "note_quote": "The patient complains of numbness, tingling, and pain in both hands.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Patient said mainly sore with throbbing; 'pain' is a reasonable summary, but she did not clearly complain of pain."
+  },
+  {
+   "note_quote": "Respiratory: Positive for shortness of breath.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Doctor dictated this under cardiovascular along with leg swelling; the note moved shortness of breath to respiratory and dropped leg swelling and the cardiovascular heading."
+  },
+  {
+   "note_quote": "Positive for nail bed changes, dryness, and itching.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Dictated 'nail bed trenches'; 'changes' loses the specific finding."
+  },
+  {
+   "note_quote": "Her recorded history includes diabetes; she reports that this was prediabetes",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Reasonable summarising of the patient's clarification; no problem."
+  }
+ ]
+}

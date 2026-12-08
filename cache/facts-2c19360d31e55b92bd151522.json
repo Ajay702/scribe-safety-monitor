@@ -1,0 +1,200 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Patient anxious about recent blood work by PCP showing hepatitis C; surprised as she has been feeling fine",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F2",
+   "text": "Never previously told she has hepatitis C",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F3",
+   "text": "Past IV drug use years ago ('used to party a lot'); clean for over fifteen years",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F4",
+   "text": "Alcohol: used to drink much more; now about one beer a day, slightly more on weekends",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F5",
+   "text": "Smoker: currently 1-2 cigarettes a day, down from 1.5 packs a day",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F6",
+   "text": "Fatigue: tired at the end of the day after work despite getting enough sleep; new/recent change from previous baseline",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F7",
+   "text": "Work not much busier than usual; describes herself as a workaholic",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  },
+  {
+   "id": "F8",
+   "text": "No other medical conditions; recent physical with PCP found nothing else",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F9",
+   "text": "Family history of hypertension, diabetes and depression",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F10",
+   "text": "Has a wife and kids",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F11",
+   "text": "Vitals reviewed and look good",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F12",
+   "text": "General: no distress; no jaundice on skin exam",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F13",
+   "text": "Heart: regular rate and rhythm; 2/6 systolic murmur, unchanged from last year; continue to monitor",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F14",
+   "text": "Lungs clear, no wheezes, rales or rhonchi",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F15",
+   "text": "Abdomen: bowel sounds present, soft, no hepatosplenomegaly",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F16",
+   "text": "Musculoskeletal: no gait disturbance, no edema",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F17",
+   "text": "HCV antibody test positive",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "Liver panel: AST elevated at 39; ALT, albumin and total bilirubin within normal limits",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "Assessment: hepatitis C, initial labs consistent; likely has had it for years",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "Explained hepatitis C is a viral infection affecting the liver",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F21",
+   "text": "Order hepatitis C RNA to confirm diagnosis",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F22",
+   "text": "Order HCV genotype",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "Order special ultrasound to assess liver fibrosis/severity of liver disease",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F24",
+   "text": "Treatment to be decided after confirmatory results and fibrosis assessment",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F25",
+   "text": "Wife and kids should be screened with the same tests as the patient; patient will have them book with their family doctor",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F26",
+   "text": "Nurse to check out patient and schedule tests",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F27",
+   "text": "Follow-up in about three weeks",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "Doctor praised patient's sobriety and reduced smoking; encouraged to keep it up",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "peripheral"
+  }
+ ]
+}

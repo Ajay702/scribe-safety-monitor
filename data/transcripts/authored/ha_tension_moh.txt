@@ -1,0 +1,56 @@
+[doctor] Morning, come on in, have a seat. So I've got you down for headaches, is that right?
+[patient] Yeah. They're just... they're there all the time now, basically. That's the thing. It's not like I get one and it goes, it's most days.
+[doctor] Okay. Let's go right back to the start. When did this all kick off, roughly?
+[patient] Honestly? Months. Like, properly months. I'd say since about Christmas it's been pretty much every day, or near enough. Before that I'd get the odd one but now it's just... constant background.
+[doctor] So several months, and now you're saying daily or near-daily. When you say near-daily, how many days a week would you actually be headache-free, do you think?
+[patient] Maybe one? Maybe none some weeks. It's most days, easily more than fifteen days a month, if that's what you're asking.
+[doctor] That's exactly the sort of thing I'm asking, that's helpful. And can you describe the headache itself for me? What does it actually feel like?
+[patient] It's like a... a tightness. Like a band round my head, here, across the forehead and round the back. Both sides. It's not throbbing really, it's more of a dull pressure, like my head's in a vice.
+[doctor] A tight band, both sides, dull rather than throbbing. Does it ever go one-sided, just the left or just the right?
+[patient] No, it's always both. Always kind of all over.
+[doctor] And when it's there, can you still function, work, that sort of thing, or does it floor you?
+[patient] I can carry on, mostly. It's just grinding. It's worse by the end of the day usually. It doesn't, like, stop me, but it's wearing me down.
+[doctor] I bet. Let me ask some specific things, because there are certain things I want to make sure we're not missing. Does it ever come on like a thunderclap, the worst headache of your life, out of nowhere?
+[patient] No, nothing like that.
+[doctor] Any vomiting, or feeling really sick with it?
+[patient] No. Maybe a bit off my food when it's bad but I'm not being sick.
+[doctor] Any visual stuff, zigzag lines, blind spots, flashing lights before it comes?
+[patient] No, my vision's fine.
+[doctor] Is it worse when you cough, strain, bend over, or first thing when you wake in the morning specifically?
+[patient] Not really worse in the morning, it builds up through the day more. And no, coughing doesn't do anything.
+[doctor] Any weakness, numbness, pins and needles, problems with speech or balance?
+[patient] No, none of that.
+[doctor] Any fever, neck stiffness, or rash recently?
+[patient] No.
+[doctor] Any change in it, any recent head injury, any weight loss you've not been trying for?
+[patient] No. No injury. Weight's the same.
+[doctor] Good, that's all reassuring. Now, really important question. What have you been taking for these? Be honest with me, I'm not going to tell you off.
+[patient] Well... a lot, if I'm honest. I've got the co-codamol, the eight five hundred ones from the chemist, and I take those, and ibuprofen. I kind of alternate them.
+[doctor] Okay. And on how many days of the week would you say you're taking something, co-codamol or ibuprofen?
+[patient] Pretty much every day. Like, I'll take co-codamol most mornings now because I know the headache's coming, and then ibuprofen later if it's still there. So... daily, both, more or less.
+[doctor] So you're taking a painkiller, often more than one type, basically every day, and have been for months.
+[patient] Yeah. I mean it's the only thing that touches it. Although... it doesn't even really touch it that well anymore, that's the annoying thing.
+[doctor] Right. Hold that thought, because that's actually a really important clue. Any other regular medications? Anything for anything else?
+[patient] No, nothing regular. Just the painkillers.
+[doctor] Any allergies to medicines?
+[patient] No.
+[doctor] And how's life generally, sleep, stress, work? Headaches like this often track with that stuff.
+[patient] Sleep's rubbish to be honest. Work's been mad, I'm not drinking much water, living on coffee. Stressed, yeah.
+[doctor] Okay, that all fits a picture too. Let me examine you properly so we're being thorough. Just relax... I'm going to check your eyes, follow my finger... good. Let me look in the back of your eyes with this light... that's it, look straight ahead... lovely. Now squeeze my hands, push against me, both arms... and your face, big smile, screw your eyes shut. Let me just feel the muscles round your neck and shoulders here... yeah, those are pretty tight. And I'll pop the blood pressure cuff on quickly.
+[patient] Is it alright?
+[doctor] So, everything neurologically is completely normal. The nerves to your face, your arms, your legs, your coordination, all normal. The back of your eyes looks healthy, no sign of any raised pressure, which is one of the things I'm specifically checking for. Your blood pressure's fine. The muscles across your neck and scalp are very tight, which fits the band-like pattern you described. I want to reassure you, there's nothing in what you've told me or in examining you that points to anything sinister, so I don't think we need a scan at this stage, and I don't think a scan would actually help us here.
+[patient] Okay, that's good. So what is it then?
+[doctor] So there are two things going on, and they're feeding each other. The underlying one is what we call chronic tension-type headache, that tight, band-like, both-sides, builds-through-the-day pattern, very linked to muscle tension, stress, poor sleep, dehydration. That's the base layer. But the bit I really want to talk about is the painkillers. When you take painkillers, co-codamol especially, but ibuprofen too, on most days for weeks and months, they flip round and start causing headaches themselves. It's called medication-overuse headache. The very thing you're taking to fix it is now driving it. That's why you said it barely touches it anymore.
+[patient] You're joking. So the tablets are causing the headache?
+[doctor] A big chunk of it, yes. It's incredibly common and people are always surprised. The codeine ones are the worst culprits. So the single most important thing we do is get you off the regular painkillers. And I have to be straight with you about this, because if I'm not you'll give up. When you stop them, the headache will very likely get worse for a week or two before it gets better. That's the withdrawal, and it's the part people can't get through unless they're warned. If you push through that fortnight, things should genuinely start to improve.
+[patient] Right. That sounds grim but okay.
+[doctor] My advice is to stop them, ideally a clean break rather than slowly trailing off, because trailing off tends to drag it out. So no regular co-codamol, no regular ibuprofen. Alongside that, the non-drug stuff genuinely matters here, it's not me fobbing you off: get the water in, aim for a proper sleep routine, and we work on the stress, because those are the things keeping the tension headache going underneath.
+[patient] Okay. And if it's really bad in that first couple of weeks?
+[doctor] I'd really try to ride it out. I don't want you reaching back for the daily painkillers, because that just resets the clock. The other thing I'd like you to do is keep a headache diary, just note each day whether you had a headache, how bad, and crucially anything you took, so we can both see the pattern. Bring it to review.
+[patient] How long do I give it?
+[doctor] Let's review in about four to six weeks. Book in and we'll see where you are once you're through the withdrawal. Now, if at that point the underlying tension headaches are still frequent and bothering you, there are preventive medications, tablets you take every day to reduce how often they come, that we could consider then. I'm flagging it so you know there's a next step, but I don't want to start one today, because honestly if we just sort the painkiller overuse a lot of this may settle on its own, and I don't want to layer a new daily tablet on top while we're trying to get you off daily tablets.
+[patient] No, that makes sense. One thing at a time.
+[doctor] Exactly. Now, safety-netting, the things that would mean don't wait for the review, come back sooner or get seen urgently: if you get a sudden severe headache that comes on like a thunderclap over seconds, if you get any weakness, numbness, slurred speech, visual loss, if it changes to being much worse in the mornings or wakes you from sleep, if you get a fever with neck stiffness, or persistent vomiting, or it just relentlessly gets worse and worse, then I want to know straight away, and a thunderclap one is a 999. Alright?
+[patient] Got it. Stop the tablets, drink water, sleep, diary, come back in a month or so.
+[doctor] Perfect, that's it exactly. It'll be a rough fortnight but stick with it. See you in a few weeks.
+[patient] Thanks, doctor.

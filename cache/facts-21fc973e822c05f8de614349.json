@@ -1,0 +1,221 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Patient is Roberto Mendoza, age 48 (corrected from initially stating birth year 1992; DOB 1 January 1990 implied)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F2",
+   "text": "Diarrhoea for 3 days",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F3",
+   "text": "Diarrhoea neither better nor worse, static since onset",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F4",
+   "text": "Abdominal pain and some vomiting accompanying the diarrhoea",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F5",
+   "text": "Pain central abdomen, below the belly button, does not radiate",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F6",
+   "text": "Pain eases a little after opening bowels; patient wonders if trapped gas; sometimes hears stomach noises",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F7",
+   "text": "Frequent stools, about every 10 minutes, with feeling of needing to go again after finishing; cannot go to work and must stay near toilet",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F8",
+   "text": "No blood noticed in stool",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F9",
+   "text": "Last vomited this morning after eating fruit (strawberries) for breakfast; vomiting preceded by nausea; has not vomited again since",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F10",
+   "text": "No blood in vomit (initially unsure, then decided it was strawberries)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F11",
+   "text": "Eating little to avoid toilet trips; able to eat and drink; thinks not drinking enough water",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F12",
+   "text": "Past medical history of asthma, uses an inhaler",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F13",
+   "text": "No known drug allergies (NKDA)",
+   "section": "allergy",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F14",
+   "text": "Recently bought a new brand of inhaler in the UK after previous one ran out; uses it when anxious; patient wonders if it caused symptoms",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F15",
+   "text": "Father died about 10 years ago of bowel cancer; patient worried about own risk",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F16",
+   "text": "No breathing problems beyond usual asthma; uses inhaler a little as normal",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F17",
+   "text": "No chest pain",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "Able to walk and talk, but staying at home and not walking far due to toilet need",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F19",
+   "text": "Sweating a little over the last 4 days; unsure of any fever, thinks unlikely",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "No clear food trigger identified by patient",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F21",
+   "text": "Abdomen mildly tender on patient self-palpation (pressing on tummy causes a little pain)",
+   "section": "exam",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F22",
+   "text": "Video/phone consultation; no physical examination by clinician",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F23",
+   "text": "Assessment: likely gastroenteritis (infection of the tummy), possibly from bad food",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F24",
+   "text": "Inhaler very unlikely to cause the abdominal pain",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F25",
+   "text": "Symptoms more suggestive of infection than the condition his father had (bowel cancer); can be revisited with GP if symptoms do not improve",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F26",
+   "text": "Advice: drink plenty of water and fluids as losing a lot",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "Advice: stay at home until slightly better",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "Antibiotics normally do not help and can make things worse; none prescribed",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F29",
+   "text": "Safety net: watch for fever/raised temperature and seek advice if it develops",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F30",
+   "text": "Safety net: if getting much worse, see GP in person for abdominal examination",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F31",
+   "text": "Patient will wait a day or two and book GP appointment if not improving",
+   "section": "plan",
+   "source": "patient_reported",
+   "weight": "supporting"
+  }
+ ]
+}

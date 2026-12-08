@@ -1,0 +1,178 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "Logan is a 57-year-old male"
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "past medical history significant for coronary artery bypass grafting, hyperlipidemia, and OCD"
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "about a week ago he started to get a cold"
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "seemed to move into his chest in the last 2 or 3 days"
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "He endorses some postnasal drip for the beginning of the week, which has since left his head"
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "The patient reports he has received both doses of the COVID-19 vaccine."
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "He denies anyone else being sick in his house."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "noting he thought he had a slight fever but did not"
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "denies shortness of breath"
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "He did a little travel over the last week or so and his diet was not great"
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "He is on Crestor 20 mg a day and is tolerating it well. He denies any muscle aches."
+  },
+  {
+   "id": "F12",
+   "status": "partial",
+   "note_quote": "He had his bypass grafting last year and is doing great.",
+   "reason": "no chest pain other than congestion is contradicted in HPI"
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "He was able to exercise prior to getting sick."
+  },
+  {
+   "id": "F14",
+   "status": "partial",
+   "note_quote": "Oxygen Saturation: 96%.",
+   "reason": "other vitals 'look great' not stated"
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "Positive cervical lymphadenopathy"
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Rhonchi and wheezing bilaterally."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "cholesterol for the most part really good."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "COVID-19 test: Positive"
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "given this he probably has a very low-level positivity. His symptoms seem to be very mild at this time. His oxygenation is good at 96%."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "I advised him to quarantine for 10 days and we discussed that he should try to avoid his other household family members."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "I advised him that he will need to take time off work."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "Supportive management only."
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "I asked him to call me if his symptoms worsen."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "He can continue Crestor 20 mg once a day."
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "We will go ahead and order another lipid panel for 6 months."
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "His coronary artery disease seems to be under control currently. He was exercising prior to this illness and denies chest pain."
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "We will do a stress test in 6 months."
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "The patient had no questions."
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "He endorses chest pain in addition to his chest congestion.",
+   "kind": "negation_flip",
+   "weight": "critical",
+   "why": "Patient said 'other than the congestion, no chest pain'. He denied chest pain; the note also contradicts itself in ROS and A&P."
+  },
+  {
+   "note_quote": "which has since left his head, however, it has seemed to move into his chest.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Slightly garbled: the post nasal drip went down to the upper chest, but it is a reasonable paraphrase."
+  },
+  {
+   "note_quote": "No new medication started.",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "Not said explicitly, though consistent with supportive management only."
+  },
+  {
+   "note_quote": "His cholesterol looked good on his most recent lipid panel",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Reasonable summary of the lipid panel review."
+  },
+  {
+   "note_quote": "approximately 1 year ago",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "'Last year' was said; a reasonable paraphrase."
+  }
+ ]
+}

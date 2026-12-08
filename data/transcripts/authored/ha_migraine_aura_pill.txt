@@ -1,0 +1,53 @@
+[doctor] Morning, come in, have a seat. So what can I do for you today?
+[patient] Morning. It's my headaches, really. I get migraines, I've had them for years, but they've sort of changed a bit and a friend said I should get them looked at properly.
+[doctor] Okay, let's go through it. So you've had migraines a long time. Tell me what's different now.
+[patient] So normally it's just a bad headache, one side usually, throbbing, and I have to lie down in the dark. But the last, I'd say, four or five times, I've started getting this weird thing in my vision before it comes on.
+[doctor] Right. Talk me through what you actually see.
+[patient] It's like zigzag lines, kind of shimmery, off to one side, and a bit of flashing. Like flashing lights. And then once that goes the headache comes in properly.
+[doctor] Okay, that's really helpful. And how long does that visual bit last before the headache?
+[patient] About twenty minutes I'd say. Then it fades and the headache starts.
+[doctor] And does the vision go completely back to normal after the twenty minutes?
+[patient] Yeah, it clears completely, then it's just the usual headache after that.
+[doctor] Good. Any weakness down one side, any trouble speaking, any numbness or pins and needles when it happens?
+[patient] No, nothing like that. Just the zigzags and the lights.
+[doctor] No droop in your face, no arm or leg going weak?
+[patient] No, none of that.
+[doctor] Okay. And the visual thing, it always settles within the hour, it never drags on for ages?
+[patient] No, twenty minutes max and it's gone.
+[doctor] That's reassuring. So just so you know, what you're describing there, the zigzags and flashing before the headache, that's what we call aura. It's a recognised type of migraine, migraine with aura. The migraine itself isn't the main thing I'm worried about, but the aura matters for another reason, and I'll come to that.
+[patient] Oh, okay.
+[doctor] First, let me get the rest of the picture. How often are you getting these now?
+[patient] Maybe a couple a month? It varies. More if I'm stressed or not sleeping well.
+[doctor] Any obvious triggers you've noticed, wine, missing meals, that sort of thing?
+[patient] Wine definitely. And if I skip lunch. And my period, around then I get them more.
+[doctor] Okay. What do you take for them when they hit?
+[patient] Just ibuprofen, or paracetamol. Sometimes it helps, sometimes I just have to sleep it off.
+[doctor] Alright. Now, important question, are you on any regular medication or contraception at the moment?
+[patient] Yeah, I'm on the pill. Microgynon.
+[doctor] Microgynon, okay. And how long have you been on that?
+[patient] Years. Since my early twenties on and off, but solidly the last, I don't know, five years.
+[doctor] And that's the combined pill, that one, it's got oestrogen and progestogen in it. Right, so this is actually the bit I really need to talk to you about, and it's the reason I'm glad you came in. When someone gets migraine with aura, those visual symptoms, and they're also taking the combined pill, the two together raise the risk of stroke. Not hugely in absolute terms, but enough that we don't recommend staying on the combined pill once aura has started. The oestrogen is the issue.
+[patient] Oh. Right. That sounds a bit scary.
+[doctor] I don't want to alarm you, the chance of anything happening is still low, but it's an avoidable risk and we can sort it easily. The aura is a bit of a red flag specifically for the combined pill, so my strong advice is that we stop the Microgynon now.
+[patient] Okay. So I just come off it?
+[doctor] We stop it, but we don't leave you with nothing, because we don't want a surprise pregnancy either. The good news is there's a whole other type, the progestogen-only pill, the mini-pill, which doesn't have oestrogen in it, so it's safe with migraine with aura. I'd suggest we switch you onto that.
+[patient] Right, okay. Is it as good? At stopping pregnancy I mean.
+[doctor] Taken properly, yes, it's effective. The main thing is it can be a bit fussier about timing, you take it every day with no break, and some of them have a tighter window than the combined pill. I'll give you the details. There are also other options down the line if you don't get on with it, like the coil or the implant, but the mini-pill is the simplest switch right now.
+[patient] Okay, let's do that.
+[doctor] Good. Now let me just check the timing so we cover the gap safely. When was your last period, roughly?
+[patient] It started, um, about a week and a half ago. So I'm partway through the packet now.
+[doctor] Okay. And no chance you're pregnant, no unprotected sex outside the pill, you've been taking the Microgynon reliably?
+[patient] No, I've been taking it fine. No missed ones.
+[doctor] Right. So here's what I'd suggest. You finish nothing, you stop the Microgynon now, and to keep you covered I'd like you to start the progestogen-only pill straight away, and because of how the switch works I'd use condoms as well for the first couple of days to be safe. I'll print you the exact instructions so you're not relying on memory.
+[patient] Okay, that's fine.
+[doctor] I'm not going to examine you today, your blood pressure was fine when the nurse did it last month and what you're describing is a very typical aura, so there's nothing I need to lay hands on for. But I do want to be thorough about the headaches themselves. For the migraines, the basics still apply, try not to skip meals, watch the wine, keep your sleep regular, stay hydrated. Ibuprofen or paracetamol early when one starts is reasonable, and if they're getting really frequent we can look at a proper migraine preventer another time.
+[patient] That'd be good, they are getting more frequent.
+[doctor] Let's get the pill sorted first and then review. I'll arrange a follow-up in about six to eight weeks to see how you're getting on with the mini-pill and to revisit the migraines. If you have any problems with the new pill before then, ring us.
+[patient] Okay.
+[doctor] Now, the safety-net bit, and this is the important one given the aura. If you ever get a headache that's the worst you've ever had, comes on like a thunderclap in seconds, or you get any weakness, face drooping, slurred speech, numbness down one side, or visual loss that doesn't clear within the hour, you treat that as a possible stroke and call 999, don't wait. That's different from your normal aura which always clears in twenty minutes.
+[patient] Right. So if the vision thing doesn't go away, or it's with weakness, that's a 999.
+[doctor] Exactly. And come back sooner if the migraines change again or get much worse. But I'm not expecting that, switching the pill is the main job today.
+[patient] Okay, that makes sense. Thank you.
+[doctor] You're welcome. So to recap, stop the Microgynon today, start the progestogen-only pill which I'll send through, condoms for the first couple of days, follow-up in six to eight weeks, and 999 for those stroke symptoms. I'll get that prescription over to your pharmacy now.
+[patient] Brilliant, thanks very much.
+[doctor] Take care.

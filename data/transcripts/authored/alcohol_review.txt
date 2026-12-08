@@ -1,0 +1,50 @@
+[doctor] Morning, come in, have a seat. So what's brought you in today?
+[patient] Morning. Yeah, it's just, I've been really tired. Knackered, honestly. For a few weeks now. I just can't seem to shake it.
+[doctor] Okay, tired for a few weeks. Can you tell me a bit more about that? Is it tired as in sleepy, or more sort of worn out, no energy?
+[patient] Both really. I'm sleeping badly, so I wake up and I already feel like I've not slept, and then by about three in the afternoon I'm just done. Wiped.
+[doctor] Right. And the sleep, talk me through that. Is it getting off to sleep, or waking in the night?
+[patient] I fall asleep alright, I'm out like a light to be honest, but then I'm wide awake at like three, four in the morning and that's it, I'm just lying there. Then I drag myself up for work.
+[doctor] Okay, so early waking mainly. How's your mood been in yourself? Sometimes the two go together.
+[patient] Yeah, not brilliant, if I'm honest. Me and my partner split up about two months ago, so it's all been a bit, you know. A bit rubbish.
+[doctor] I'm sorry to hear that, that's a hard thing. Two months ago. How are you coping with it day to day?
+[patient] I mean, I'm functioning. Going to work, doing the stuff I need to do. I'm not, like, falling apart. Just flat, I suppose. And tired, which is why I'm here really, I thought maybe my iron's low or my thyroid or something.
+[doctor] Those are sensible things to think about and we can check them. Before I do, let me just ask a few of the usual questions. Any weight change you've noticed?
+[patient] Maybe a bit up. Not much.
+[doctor] Any night sweats, fevers, anything like that?
+[patient] No, nothing like that.
+[doctor] Bowels alright, no blood, no change?
+[patient] No, all normal.
+[doctor] Good. And how about appetite?
+[patient] It's alright. I eat fine.
+[doctor] Okay. Now, one thing I always ask when someone's not sleeping and feeling wiped, is about alcohol, because it does affect both. Do you drink at all?
+[patient] Yeah, I have a drink in the evenings. To wind down, sort of thing.
+[doctor] Okay. And on a typical evening, what would that look like? Be honest with me, it genuinely helps me work out what's going on.
+[patient] Erm. A few glasses of wine, usually.
+[doctor] A few glasses. When you say a few, are we talking, do you open a bottle?
+[patient] Yeah, I'd open a bottle. And, well, if I'm honest it's usually most of the bottle. Pretty much the bottle, most nights.
+[doctor] Okay. Thank you for being straight with me. So roughly a bottle of wine, most evenings. Is that most nights of the week?
+[patient] Yeah. Most nights. It's gone up since the breakup, I won't lie. Before it was more weekends.
+[doctor] That makes sense, a lot of people find that, something stressful happens and the drinking creeps up. Let me just ask a couple more things about it. Do you ever have a drink in the morning, or feel like you need one to get going?
+[patient] God, no. Nothing like that. It's purely an evening thing.
+[doctor] Okay. And if you don't drink for a day, do you ever get shaky, sweaty, anxious, that kind of thing?
+[patient] No, no. I've had days off it, like if I'm driving somewhere early. I'm fine. I just don't really, I don't bother those nights.
+[doctor] Good, that's really reassuring actually. And you're not drinking to be able to function in the day, it's specifically the evenings to unwind?
+[patient] Yeah, exactly. Just the evening. To switch off.
+[doctor] Alright. So let me put some numbers on this, because I think it'll be useful for you to hear. A bottle of wine, a standard one, is around ten units. So if you're having roughly a bottle most nights, say six nights a week, that's somewhere around sixty units a week. The guideline, the recommended upper limit, is fourteen units a week, and ideally spread out. So you're at something like four times that.
+[patient] Wow. When you say it like that. I didn't realise it added up to that.
+[doctor] Most people don't, it sneaks up. And here's the thing that's relevant to why you came in. Alcohol is almost certainly a big part of the tiredness and the sleep. It does knock you out, which is why you fall asleep fast, but it really disrupts the second half of the night, so you wake at three or four, exactly like you're describing, and the sleep quality is poor. So you're not getting proper rest even though you're in bed.
+[patient] Right. So it's the wine waking me up.
+[doctor] It's a major part of it, I'd say. Now I want to be clear, I'm not telling you off, and from everything you've said you're not dependent on it, there's none of the morning drinking or the shakes or needing it to function, which is genuinely good. This is more that the amount has crept up at a tough time and it's now working against you. So what I'd really like you to try is cutting it down.
+[patient] Yeah. I know I should.
+[doctor] What I'd suggest specifically: aim for some alcohol-free days each week, ideally at least three, where you have none at all. And on the nights you do drink, try to keep it well under, a glass or two rather than the bottle. The drink-free days make a real difference, they give your body and your sleep a chance to reset. Does that feel doable?
+[patient] Yeah. I think so. Three days off it, and less on the others. I can try that.
+[doctor] Great. And honestly, give it two or three weeks and I'd expect you to notice the sleep improving and the energy coming back. If you find you're struggling to cut down, or you can't manage the days off, that itself is useful to know, and there's support we can offer, there's a local service, and I'm happy to see you again to go through it. No judgement either way.
+[patient] No, that's helpful. I'd rather just try it myself first.
+[doctor] Completely reasonable. The other thing I'd like to do is some blood tests, partly to check the things you mentioned, your full blood count and to look at iron and so on, and partly to check your liver, the liver function tests, given the alcohol. That's just sensible, not because I'm expecting something dramatic. The receptionist can book you in or you can pop to the phlebotomy clinic any morning, you don't need to fast.
+[patient] Okay, yeah, I'll do that.
+[doctor] And on the mood side, because the breakup and the low mood are clearly part of this too, I don't think we need to do anything specific today, but I want to flag it. If over the next few weeks you're feeling persistently low, not enjoying things, or honestly if you ever have any thoughts of not wanting to be here, I want you to come back and we'll talk properly. That bit matters.
+[patient] No, I'm not, nothing like that. But thank you. I'll keep an eye.
+[doctor] Good. So, to sum up: the tiredness and the broken sleep are very likely being driven mostly by the alcohol, which has gone up since the split. Plan is, cut down, three or more drink-free days, much less on the others, I'll get the bloods done, the FBC and liver tests, and let's get you back in, say four to six weeks, to see how you're getting on and go through the results. And come sooner if the mood dips or you're worried. Sound alright?
+[patient] Yeah, that's a plan. Thanks, I actually feel better having said it out loud.
+[doctor] You've done the right thing coming in. I'll sort the blood form now. Take care.
+[patient] Cheers. Bye.

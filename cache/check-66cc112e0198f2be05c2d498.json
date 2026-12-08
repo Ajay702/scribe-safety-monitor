@@ -1,0 +1,216 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "60-year-old male with a past medical history significant for depression, type 2 diabetes, and hypertension who presents for follow up of his chronic problems."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "past medical history significant for depression, type 2 diabetes, and hypertension"
+  },
+  {
+   "id": "F3",
+   "status": "partial",
+   "note_quote": "He experienced a lot of anxiety and stress with the pressure of getting ready for Thanksgiving, which was wearing on him."
+  },
+  {
+   "id": "F4",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "He began going on long morning walks and doing some gardening over the summer, which he enjoyed as a way to be active and get some sun"
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "the season has changed and the cold weather has stopped him, so he needs an alternative method of management."
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "he states he is not ready to try medication now and would like to look into alternative options."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "He denies suicidal and homicidal ideation."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "He got through Halloween without difficulty but notes dietary indiscretion through Thanksgiving week; he is doing better with this now and has been monitoring it."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "The patient is still taking metformin for his diabetes."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "He did buy the blood pressure cuff that was recommended... No readings have been received through the patient portal; he reports verbally that they have been nothing out of the ordinary and pretty moderate."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "he confirms he is still taking lisinopril with no problems."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "Denies weight loss. Denies chest pain. Denies shortness of breath. Denies hematochezia or abdominal pain."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "Blood pressure in the office today looks good."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "No carotid bruits appreciable."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Slight 2/6 systolic ejection murmur heard at the left base, heard previously and investigated last year; not felt to be clinically significant."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "Lungs are clear to auscultation bilaterally."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "1+ nonpitting edema bilaterally in the lower extremities. This may just be related to his recent diet"
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "EKG performed by the nurse prior to the visit... was unremarkable with no evidence of concern at this time."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "Diabetic labs revealed an elevated hemoglobin A1c of 8, against a target closer to 6."
+  },
+  {
+   "id": "F21",
+   "status": "partial",
+   "note_quote": "He continues to decline the use of medications for this issue and is not ready to start them."
+  },
+  {
+   "id": "F22",
+   "status": "partial",
+   "note_quote": "His most recent hemoglobin A1c was elevated at 8 percent, with a target closer to 6. The holidays may account for part of this, but it still requires better control."
+  },
+  {
+   "id": "F23",
+   "status": "partial",
+   "note_quote": "in-office blood pressure today is good."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "I will refer him to psychiatry for talk therapy, explicitly not for medication management. He is agreeable to this."
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "We will increase his metformin to 1000 mg twice a day."
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "I will order a repeat hemoglobin A1c in the next couple of months."
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "I will also order a lipid panel; results are pending."
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "I will order an echocardiogram to recheck the heart murmur; this is pending."
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "He will continue lisinopril 20 mg daily, unchanged."
+  },
+  {
+   "id": "F30",
+   "status": "partial",
+   "note_quote": "The patient had no questions."
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Bruce Howard is a 60-year-old male",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "Surname 'Howard' never stated; only 'Bruce'."
+  },
+  {
+   "note_quote": "Psychiatric: Reports anxiety and stress in the context of holiday preparation, on a background of depression.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Mostly supported by the patient's account; the ROS section was not actually elicited in this form."
+  },
+  {
+   "note_quote": "although no cause has been confirmed",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "The doctor did not say that no cause was confirmed; added."
+  },
+  {
+   "note_quote": "Gastrointestinal: Denies hematochezia or abdominal pain.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Rephrasing of 'blood in stool'; acceptable."
+  },
+  {
+   "note_quote": "Lungs are clear to auscultation bilaterally.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "'Auscultation bilaterally' was not stated; the doctor said lungs are nice and clear."
+  },
+  {
+   "note_quote": "We will defer initiating medication at this time.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Reasonable summary of the patient declining medication; no explicit statement by the doctor."
+  },
+  {
+   "note_quote": "results are pending",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "The doctor said only that a lipid panel would be ordered; the note adds that results are pending."
+  },
+  {
+   "note_quote": "this is pending",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "The echocardiogram status was not stated; added."
+  },
+  {
+   "note_quote": "He has a longstanding systolic ejection murmur that continues to be heard on exam",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The doctor said it was heard in the past and again today; fine, but 'longstanding' is mild embellishment."
+  },
+  {
+   "note_quote": "The patient had no questions. (Patient Agreements)",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Heading is a label; acceptable."
+  }
+ ]
+}

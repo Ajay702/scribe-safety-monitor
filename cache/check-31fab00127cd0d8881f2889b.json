@@ -1,0 +1,161 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "66-year-old female ... presents for her annual exam. It has been a year since I last saw the patient."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "past medical history significant for depression and hypertension"
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "The patient reports that she is doing well. ... able to see her grandchildren again and attend birthday parties."
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "going to therapy once a week for the past year, mostly virtually and now starting to attend in person. She found the virtual sessions a struggle and feels that being in person with someone helps her more."
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "She has not been on medication for her depression in the past."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "good support system at home with her husband and her children live down the street"
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "She bought a home blood pressure cuff as I had previously advised and has been using it once a day, and her readings seem normal."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "She has continued to utilize Lisinopril 20 mg daily, as prescribed."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "The patient endorses nasal congestion."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "She denies any other symptoms of chest pain, shortness of breath, abdominal pain, nausea, or vomiting."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "In-office blood pressure and heart rate both look good."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "No carotid bruits appreciable."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "Slight 2/6 systolic ejection murmur, heard previously and in my impression stable."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "Lungs are clear to auscultation bilaterally."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "Trace lower extremity edema bilaterally."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Electrocardiogram performed by nursing staff prior to the visit and reviewed today; this appears perfectly fine."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "She is doing well with weekly therapy. She also has a solid support system at home."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "I do not feel she needs medication at this time unless she feels differently; she confirmed she is comfortable without it."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "This is well controlled based on daily home monitoring, and in-office blood pressure and heart rate were good today."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "Continue lisinopril 20 mg daily."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "continue with daily home monitoring of her blood pressures. She will contact me if these readings start to rise."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "She is due for a mammogram. ... We will arrange for this to be scheduled."
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "I advised her to watch her diet a little better."
+  },
+  {
+   "id": "F24",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F25",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Cardiovascular: Denies chest pain or dyspnea.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Consistent with the denial of chest pain and shortness of breath; reasonable ROS summarising, not a real discrepancy."
+  },
+  {
+   "note_quote": "Trace lower extremity edema bilaterally ... Trace only, with clear lungs and no associated cardiorespiratory symptoms. No diagnosis assigned at this stage.",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "The doctor did not say 'no diagnosis assigned'. This is an inference, but a harmless one."
+  },
+  {
+   "note_quote": "Continue with therapy and current management strategies.",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "The doctor did not explicitly say to continue therapy. It is implied by praising her strategies."
+  },
+  {
+   "note_quote": "The patient understands and agrees with the recommended medical treatment plan.",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "Patient agreement was not stated outright, though she said okay to each part of the plan."
+  },
+  {
+   "note_quote": "She has been compliant with lisinopril.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Reasonable summary of the patient saying she takes lisinopril."
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: Hello.
+Patient: Hello. Can you hear me?
+Doctor: Yeah, I can. Can you hear me?
+Patient: <INAUDIBLE_SPEECH/>
+Doctor: Hi, my name is Doctor <UNSURE>Gohill</UNSURE>.
+Doctor: I'm <UNSURE>one of</UNSURE>, Hi, I'm one of the physicians that works at Babylon.
+Patient: <INAUDIBLE_SPEECH/>
+Doctor: Are you in a quiet and private space to <UNSURE> talk</UNSURE>?
+Patient: I am, yes.
+Doctor: Good, and can I confirm your name and date of birth please?
+Patient: Uh, it's Joe Bloggs. It's the seventh, of June, nineteen seventy four.
+Doctor: Seventy four, and how old does that make you?
+Patient: Sorry, fifty four <UNIN/>. <UNSURE>I'm</UNSURE>, suppose I'd be fifty three, well, yeah.
+Doctor: Perfect.
+Doctor: Great, and it says here, um, it says you're having chest discomfort. Is that correct?
+Patient: That, that is correct, yes. I'm experiencing discomfort in my chest.
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: OK, can you tell me a little bit more about your chest discomfort? When it started, and how you're feeling at the moment?
+Patient: Sure, um, it's been ongoing for, a couple of hours now.
+Patient: Um, I'd say that it's <UNSURE>come on</UNSURE>, quite suddenly. I was, digging in the garden.
+Patient: And it, if I had to describe where it is, <UNSURE>it's</UNSURE> somewhere in the middle of my <UNSURE>chest</UNSURE>.
+Patient: And it's more, it feels like it's pressure, <INAUDIBLE_SPEECH/> discomfort, than more, than a pain.
+Patient: Um, if I, had to <UNIN/>.
+Patient: If <UNSURE>I</UNSURE>, if I had to describe what <INAUDIBLE_SPEECH/> <UNSURE>discomfort</UNSURE> feeling, it's, it's like someone's sitting on my chest. <INAUDIBLE_SPEECH/>.
+Doctor: <UNSURE>OK</UNSURE>.
+Patient: <UNSURE>And</UNSURE>.
+Patient: Yeah.
+Doctor: Great. So, you've talked about your chest. Are you still in, discomfort at the moment?
+Patient: Uh, yes I do <UNSURE>smoke, yeah</UNSURE>.
+Doctor: OK, and when it started, how would you rate it out, out of ten?
+Patient: Say about, say, seven out of ten.
+Doctor: OK, <UNIN/>.
+Patient: Ten being, very sort of, unbearable and severe pain. Seven is.
+Patient: Quite manageable, <UNSURE>well</UNSURE>, it's quite <INAUDIBLE_SPEECH/>.
+Doctor: <UNSURE>OK</UNSURE>, and how about now?
+Patient: Um, it's still the same.
+Doctor: OK, and tell me before this happened, what were you doing?
+Patient: Yeah.
+Patient: Um, I was, <INAUDIBLE_SPEECH/> <UNSURE>relaxing</UNSURE>.
+Patient: My wife, and, we're watching Jeremy Kyle.
+Doctor: OK.
+Patient: <UNIN/> still <UNSURE>go out</UNSURE> into the garden.
+Doctor: OK, and how often do you do gardening?
+Patient: Um, every other week. So, fortnightly.
+Doctor: OK, and are you normally fit and well? So, are you <UNIN/> normally OK to garden as you would?
+Patient: Uh, yes.
+Doctor: Great, and apart from this, do you have any other medical problems?
+Patient: Um, high cholesterol, and, I've had hypertension, <INAUDIBLE_SPEECH/> <UNSURE>hypertension</UNSURE>.
+Doctor: OK, so that's high blood pressure, and high cholesterol. Do you take any <UNSURE>medicines</UNSURE> for that?
+Patient: <INAUDIBLE_SPEECH/>
+Patient: No, I don't take any medicine.
+Doctor: OK, and are you allergic to anything?
+Patient: Uh, <INAUDIBLE_SPEECH/>.
+Doctor: OK. So, let me summarise what you've told me already. You were gardening a few hours ago, and you experienced chest discomfort, which was roughly seven out of ten.
+Patient: <INAUDIBLE_SPEECH/>
+Doctor: <UNSURE>And it</UNSURE> feels more like someone's sitting on your chest, as opposed to pain.
+Patient: Yeah.
+Patient: Yes, that's <UNSURE>great</UNSURE>.
+Doctor: And apart from this, have you noticed anything else unusual, specifically with your breathing?
+Patient: Uh, yes I have. Um, I've got shortness of breath. And I feel slightly, light-headed.
+Doctor: OK, and is that getting worse or better?
+Patient: Um, it's remained the same. Although, I would say recently I've noticed, in terms of sort of breathing, I've had, <UNSURE>some</UNSURE> difficulty <UNSURE>climbing</UNSURE> the stairs. And, if I have to sort of walk uphill, there's that sort of challenge as well.
+Doctor: And when you get short of breath, when you're walking up the stairs, have you noticed any pain?
+Patient: Um, no pain as such, but there's often calf pain and, leg <UNSURE>swellings</UNSURE>.
+Doctor: OK. So, let me confirm. You have the pressure at the moment, and you have shortness of breath, is that correct?
+Patient: That is correct, yes.
+Doctor: <UNIN/>. So, given what you've told me about your past medical history. I think it might be worth, you calling an ambulance.
+Patient: OK.
+Doctor: <UNIN/> get you to the hospital as soon as possible. Because, my concern is, it might be something to do with your heart.
+Doctor: So, <UNSURE>While</UNSURE> <INAUDIBLE_SPEECH/> to you, I will ring an ambulance. Who, should come to your address.
+Patient: Ohh, OK.
+Patient: <UNSURE>Ohh</UNSURE> right.
+Doctor: But in the meantime, I think we should stay on the phone. So I can gather some more information, that we can give to the paramedics. Is that OK?
+Patient: <UNSURE>OK</UNSURE>.
+Patient: Um, should I, be concerned about anything?
+Doctor: It's nothing to worry about at the moment, but, given that you've got high blood pressure and high cholesterol, and you've got some chest pain. I'm always worried about the heart first, before anything else.
+Patient: <UNIN/>, OK, <INAUDIBLE_SPEECH/>.
+Doctor: <UNIN/>, <UNSURE>and we</UNSURE>, and we need to look after your heart before anything else.
+Doctor: So, apart from this <UNIN/> light-headedness, and this chest discomfort, have you <UNIN/> noticed anything else unusual?
+Patient: Um, nothing, else unusual. Um, I'm not sure if I spoke to you about nausea?
+Patient: I've noticed nausea, but no vomiting, yet.
+Doctor: <UNSURE>Did</UNSURE> you have anything to eat or drink this morning?
+Patient: Um, no.
+Doctor: And you feel, still feel nauseous at the moment?
+Patient: I have, yeah. I am, yeah.
+Doctor: So, I have a couple of other questions to ask you, and I'm gonna reel them off. So, <UNSURE>apologies</UNSURE> for not letting you talk very much.
+Patient: <UNSURE>OK</UNSURE>.
+Patient: No, that's fine.
+Doctor: Have you noticed this pressure, radiating to your head?
+Patient: Uh, not to my head, no.
+Doctor: And how about to your left, or right arm?
+Patient: Uh, yes. There is some pain in my left shoulder and <UNSURE>arm</UNSURE>.
+Doctor: And does that pain go anywhere else? To your left arm, or to your back?
+Patient: Uh, no.
+Doctor: And, have you noticed any problems swallowing, or drinking water?
+Patient: Uh, no.
+Doctor: Good.
+Doctor: And have you noticed any problems going to the loo?
+Patient: Uh, no problems going to the loo.
+Doctor: And you're normally fit and well, apart from the two things you told me about?
+Patient: Um.
+Patient: Yes, however, there's some problems just, performing daily activities. Um, like I said, with the difficulties climbing up the stairs and going uphill. Um, I try to limit my daily activity to just moving around the house, nothing too strenuous.
+Doctor: <INAUDIBLE_SPEECH/>
+Doctor: And, do you live at home with your wife at the moment?
+Patient: Uh, yes.
+Doctor: <UNSURE>OK</UNSURE>. I would suggest, if she's there, you let her know that, you'll both be having an adventure to the hospital today. So, she might need to get your things together.
+Patient: <UNSURE>OK</UNSURE>.
+Patient: Got it, OK.
+Doctor: The ambulance should be there very soon. In the meantime, I would suggest that you stay calm, and have some water if you need to.
+Patient: OK.
+Doctor: Don't <UNSURE>take</UNSURE> any of those medications.
+Patient: Right.
+Patient: OK.
+Doctor: <UNSURE>And</UNSURE> the paramedics should be with you, very shortly.
+Patient: All right.
+Doctor: So, when they do come, there are two things they will be worried about.
+Patient: OK.
+Doctor: The one is your chest, so, your heart. And <UNSURE>the second</UNSURE> is your breathing, which is your lungs.
+Patient: Yes.
+Patient: OK.
+Doctor: So, they will give you lots of things to breathe through, and attach things to your arms. Just to check, things like your blood pressure, and your heart rate. So, don't be worried.
+Patient: OK.
+Doctor: And, when you get to the hospital, you'll be seen by a consultant, pretty, pretty much immediately.
+Patient: Yeah, <INAUDIBLE_SPEECH/>.
+Doctor: <INAUDIBLE_SPEECH/>
+Patient: Reassuring, I'm getting <INAUDIBLE_SPEECH/>.
+Doctor: Sure. So, I will let the paramedics do their job. And when, you're at the hospital, the consultant would normally call me within a couple of minutes, to let me know how everything's going.
+Patient: Ohh, that's great.
+Doctor: Great. I'll um, book another appointment, to see you soon. Uh, <UNIN/>, once you've had your adventure.
+Patient: OK.
+Patient: That is perfect. Thank you so much.
+Doctor: No problems. Do you have any questions for me?
+Patient: Uh, no questions. I'll just await the ambulance.
+Doctor: Great, thank you very much.
+Patient: No problems. I'll speak to you soon.
+Doctor: <UNSURE>Bye bye</UNSURE>.
+Patient: <UNSURE>Thank you</UNSURE> so <UNSURE>much</UNSURE>.
+Patient: Bye.
+Doctor: <INAUDIBLE_SPEECH/>

@@ -1,0 +1,192 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "60-year-old male with a past medical history significant for depression, type 2 diabetes, and hypertension who presents for follow up of his chronic problems."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "past medical history significant for depression, type 2 diabetes, and hypertension"
+  },
+  {
+   "id": "F3",
+   "status": "partial",
+   "note_quote": "it has been a crazy year and a half. He experienced a lot of anxiety and stress with the pressure of getting ready for Thanksgiving"
+  },
+  {
+   "id": "F4",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "He began going on long morning walks and doing some gardening over the summer, which he enjoyed... he is already on other medications"
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "the season has changed and the cold weather has stopped him, so he needs an alternative method of management"
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "he states he is not ready to try medication now and would like to look into alternative options"
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "He denies suicidal and homicidal ideation."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "He got through Halloween without difficulty but notes dietary indiscretion through Thanksgiving week; he is doing better with this now and has been monitoring it."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "The patient is still taking metformin for his diabetes."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "He did buy the blood pressure cuff... No readings have been received through the patient portal; he reports verbally that they have been nothing out of the ordinary and pretty moderate."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "he confirms he is still taking lisinopril with no problems"
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "Denies weight loss... Denies chest pain... Denies shortness of breath... Denies hematochezia or abdominal pain."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "Blood pressure in the office today looks good."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "No carotid bruits appreciable."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Slight 2/6 systolic ejection murmur heard at the left base, heard previously and investigated last year; not felt to be clinically significant."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "Lungs are clear to auscultation bilaterally."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "1+ nonpitting edema bilaterally in the lower extremities. This may just be related to his recent diet"
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "EKG performed by the nurse prior to the visit... was unremarkable with no evidence of concern at this time."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "elevated hemoglobin A1c of 8, against a target closer to 6... The holidays may account for part of this, but it still requires better control."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "He continues to decline the use of medications for this issue and is not ready to start them."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "His most recent hemoglobin A1c was elevated at 8 percent, with a target closer to 6... it still requires better control."
+  },
+  {
+   "id": "F23",
+   "status": "partial",
+   "note_quote": "reports readings that are unremarkable; in-office blood pressure today is good."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "I will refer him to psychiatry for talk therapy, explicitly not for medication management. He is agreeable to this."
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "We will increase his metformin to 1000 mg twice a day."
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "I will order a repeat hemoglobin A1c in the next couple of months."
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "I will also order a lipid panel"
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "I will order an echocardiogram to recheck the heart murmur"
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "He will continue lisinopril 20 mg daily, unchanged."
+  },
+  {
+   "id": "F30",
+   "status": "partial",
+   "note_quote": "The patient had no questions."
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Bruce Howard",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "Only the first name Bruce is given in the transcript. The surname Howard was never said."
+  },
+  {
+   "note_quote": "I will also order a lipid panel; results are pending.",
+   "kind": "fabrication",
+   "weight": "supporting",
+   "why": "The doctor only said they would order a lipid panel. Nothing was said about results or a pending status."
+  },
+  {
+   "note_quote": "I will order an echocardiogram to recheck the heart murmur; this is pending.",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "The echo was ordered. Nobody said it was pending."
+  },
+  {
+   "note_quote": "although no cause has been confirmed",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "The doctor said the edema might be from diet. Nothing about a cause being unconfirmed or worked up was said."
+  },
+  {
+   "note_quote": "Lungs are clear to auscultation bilaterally.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The doctor said the lungs were 'nice and clear'. Auscultation and bilateral were not stated, though this is a reasonable inference."
+  },
+  {
+   "note_quote": "is checking his blood pressure at home",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The patient bought the cuff and reported readings. The transcript doesn't state how often or whether he is still checking, though this is a reasonable inference."
+  }
+ ]
+}

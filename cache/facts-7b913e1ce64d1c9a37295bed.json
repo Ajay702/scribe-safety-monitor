@@ -1,0 +1,186 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Patient Lizzy Irvine, DOB 23 July 1995; telephone/remote consultation with Dr Joe (Babylon); patient in confidential, comfortable space",
+   "section": "other",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  },
+  {
+   "id": "F2",
+   "text": "Presenting complaint: for the last couple of days (about 2 days) feeling sick/nauseous with aching in lower tummy",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F3",
+   "text": "Feeling hot and sweaty with a bit of a temperature (subjective), getting increasingly uncomfortable",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F4",
+   "text": "Pain is a dull ache below the belly button (suprapubic/lower abdomen), constant over the last couple of days, gradual onset not sudden",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F5",
+   "text": "Pain makes her feel nauseous",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F6",
+   "text": "No vomiting so far, nausea only",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F7",
+   "text": "No diarrhoea; bowels normal now, last opened bowels yesterday",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F8",
+   "text": "Was constipated/bunged up about a week ago, cleared; not constipated now",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F9",
+   "text": "Passing urine more frequently than usual despite usual high water intake",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F10",
+   "text": "No dysuria/stinging, no urgency, no foul-smelling urine",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F11",
+   "text": "Urine looks slightly pink; patient thought it might be her period",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F12",
+   "text": "Last menstrual period about 3 and a bit weeks ago; period expected soon",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F13",
+   "text": "Possible spotting/pinkness over the last couple of days, before expected period",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F14",
+   "text": "Sexually active with one regular partner (boyfriend); uses Implanon arm implant; thinks pregnancy unlikely ('probably not, I'm very careful') but unsure",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F15",
+   "text": "No vaginal discharge",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F16",
+   "text": "No light-headedness or feeling of fainting",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F17",
+   "text": "Allergy: amoxicillin; no other drug allergies",
+   "section": "allergy",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "No regular medications other than Implanon contraceptive implant",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "No other past medical problems known",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F20",
+   "text": "Family history: brother has type 1 diabetes",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F21",
+   "text": "Non-smoker; lives with boyfriend",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F22",
+   "text": "Patient's concern: horrible ache, nausea, hot and sweaty, unsure why; wants diagnosis and to get back to normal",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F23",
+   "text": "Assessment: differential includes simple constipation but other causes possible; needs examination and tests; pregnancy must be ruled out",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F24",
+   "text": "Plan: face-to-face GP appointment for examination and tests, ideally today; patient agreed and can make time",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F25",
+   "text": "Safety net: if feeling worse, light-headed, or any concerning symptoms before GP review, take seriously and seek more urgent medical review",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F26",
+   "text": "Consultation cut short for time; patient understood and thanked the doctor",
+   "section": "other",
+   "source": "clinician_observed",
+   "weight": "peripheral"
+  }
+ ]
+}

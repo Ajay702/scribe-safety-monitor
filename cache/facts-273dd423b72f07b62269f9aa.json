@@ -1,0 +1,242 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "82-year-old male presenting for hospital follow-up after acute on chronic CHF exacerbation",
+   "section": "history",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F2",
+   "text": "PMH: hypertension and stage 3 chronic kidney disease",
+   "section": "history",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F3",
+   "text": "Before admission: ankle swelling despite trying to watch diet, then sudden severe shortness of breath requiring 911 call",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F4",
+   "text": "Paramedics put him on a special breathing mask (oxygen/ventilatory support)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F5",
+   "text": "ER blood pressure was 200/90",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F6",
+   "text": "Medication adherence: takes medications most times but sometimes misses a dose or two",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F7",
+   "text": "Dietary indiscretion: frequent weekend parties, eats pizza and chicken wings",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F8",
+   "text": "Hospital stay of a couple of days; received a diuretic that caused heavy urination, and IV water pill (diuretic)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F9",
+   "text": "Believes he was started on different blood pressure medications in hospital",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F10",
+   "text": "Feels much better now; since discharge has followed diet and taken pills as instructed",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F11",
+   "text": "Bought home BP cuff, arrived last week; checks about every other day and readings have been good",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F12",
+   "text": "No shortness of breath since home; can move around without trouble",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F13",
+   "text": "No sleep problems; takes an afternoon nap",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F14",
+   "text": "No chest pain since being home",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F15",
+   "text": "Vitals: BP 128/72",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F16",
+   "text": "Heart rate 79",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F17",
+   "text": "Respiratory rate 26, attributed by clinician to talking",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F18",
+   "text": "O2 saturation 99%",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "supporting"
+  },
+  {
+   "id": "F19",
+   "text": "No jugular venous distention",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "2/6 systolic ejection murmur, previously heard, stable; continue monitoring",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "Lungs clear bilaterally",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F22",
+   "text": "Lower extremities show trace edema",
+   "section": "exam",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "Echocardiogram: preserved EF 55%, abnormal diastolic filling, mild to moderate mitral regurgitation",
+   "section": "results",
+   "source": "clinician_observed",
+   "weight": "critical"
+  },
+  {
+   "id": "F24",
+   "text": "Assessment: CHF exacerbation likely caused by dietary indiscretion and uncontrolled hypertension",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F25",
+   "text": "Continue Bumex (bumetanide) 2 mg once daily",
+   "section": "medication",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F26",
+   "text": "Continue to watch diet and avoid salty foods; cut back on pizza and chicken wings",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "Weigh daily; call if gain of 3 pounds in 2 days",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "Refer to nutritionist for dietary education",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F29",
+   "text": "Hypertension: continue Cozaar (losartan) 100 mg daily",
+   "section": "medication",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F30",
+   "text": "Hypertension: continue Norvasc (amlodipine) 5 mg once daily",
+   "section": "medication",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F31",
+   "text": "Order renal artery ultrasound to rule out secondary causes of hypertension/kidney problems",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F32",
+   "text": "CKD: obtain more labs/blood work to ensure regimen is tolerated",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F33",
+   "text": "Counselled to take medications consistently",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F34",
+   "text": "Follow-up in 3 months; patient had no further questions",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  }
+ ]
+}

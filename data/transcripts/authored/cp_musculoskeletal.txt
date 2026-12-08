@@ -1,0 +1,50 @@
+[doctor] Come in, have a seat. Right, so I've got you down for some chest pain, is that the main thing today?
+[patient] Yeah. It's, um, it's been going on about a week now and it's just not really settling, so I thought I'd better get it checked.
+[doctor] Sure, that's sensible. Chest pain's always worth a look. So talk me through it - when did it actually start?
+[patient] So we moved house last weekend, the weekend before this one I mean, so like eight, nine days ago. And I was lugging boxes about all day, the sofa, the lot, no removal men, just me and my partner being heroes. And the next morning it was sort of there.
+[doctor] Okay. And whereabouts is the pain, can you point to it for me?
+[patient] Yeah, it's here, on the left. Just sort of, this side of my chest, near the middle but off to the left a bit.
+[doctor] So left side, towards the breastbone. And how would you describe it - is it a dull ache, a tightness, sharp?
+[patient] It's sharp, definitely sharp. It's not like a heavy thing, it's more like a stab when I catch it wrong.
+[doctor] And what brings it on, have you noticed? Is there anything that makes it worse?
+[patient] Yeah, so if I twist, like reaching round for my seatbelt, that really gets it. And taking a big deep breath in, that catches it too. Coughing the other day made me wince.
+[doctor] Okay, that's helpful. So worse on twisting and on a deep breath in. What about when you're just sat still, resting?
+[patient] When I'm still it's mostly fine, to be honest. It's just background then. It's the moving that does it.
+[doctor] Right. Now I want to ask you some quite specific questions, because with chest pain my job is partly to sort out the things we don't want to miss. Have you noticed it coming on when you exert yourself - so walking up a hill, climbing stairs, that kind of thing?
+[patient] No, not at all. I walked up from the station this morning, bit of a slope, and that was fine. It's honestly just when I move my body a certain way.
+[doctor] Okay, so no relation to exertion, it doesn't come on with effort. Does the pain spread anywhere - up into your jaw, your neck, down your left arm?
+[patient] No, nothing like that. It just stays put where I showed you.
+[doctor] No radiation. Have you felt short of breath with it, like you can't get a full breath for reasons other than it being sore?
+[patient] No, my breathing's fine. I mean it hurts to breathe deep, but I'm not, like, puffed out.
+[doctor] Understood - so it's painful to breathe deeply but you're not actually breathless. Any sweating, clamminess, breaking out in a cold sweat with it?
+[patient] No.
+[doctor] Any nausea, feeling sick, light-headed, anything like that?
+[patient] No, none of that. I feel completely normal otherwise. That's why I almost didn't come, but my partner nagged me.
+[doctor] No, I'm glad you did, it's the right thing to get it looked at. Have you had any cough or cold, any temperature recently?
+[patient] No, been well in myself. No cough apart from when I tried to clear my throat and it hurt.
+[doctor] Okay. Any palpitations, any sense of your heart racing or skipping?
+[patient] No.
+[doctor] And just to cover it - any history of heart problems in the family, anyone young with heart trouble? Do you smoke?
+[patient] No heart stuff in the family that I know of. I don't smoke, never have. I drink a bit at weekends, nothing mad.
+[doctor] Good. Any medical problems yourself, anything you see a doctor for? Any regular medication?
+[patient] No, I'm pretty healthy. I don't take anything regular. I had some ibuprofen in the cupboard and took a couple the other day, that took the edge off actually.
+[doctor] Okay, good, that's a useful clue in itself. Any allergies to medicines?
+[patient] No, none.
+[doctor] Right. What I'd like to do is examine you, have a proper look and feel, listen to your heart and chest. Is that alright? If you could just untuck your shirt for me. Let me have a feel first. So I'm going to press along here, by your breastbone... tell me if anything's tender. How's that?
+[patient] Ooh - yeah, that's it. That's exactly the spot.
+[doctor] That one there? And this one just below?
+[patient] Yeah, that's sore too. That's the pain I keep getting, that's recreated it.
+[doctor] Okay, so when I press over these little joints where the rib cartilage meets the breastbone - we call them the costochondral junctions - I'm reproducing your pain. That's actually quite reassuring, and I'll come back to why. Take a deep breath in for me... and you flinched there. Alright. Let me listen to your heart now. Big breaths in and out... and your heart sounds, lovely, nice and regular, no added sounds. Chest is clear, air entry good both sides, no wheeze or crackles. Let me just pop this on your finger - your oxygen levels are fine, ninety-nine percent, and I checked your pulse and blood pressure when you came in and they were both completely normal. You can tuck your shirt back in.
+[patient] So what do you reckon it is?
+[doctor] So, putting it all together. The pain came on after a day of heavy lifting, it's sharp, it's worse when you twist or breathe deeply, and crucially I can press on the spot and reproduce exactly the pain you've been getting. That, together with the fact it's nothing to do with exertion, doesn't spread to your arm or jaw, and there's no breathlessness or sweating - that all points very strongly to this being musculoskeletal, coming from the chest wall itself. There's a specific name for the inflammation of those rib-cartilage joints, costochondritis, and that's what I think this is.
+[patient] Right, so not my heart.
+[doctor] This is not a cardiac pain, no. The picture really doesn't fit anything coming from the heart, and the examination supports that. So I don't think you need an ECG or blood tests or any cardiac investigations for this - the story and the examination are clear enough, and doing tests we don't need can cause more worry than they solve.
+[patient] Okay, that's a relief. So what do I do about it?
+[doctor] So the main thing is reassurance, which I've hopefully given you - this will settle, it just takes a bit of time, sometimes a couple of weeks, occasionally a bit longer. For the pain, those ibuprofen you took are exactly right - an anti-inflammatory like ibuprofen is the sensible thing here, you can get it over the counter. Take it with food, and don't take it on an empty stomach. If you can't take ibuprofen for any reason, paracetamol's fine too. Keep moving normally, don't wrap yourself in cotton wool - gentle movement is better than seizing up, just don't go and do another house move this week.
+[patient] Ha, no chance. Anything I should watch for?
+[doctor] Yes, and this is the important bit. I'm confident this is muscular, but I always want you to know what would change the picture. If you get pain that's central, a heavy pressure or tightness in the middle of your chest, especially if it comes on when you're exerting yourself and eases when you rest, or if it spreads up to your jaw or down your arm, or if you get short of breath, break out in a sweat, or feel sick and clammy with it - that's different, and you should treat that as urgent and call 999 or get to A and E. Don't sit on that.
+[patient] Okay, that's clear.
+[doctor] And separately, if it's just not settling at all over the next couple of weeks, or it's getting worse rather than better, come back and we'll reassess. But I'm not expecting that.
+[patient] Brilliant. No, that's really put my mind at rest, thank you.
+[doctor] You're very welcome. You did the right thing coming. Take the ibuprofen with food, keep gently mobile, and you know what to look out for. Take care.
+[patient] Cheers, thanks a lot.

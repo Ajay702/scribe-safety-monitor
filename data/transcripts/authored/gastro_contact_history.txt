@@ -1,0 +1,46 @@
+[doctor] Hello, is that Daniel? It's Dr Okafor calling from the surgery, sorry I'm a few minutes late getting to you. You're alright to talk?
+[patient] Yeah, yeah, I'm at home, that's fine. Thanks for calling back.
+[doctor] No problem at all. So I've got a note here that you rang up about some diarrhoea and being sick. Do you just want to tell me what's been going on?
+[patient] Yeah, so, um, basically my stomach's been all over the place. It started, I think, Friday night? So three days now, near enough. I felt a bit rough and then I was up in the night with diarrhoea, and I was sick a couple of times as well.
+[doctor] Okay. And when you say sick a couple of times, was that just at the start, or is that still going on?
+[patient] No, that was really the first day, day and a bit. I think I was sick maybe twice, Friday night and once Saturday morning. Since then it's honestly been mainly the diarrhoea. The being sick has sort of stopped.
+[doctor] Right, so the vomiting was early and it's the diarrhoea that's stuck around. That's helpful. How many times a day are you going, roughly, with the diarrhoea?
+[patient] Um, it's hard to say. Loads on Saturday, like six, seven times? It's a bit better today, maybe four. It's watery though, sorry, not nice.
+[doctor] No, that's exactly what I need to know, don't worry. And this is the important one - have you seen any blood in it at all, or has it gone really black or tarry looking?
+[patient] No. No blood, nothing like that. Just, you know, watery.
+[doctor] Good, that's reassuring. Any mucus, slime? And is there a lot of cramping with it?
+[patient] A bit of slime maybe. There's some cramping, like before I need to go, but it eases off after. It's not agony.
+[doctor] Okay. Have you had a temperature, felt feverish, hot and cold?
+[patient] I felt a bit hot Friday night, sweaty, but I've not actually taken it. I feel alright temperature-wise now, just washed out.
+[doctor] That's fine. Now, can I ask - has anyone else around you been unwell? Anyone at home, work, anything like that?
+[patient] Yeah, actually, my partner had it. She had a dodgy stomach a few days before me - like the middle of last week. She was off for a couple of days, same sort of thing, diarrhoea, bit sick. She's pretty much fine now.
+[doctor] Right, okay, so your partner was unwell with the same kind of thing the week before you, and now you've come down with it. That's quite a useful bit of the picture actually, that often points us towards a bug that's going round, something viral that passes between people in a house.
+[patient] Yeah, I did wonder if I'd caught it off her.
+[doctor] Very likely, the timing fits nicely for that. Let me just check a couple of other things. Have you been abroad recently, any travel in the last few weeks?
+[patient] No, nothing. Not been anywhere, no holidays.
+[doctor] Okay, no foreign travel. And anything unusual you've eaten - takeaway, reheated stuff, anything that you thought tasted off?
+[patient] Not really. I mean we eat normal stuff. Nothing I'd point at.
+[doctor] That's fine, it doesn't always come down to one meal. Now, the thing I'm most keen to make sure of - are you managing to keep fluids down? Drinking, and is it staying in?
+[patient] Yeah, I'm sipping water and I had some flat lemonade. It stays down now the sickness has stopped. I'm not really eating much, no appetite, but I'm drinking.
+[doctor] Good. And are you passing urine alright, going for a wee a normal sort of amount?
+[patient] Yeah, I think so. Maybe a bit less but, yeah, I went this morning.
+[doctor] Okay. Not lightheaded or dizzy when you stand up, heart not racing?
+[patient] No. Just tired and a bit weak, but no, not dizzy.
+[doctor] That all sounds reassuring. Any medical conditions I should know about, anything you take regular tablets for?
+[patient] No, I'm pretty healthy normally. I don't take anything regular.
+[doctor] Great. So, because this is a phone call I can't examine you obviously, but honestly from everything you're describing I don't think I need to drag you in. What this sounds like to me is a viral gastroenteritis - so a tummy bug, almost certainly the same one your partner had, that you've picked up at home. The good news is these are unpleasant but they nearly always settle by themselves over a few days to a week.
+[patient] Okay, so I don't need antibiotics or anything?
+[doctor] No, antibiotics wouldn't help with this and could actually upset your stomach more, so we don't use them for a straightforward viral bug like this. The main thing that matters is keeping your fluids up, which you're already doing well. So keep sipping regularly, little and often - water's fine, you can use something like an oral rehydration sachet from the pharmacy, the Dioralyte ones, if you want to replace the salts, especially after a watery episode. Eat whatever you can face, you don't need to starve yourself - plain stuff, toast, rice, whatever, just as your appetite comes back. Don't force it.
+[patient] Right, okay.
+[doctor] And because it's catching, the hygiene bit really matters. Wash your hands properly with soap and water after the loo and before food, don't share towels, and ideally don't be the one preparing food for anyone else for now. That's how it spreads round a household.
+[patient] Got it. What about work? I do shifts in a warehouse but there's a bit of a canteen side to it too.
+[doctor] Yeah, so the rule of thumb is you should stay off work until you've been completely clear of any diarrhoea or vomiting for forty-eight hours - so two full days symptom-free before you go back. That's particularly important with anything food-related. So if your last episode of diarrhoea was, say, this evening, you'd count forty-eight hours from then.
+[patient] Okay, two days clear. That makes sense.
+[doctor] Now I just want to go through what to look out for, the things that would mean you need to get back in touch rather than just sit it out. So - if you start not being able to keep any fluids down at all, if you're not passing urine, or your wee's gone really dark, if you feel very dizzy or your heart's pounding, those are signs of getting dehydrated and I'd want to hear from you, same day. Ring us, or if it's out of hours ring 111.
+[patient] Right.
+[doctor] And the other big one - if you see any blood in your diarrhoea, or it goes black and tarry, or you get severe constant tummy pain rather than the comes-and-goes cramps, get in touch, because that's a different picture and I'd want to look at you properly. And honestly, if it's just not settling at all after about a week, or you're getting worse instead of slowly better, come back to us.
+[patient] Okay, that's clear. Blood, not keeping fluids down, or still going after a week.
+[doctor] Exactly that. You've got it. I think you're doing the right things already, it just needs to run its course. Is there anything else you wanted to ask me while I've got you?
+[patient] No, I don't think so. That's really helpful, thank you.
+[doctor] You're welcome. Look after yourself, plenty of fluids, and don't hesitate to ring back if anything changes. Take care, Daniel.
+[patient] Will do. Thanks, bye.

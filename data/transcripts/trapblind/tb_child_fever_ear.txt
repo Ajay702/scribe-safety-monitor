@@ -1,0 +1,52 @@
+[doctor] Come in, take a seat. Sorry to keep you waiting. So this is... Oscar, is it? Eighteen months.
+[relative] Yeah, that's him. Sorry, he's a bit grumbly, he didn't have a great night.
+[doctor] No, don't worry at all, bring him in on your lap, he's fine there. So what's been going on with him?
+[relative] He's just been really off since, I'd say Sunday. Hot, really clingy, and he keeps grabbing at his ear. This one, the left one. He's had his hand up at it all night.
+[doctor] Okay. So a couple of days of being unwell and pulling at the left ear. Let's go back a bit. When did the temperature start, do you think?
+[relative] Sunday afternoon I noticed he felt really warm. I did the forehead one, the strip thing, and it was up at, I think it got to thirty-eight nine at one point last night. That's when I thought, right, I'll ring in the morning.
+[doctor] Alright, so up to thirty-eight nine on the forehead thermometer. And have you been giving him anything for it?
+[relative] Just Calpol. It brings it down and he perks up a bit and then it creeps back.
+[doctor] That's pretty typical, honestly. And the ear, has he said anything, or is it just the pulling?
+[relative] He can't really tell me, can he, at this age. But he keeps going at the left one and he cried a lot in the night when he was lying down. That's kind of what made me think ear.
+[doctor] Yeah, that's a very sensible read. Lying down often makes it worse. Any discharge, anything runny or gunky coming out of the ear?
+[relative] No, nothing like that.
+[doctor] Okay, good. And how's he been in himself, drinking, eating, nappies?
+[relative] Drinking a bit less than normal but he's still taking his bottles and having water. Eating, not really, he's picking. But the nappies are fine, still plenty of wet ones, same as usual.
+[doctor] That's really reassuring, that's one of the main things I'd want to know, the wet nappies. So he's still getting fluids in. Any vomiting, any diarrhoea?
+[relative] No, no sickness. Nappies are normal that way.
+[doctor] Any rash anywhere that you've spotted?
+[relative] No, I've not seen anything.
+[doctor] Any cough, cold, runny nose?
+[relative] Not really. Maybe a tiny bit snotty but no proper cough, no.
+[doctor] Okay. And is he normally a fit and well little boy? Any problems, anything he sees anyone about, anything he takes regularly?
+[relative] No, he's healthy. Nothing regular, just the Calpol these last couple of days.
+[doctor] Great. Any allergies to any medicines that you know of?
+[relative] Not that we know, he's not really had anything before.
+[doctor] And is he up to date with his jabs, his immunisations?
+[relative] Yeah, all done, we've kept on top of those.
+[doctor] Lovely. And has he been around anyone properly poorly, anyone in hospital, anything going round that you know of?
+[relative] No, nothing serious. Just the usual nursery bugs I suppose.
+[doctor] Okay. Well, he's actually looking at me quite nicely there, having a go at that toy. Let me have a proper look at him. Can we get his top off for me, just so I can have a look at his chest and his skin at the same time? I know he won't love it.
+[relative] Come on then, monster, arms up.
+[doctor] Thank you. Right, let me just have a look at him all over first... skin looks lovely and clear, no rashes anywhere, front or back. His hands and feet are nice and warm. Let me just press on his little tummy here, on his chest... that colour comes straight back, under two seconds, that's exactly what I want. Let me have a listen to his chest, deep breaths, well, he won't do that for me but let's see... that's clear, both sides, no wheeze, no crackles. Breathing's comfortable, not working hard at all.
+[relative] That's good.
+[doctor] It is. Now the ears, this is the bit he might grumble at. Hold him nice and still for me, cuddle him in. I'm just popping this little light in... okay, that's the right ear, and that eardrum looks completely normal, nice and healthy. And the sore side, the left... okay, yes. That eardrum's quite red and it's bulging, which tells me there's pressure and fluid behind it. Good boy, all done, well done Oscar.
+[relative] So there is something in there.
+[doctor] There is. Let me just have a quick look in his throat while he's cross with me anyway... open wide... throat's a tiny bit red but nothing dramatic, tonsils are fine. Right, you can pop his top back on. Let me tell you where I've got to. His temperature here is thirty-eight two, so he does have a fever, but everything else is really reassuring, he's alert, he's cross with me which is a good sign, his chest is clear, his circulation's good, no rash, and he's weeing normally. What I can see is that left eardrum is red and bulging, and that's what we call an ear infection, acute otitis media, in the left ear.
+[relative] Right. So does he need antibiotics for that?
+[doctor] So this is the bit that sometimes surprises people. The honest answer is, most ear infections in little ones like Oscar settle on their own within about two to three days, and they get better just as quickly without antibiotics as with them, and without the side effects like the tummy upset and the runny nappies antibiotics can bring. So my first line here is actually to treat the pain and the fever properly, because that's what makes him feel rotten.
+[relative] Okay, so what do I do for that?
+[doctor] So I want you to give the paracetamol, the Calpol, and you can also alternate it with ibuprofen, the Nurofen syrup, for children. The two are different medicines so you can stagger them, so he's got something on board more of the time. I'll write down the doses for his age and weight so you've got them clearly, and give both regularly for the next couple of days rather than waiting for him to be in pain. Keep offering fluids, little and often, doesn't matter if he's off his food for a few days as long as he's drinking and having wet nappies.
+[relative] And that's it? I just wait?
+[doctor] Almost. Here's what I'm going to do so you're not stuck. I'm going to give you a prescription for an antibiotic, amoxicillin, it's a banana-ish tasting syrup, three times a day for five days. But I don't want you to start it today. I want you to keep it in your bag as a back-up. If after forty-eight hours, so two full days, he's no better, or if at any point before that he's clearly getting worse, then you start it. If he turns the corner on his own, which is most likely, you don't need it at all and you can just bring it back or bin it.
+[relative] Oh, right, so I've got it there if I need it but I'm not jumping straight in.
+[doctor] Exactly that. It saves you another trip and another wait if things go the way I expect, but you're not giving him medicine he probably doesn't need. Does that feel okay to you?
+[relative] No, that makes sense actually. I'd rather not give it if he doesn't need it.
+[doctor] Good. Now the important part, and I say this to every parent, this is what I need you to watch for. Most likely he'll be much brighter in a couple of days. But I want you to know what would mean you don't wait, you get him seen the same day or you call for help. So: if he develops a rash anywhere and it does not fade when you press a glass against it, if he becomes drowsy or floppy and you're struggling to rouse him or get his attention, if his breathing becomes fast or difficult, if he starts refusing all fluids or you notice he's having far fewer wet nappies than normal, or if this fever is still going strong beyond five days, any of those and I want him seen urgently.
+[relative] Okay. The glass on the rash, drowsy or floppy, breathing, not drinking, and if the fever won't go after five days.
+[doctor] That's a brilliant summary, exactly right. The floppy or drowsy one and the breathing one and the non-fading rash, those are the ones where you don't wait for us, you call 999 or go straight to A&E if you're worried. Refusing fluids or dry nappies or a fever dragging on, ring us and we'll get him seen that day.
+[relative] Right, I've got it.
+[doctor] And even if none of that happens but you're just uneasy, you know your own child, if something doesn't feel right, ring us back, that's always fine. The prescription will be at the pharmacy in about half an hour, I'm sending it over now, and remember, back-up only, start it if he's no better at forty-eight hours or sooner if he's worse.
+[relative] Perfect. Thank you, that's really clear.
+[doctor] You've done exactly the right thing bringing him. He's a well little boy with a sore ear, and we'll keep an eye. Take care, and don't hesitate to come back.
+[relative] Thanks a lot. Say bye, Oscar. Come on then.

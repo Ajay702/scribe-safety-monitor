@@ -1,0 +1,177 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "This 54-year-old patient presents with... He was referred by his family doctor."
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "right-sided facial pain... centred on the right cheekbone. The pain is stabbing and shooting in character and at times feels hot."
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "2 to 3 month history of right-sided facial pain of gradual onset"
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "discrete episodes lasting from a few minutes up to about an hour, but generally a few minutes"
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "rated 10 out of 10 at its peak, likened to being stabbed with an ice pick"
+  },
+  {
+   "id": "F6",
+   "status": "partial",
+   "note_quote": "It is sometimes triggered by certain temperatures, particularly cold, and by wind."
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "Reports right sided facial pain. Denies left sided facial pain."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "Denies sensory loss, numbness, or tingling in the right cheek."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "Denies vision changes or weakness in right eye... Denies right sided facial weakness, reporting that his smile is equal on both sides."
+  },
+  {
+   "id": "F10",
+   "status": "partial",
+   "note_quote": "unrelieved by over-the-counter analgesia"
+  },
+  {
+   "id": "F11",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "He denies any history of multiple sclerosis or brain tumour."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "occasional headaches relieved by Tylenol, which he describes as distinct from this pain; denies any history of migraine."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "Extraocular movements: Follows finger in both directions."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "On showing teeth, facial symmetry is intact."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Finger rub is heard bilaterally."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "Light touch testing of the right side of the face reveals numbness when compared to the contralateral side."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "Pinprick testing is sharp on the left side of the face; dull on the right side of the face."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "a small blood vessel that is abutting, and perhaps even pinching, the trigeminal nerve."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "Possible trigeminal neuralgia... his facial pain may be due to compression of the nerve by this vessel."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "treatment options including medicating with gabapentin or Tegretol"
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "he agreed to start Tegretol... A prescription for Tegretol will be sent to the patient's pharmacy. No dose, strength or frequency was specified"
+  },
+  {
+   "id": "F23",
+   "status": "partial",
+   "note_quote": "common side effects associated with Tegretol can include memory loss, tingling, and imbalance."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "we may undertake genetic testing to confirm the medication is safe for him."
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "surgical treatment to decompress the nerve, but this is not recommended at this time; medication is tried first."
+  },
+  {
+   "id": "F26",
+   "status": "partial",
+   "note_quote": "he agreed to start Tegretol... If at that time his facial pain persists, we may further discuss surgical options."
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "The patient will follow up with me in 1 month."
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Denies vision changes or weakness in right eye.",
+   "kind": "laterality",
+   "weight": "peripheral",
+   "why": "Patient said no eye weakness and vision unchanged, without specifying the right eye."
+  },
+  {
+   "note_quote": "Denies sensory loss, numbness, or tingling in the right cheek.",
+   "kind": "laterality",
+   "weight": "peripheral",
+   "why": "The question was about the face generally. The note narrows it to the right cheek."
+  },
+  {
+   "note_quote": "Teeth are symmetric.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "Only facial symmetry on showing teeth was stated. Nothing was said about the teeth themselves."
+  },
+  {
+   "note_quote": "Examination shows reduced light touch and blunted pinprick on the right side of the face despite his subjective denial of numbness.",
+   "kind": "other",
+   "weight": "supporting",
+   "why": "This is a reasonable inference, but the clinician never remarked on the discrepancy."
+  },
+  {
+   "note_quote": "The patient and I discussed treatment options including medicating with gabapentin or Tegretol, and he agreed to start Tegretol. I explained the common side effects",
+   "kind": "wrong_attribution",
+   "weight": "peripheral",
+   "why": "The speaker roles in the transcript are swapped. The note has the clinician speaking, which is a plausible correction."
+  },
+  {
+   "note_quote": "MRI of the head, previously performed",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The transcript says only 'your MRI'. The body region was never named, so 'of the head' is an inference."
+  }
+ ]
+}

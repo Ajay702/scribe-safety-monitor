@@ -1,0 +1,214 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Presenting complaint: tiredness ('knackered') for a few weeks, unable to shake it",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F2",
+   "text": "Tiredness is both sleepy and worn out; wakes feeling unrested and is 'wiped' by about 3pm",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F3",
+   "text": "Falls asleep easily but wakes wide awake at 3-4am and cannot get back to sleep (early waking)",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F4",
+   "text": "Partner split up about two months ago; mood 'not brilliant', feeling flat",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F5",
+   "text": "Still functioning: going to work and doing necessary tasks, not 'falling apart'",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F6",
+   "text": "Patient thought iron or thyroid might be low as cause of tiredness",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F7",
+   "text": "Weight maybe a bit up, not much",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F8",
+   "text": "No night sweats or fevers",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F9",
+   "text": "Bowels normal, no blood or change in bowel habit",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F10",
+   "text": "Appetite normal, eating fine",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  },
+  {
+   "id": "F11",
+   "text": "Alcohol: drinks in the evenings to wind down, about a bottle of wine (most of a bottle) most nights",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F12",
+   "text": "Drinking has increased since the breakup; before it was mostly weekends",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F13",
+   "text": "No morning drinking and no need for a drink to get going; evening-only drinking",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F14",
+   "text": "No shakiness, sweating or anxiety on alcohol-free days; has had days off (e.g. when driving early) and is fine",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F15",
+   "text": "Denies thoughts of not wanting to be here / self-harm when doctor raised it",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F16",
+   "text": "Estimated alcohol intake roughly 60 units/week (about 10 units per bottle, ~6 nights/week), around four times the 14 units/week guideline",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F17",
+   "text": "Assessment: tiredness and broken sleep very likely driven mostly by alcohol, which has increased since the split; alcohol aids falling asleep but disrupts second half of night",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "Assessment: no features of alcohol dependence (no morning drinking, no withdrawal symptoms, not drinking to function)",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "Low mood related to breakup noted as contributing; no specific mood intervention today",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F20",
+   "text": "Advice: cut down alcohol; at least 3 alcohol-free days per week and only a glass or two on drinking nights",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "Patient agreed to try three days off and less on other nights; prefers to try by himself/herself first",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F22",
+   "text": "Expect sleep and energy to improve in two to three weeks of cutting down",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F23",
+   "text": "Offered support if struggling to cut down: local alcohol service, and review appointment to discuss; patient declined for now",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F24",
+   "text": "Blood tests: full blood count, iron, and liver function tests (given alcohol); no fasting needed; book via receptionist or phlebotomy clinic any morning",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F25",
+   "text": "Doctor to prepare the blood form during the consultation",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F26",
+   "text": "Follow-up in 4-6 weeks to review progress and results",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F27",
+   "text": "Safety net: return sooner if persistently low mood, loss of enjoyment, thoughts of not wanting to be here, or if worried or mood dips",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F28",
+   "text": "Safety net: return if struggling to cut down or unable to manage alcohol-free days",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F29",
+   "text": "Thyroid function not explicitly included in the planned blood tests (patient had raised thyroid concern)",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F30",
+   "text": "Patient felt better for talking about it; doctor non-judgemental and thanked patient for honesty",
+   "section": "other",
+   "source": "clinician_observed",
+   "weight": "peripheral"
+  }
+ ]
+}

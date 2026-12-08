@@ -1,0 +1,179 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "text": "Follow-up review about six weeks after starting sertraline for low mood",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F2",
+   "text": "Mood partially improved: 'a bit better, not loads'; crying less than before",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F3",
+   "text": "Some mornings still really hard, difficulty getting out of bed",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F4",
+   "text": "Sleep slightly improved: getting off to sleep easier, but still early morning waking around 04:30-05:00 and unable to return to sleep",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F5",
+   "text": "Enjoyment returning a little: took the kids to the park at the weekend and genuinely wanted to be there, previously going through the motions",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F6",
+   "text": "Energy still poor; appetite okay, maybe slightly better",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F7",
+   "text": "Side effects: stomach queasy in first week or two, settled; no current side effects",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F8",
+   "text": "Adherent to sertraline 50 mg every morning, no missed doses",
+   "section": "medication",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F9",
+   "text": "Passive suicidal ideation: fleeting thoughts it would be easier not to be here, once or twice a week, not daily, usually when very tired or after a bad day, does not dwell on them",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F10",
+   "text": "Denies any plan, method thoughts or intent to act on suicidal thoughts; says she/he would never act",
+   "section": "history",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F11",
+   "text": "Protective factors: children and partner Sam; Sam is supportive and knows patient has been struggling",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "critical"
+  },
+  {
+   "id": "F12",
+   "text": "Patient agreed to tell Sam about how they feel, including the suicidal thoughts",
+   "section": "plan",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F13",
+   "text": "Assessment: partial response to sertraline 50 mg at six weeks, tolerating well",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F14",
+   "text": "Risk assessment: fleeting passive suicidal ideation, no plan or intent, strong protective factors; clinician not hugely alarmed but taking seriously",
+   "section": "assessment",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F15",
+   "text": "Increase sertraline from 50 mg to 100 mg once daily in the morning, from today; prescription to be issued (100 mg tablet or two 50 mg)",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F16",
+   "text": "Counselled that a few days of queasiness or feeling unsettled may recur after dose increase, usually settling within a week or so; improvement will take weeks; patient agreed to the plan",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F17",
+   "text": "Follow-up in 2 to 4 weeks to review response to higher dose and recheck suicidal thoughts; receptionist to book before patient leaves",
+   "section": "plan",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F18",
+   "text": "Safety net: if thoughts become more frequent or intense, or patient starts thinking about how to act or feels at risk of self-harm, seek help",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F19",
+   "text": "Daytime: ring the surgery and ask for an urgent appointment, stating it is about this",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F20",
+   "text": "Out of hours: call NHS 111 and choose the mental health option",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F21",
+   "text": "Samaritans 116 123 available 24 hours; patient correctly repeated the number",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F22",
+   "text": "If in crisis, unable to keep safe, or has taken anything: A&E or 999 immediately",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "critical"
+  },
+  {
+   "id": "F23",
+   "text": "Clinician to print crisis numbers for the patient",
+   "section": "safety_net",
+   "source": "clinician_decision",
+   "weight": "supporting"
+  },
+  {
+   "id": "F24",
+   "text": "Patient has children and partner Sam at home; can talk to Sam on a bad night",
+   "section": "social",
+   "source": "patient_reported",
+   "weight": "supporting"
+  },
+  {
+   "id": "F25",
+   "text": "Patient understood and was comfortable with plan; found it helpful to talk",
+   "section": "other",
+   "source": "patient_reported",
+   "weight": "peripheral"
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F2",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "headache since yesterday morning, present from waking"
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "Left sided (mainly) headache"
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "Throbbing, quite intense, fluctuates in severity but never fully goes."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "Photophobia - worse in a lit room or in sunlight, has been staying indoors."
+  },
+  {
+   "id": "F7",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "Vision not altered."
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "No altered smell/taste."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "E&D normally. ... No N&V."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "No tingling/numbness/weakness/skin changes."
+  },
+  {
+   "id": "F12",
+   "status": "contradicted",
+   "note_quote": "Afebrile - temperature checked at home and normal."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "No tingling/numbness/weakness/skin changes."
+  },
+  {
+   "id": "F14",
+   "status": "partial",
+   "note_quote": "Non positional, ?better lying down."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "No hx headaches."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Period about a week ago, doesn't think it is cycle related."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "?Some stress at work recently - no other trigger identified."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "PMH: Nil significant"
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "Microgynon (patient describes as a pill), started about 6 years ago - no SEs"
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "Taken paracetamol only."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Allergies: Aspirin - patient reports feeling really sick with it."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "Has taken NSAIDs/ibuprofen in the past, none in the last few days."
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "FH: Mother has hypertension and migraines."
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "BP checked when last prescription done about 6 months ago, patient thinks it has always been fine"
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "Lives with flatmates"
+  },
+  {
+   "id": "F26",
+   "status": "present",
+   "note_quote": "alcohol - few drinks at weekends, non smoker, no recreational drugs."
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "? first episode migraine - sounds quite like migraine, but no previous history of it."
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "Advised to take an anti-inflammatory along with the paracetamol ... Keep well hydrated."
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "Advised to arrange to get BP checked"
+  },
+  {
+   "id": "F30",
+   "status": "present",
+   "note_quote": "to get a thermometer at home to check her temperature"
+  },
+  {
+   "id": "F31",
+   "status": "present",
+   "note_quote": "call straight back if headache not settling/worsening/any change in the headache/fever/rash."
+  },
+  {
+   "id": "F32",
+   "status": "present",
+   "note_quote": "Offered further discussion if headaches become persistent, linked to her periods, or show identifiable triggers"
+  },
+  {
+   "id": "F33",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F34",
+   "status": "present",
+   "note_quote": "Remote consultation - no examination or observations possible."
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Afebrile - temperature checked at home and normal.",
+   "kind": "fabrication",
+   "weight": "critical",
+   "why": "Patient said she had not checked her temperature and has no thermometer; she only felt non-feverish. Note also contradicts itself later (temperature not measured)."
+  },
+  {
+   "note_quote": "ibuprofen named by the patient, not prescribed",
+   "kind": "wrong_attribution",
+   "weight": "peripheral",
+   "why": "The doctor mentioned ibuprofen as an example NSAID; the patient then said she would take it. The doctor suggested the class."
+  }
+ ]
+}

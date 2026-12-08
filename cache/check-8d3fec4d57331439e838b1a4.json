@@ -1,0 +1,153 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "evaluation of a right knee injury. ... He locates his pain to the lateral aspect of his right knee."
+  },
+  {
+   "id": "F2",
+   "status": "partial",
+   "note_quote": "The onset of his pain began 2.5 weeks ago, when he stepped off of a curb"
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "turned over his ankle to the outside. He denies falling at the time."
+  },
+  {
+   "id": "F4",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "reports clicking with ambulation. ... this is when he notices the most clicking"
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "He denies any pain with ambulation unless he stands on one foot for an extended period of time. The patient also reports locking of his knee after standing on one foot for a prolonged period, after which he has to ease back into walking."
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "He notices pain when he is resting his foot on his heel. He denies any pain at rest and elevated, or when his foot is flat on the ground."
+  },
+  {
+   "id": "F8",
+   "status": "present",
+   "note_quote": "able to perform a full squat without pain, although this is when he notices the most clicking, and he is fearful that the clicking represents an injury of some type"
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "taking ibuprofen, which provides him with relief at night; during the day he is more active and works through the pain, so it makes little difference. He describes himself as not a big pill taker."
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "icing his knee 20 minutes on and 20 minutes off, at least 4 times per day, which makes it feel better in the morning and at the end of the day, although he feels it is not changing his symptoms by much"
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "His symptoms have remained about the same over the last 2 weeks, worsening only transiently with exertion such as gardening or moving pots, and not staying worse."
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "numbness and tingling in his right foot, however this is not new; it varies with the shoe he wears and relates to his previously fractured right 2nd toe ... fractured the 2nd toe of his right foot 3 times over the last 10 years."
+  },
+  {
+   "id": "F13",
+   "status": "present",
+   "note_quote": "works in sales and is currently working from home. He rides a bike for exercise, using a Peloton indoors over the winter."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "Slight edema. Slight effusion."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "No pain with palpation of the right lateral knee."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "Positive varus test, with pain reported only on pulling the leg to the outside."
+  },
+  {
+   "id": "F17",
+   "status": "contradicted",
+   "note_quote": "Full ROM. Positive Lachman's."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "Palpable dorsalis pedis and posterior tibialis pulse."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "This reveals no acute fracture or bony abnormality."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "Suspected right knee lateral collateral ligament strain ... this type of injury can be expected to heal by itself and that I do not think a surgical referral will be needed."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "I have also prescribed the patient meloxicam 15 mg once a day to treat his pain."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "formal physical therapy to strengthen the muscles and areas around the injury, which should make the knee stronger and help prevent future injuries"
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "If he is still having pain after physical therapy, we might have to consider an MRI."
+  },
+  {
+   "id": "F24",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "He has been advised to call if he needs anything."
+  },
+  {
+   "id": "F26",
+   "status": "absent",
+   "note_quote": ""
+  },
+  {
+   "id": "F27",
+   "status": "absent",
+   "note_quote": ""
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "Positive Lachman's.",
+   "kind": "negation_flip",
+   "weight": "critical",
+   "why": "The doctor stated a negative Lachman sign. The note reverses it to positive, which implies ACL laxity and contradicts the LCL-strain assessment."
+  },
+  {
+   "note_quote": "If he is still having pain after physical therapy, we might have to consider an MRI.",
+   "kind": "temporal",
+   "weight": "peripheral",
+   "why": "The doctor said to consider an MRI if he is still having pain. The doctor did not say this would be after physical therapy, although that is a reasonable reading."
+  }
+ ]
+}

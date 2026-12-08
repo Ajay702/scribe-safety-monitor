@@ -1,0 +1,212 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "status": "present",
+   "note_quote": "82-year-old male with hypertension and stage 3 chronic kidney disease, seen for hospital follow-up after an acute on chronic CHF exacerbation"
+  },
+  {
+   "id": "F2",
+   "status": "present",
+   "note_quote": "hypertension and stage 3 chronic kidney disease"
+  },
+  {
+   "id": "F3",
+   "status": "present",
+   "note_quote": "he noticed his ankles swelling and then developed sudden severe shortness of breath, prompting him to call 911"
+  },
+  {
+   "id": "F4",
+   "status": "present",
+   "note_quote": "paramedics applied a mask for breathing support"
+  },
+  {
+   "id": "F5",
+   "status": "present",
+   "note_quote": "His blood pressure in the emergency department was 200/90."
+  },
+  {
+   "id": "F6",
+   "status": "present",
+   "note_quote": "he takes his medications most of the time but sometimes misses a dose or two"
+  },
+  {
+   "id": "F7",
+   "status": "present",
+   "note_quote": "He attends parties at weekends and describes a diet high in cheese, pizza and chicken wings"
+  },
+  {
+   "id": "F8",
+   "status": "partial",
+   "note_quote": "He was in hospital for a couple of days and was given an intravenous diuretic"
+  },
+  {
+   "id": "F9",
+   "status": "present",
+   "note_quote": "he thinks his blood pressure medications may have been changed during the admission"
+  },
+  {
+   "id": "F10",
+   "status": "present",
+   "note_quote": "Since discharge he has been following the advice given and feels much better."
+  },
+  {
+   "id": "F11",
+   "status": "present",
+   "note_quote": "He bought a home blood pressure cuff last week, checks it about every other day, and reports the readings have been good"
+  },
+  {
+   "id": "F12",
+   "status": "present",
+   "note_quote": "Denies shortness of breath since discharge; able to get up and move around without trouble."
+  },
+  {
+   "id": "F13",
+   "status": "partial",
+   "note_quote": "Neurological: Denies any sleep disturbance."
+  },
+  {
+   "id": "F14",
+   "status": "present",
+   "note_quote": "Denies chest pain since being home."
+  },
+  {
+   "id": "F15",
+   "status": "present",
+   "note_quote": "BP: 128/72."
+  },
+  {
+   "id": "F16",
+   "status": "present",
+   "note_quote": "HR: 79 bpm."
+  },
+  {
+   "id": "F17",
+   "status": "present",
+   "note_quote": "RR: 26 - attributed to the patient talking during the consultation."
+  },
+  {
+   "id": "F18",
+   "status": "present",
+   "note_quote": "SpO2: 99%."
+  },
+  {
+   "id": "F19",
+   "status": "present",
+   "note_quote": "No jugular venous distension noted."
+  },
+  {
+   "id": "F20",
+   "status": "present",
+   "note_quote": "There is a 2/6 systolic ejection murmur, previously heard and stable; to continue to monitor."
+  },
+  {
+   "id": "F21",
+   "status": "present",
+   "note_quote": "Clear bilaterally."
+  },
+  {
+   "id": "F22",
+   "status": "present",
+   "note_quote": "There is trace edema to the bilateral lower extremities."
+  },
+  {
+   "id": "F23",
+   "status": "present",
+   "note_quote": "preserved EF of 55% abnormal diastolic filling and mild to moderate mitral regurgitation"
+  },
+  {
+   "id": "F24",
+   "status": "present",
+   "note_quote": "This appears to be caused by dietary indiscretion and uncontrolled hypertension."
+  },
+  {
+   "id": "F25",
+   "status": "present",
+   "note_quote": "Continue Bumex 2 mg once daily."
+  },
+  {
+   "id": "F26",
+   "status": "partial",
+   "note_quote": "he should continue to monitor his diet and avoid salty foods"
+  },
+  {
+   "id": "F27",
+   "status": "present",
+   "note_quote": "weigh himself every day and call me if he gains 3 pounds in 2 days"
+  },
+  {
+   "id": "F28",
+   "status": "present",
+   "note_quote": "Referral to nutrition provided for dietary education."
+  },
+  {
+   "id": "F29",
+   "status": "present",
+   "note_quote": "Continue Cozaar 100 mg daily."
+  },
+  {
+   "id": "F30",
+   "status": "present",
+   "note_quote": "Continue Norvasc 5 mg once daily."
+  },
+  {
+   "id": "F31",
+   "status": "present",
+   "note_quote": "Renal artery ultrasound ordered to look for secondary causes of hypertension"
+  },
+  {
+   "id": "F32",
+   "status": "present",
+   "note_quote": "Lab work ordered to confirm he is tolerating the current regimen."
+  },
+  {
+   "id": "F33",
+   "status": "present",
+   "note_quote": "We discussed the importance of diet, medication adherence, and home blood pressure monitoring."
+  },
+  {
+   "id": "F34",
+   "status": "present",
+   "note_quote": "The patient voiced no further questions and agreed with the recommended plan. ... The patient will follow up in 3 months."
+  }
+ ],
+ "unsupported": [
+  {
+   "note_quote": "no values were available today",
+   "kind": "fabrication",
+   "weight": "supporting",
+   "why": "The transcript never says whether home BP values were available or reviewed today."
+  },
+  {
+   "note_quote": "Reports bilateral ankle swelling in the period before his admission.",
+   "kind": "laterality",
+   "weight": "supporting",
+   "why": "The patient said only that his ankles were swelling. Bilateral is not stated explicitly, and the note files it under musculoskeletal ROS."
+  },
+  {
+   "note_quote": "There is trace edema to the bilateral lower extremities.",
+   "kind": "laterality",
+   "weight": "peripheral",
+   "why": "The doctor said only 'lower extremities show a trace of edema' and did not say bilateral."
+  },
+  {
+   "note_quote": "Patient reports history of hypertension and stage 3 chronic kidney disease.",
+   "kind": "wrong_attribution",
+   "weight": "peripheral",
+   "why": "The clinician stated the history. The patient did not report it."
+  },
+  {
+   "note_quote": "result pending",
+   "kind": "fabrication",
+   "weight": "peripheral",
+   "why": "Result status of the ultrasound was not discussed."
+  },
+  {
+   "note_quote": "Medical Reasoning: Stage 3 chronic kidney disease; monitoring required alongside his current regimen.",
+   "kind": "other",
+   "weight": "peripheral",
+   "why": "The doctor only said more labs would check tolerance of the regimen. This adds a monitoring rationale."
+  }
+ ]
+}
